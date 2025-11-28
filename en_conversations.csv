@@ -1,0 +1,2228 @@
+# NOTE: Do not hand edit this file! It is managed by Conversation Editor.
+#       This is the conversation language file for English (United States).
+
+# small_talk
+conversation_rgtwpk_text	Desde que foi mencionado, nao me lembro se voce ja disse onde conseguiu essa armadura?	Speaker=Copernica
+conversation_qvdm4t_text	e uma coisa de segunda mao...	Speaker=Armilly
+conversation_5y12ir_text	Eu queria um modelo com corte Guild, mas minha mae disse que nao poderíamos comprar um, mesmo que eu combinasse todos os meus proximos aniversarios...	Speaker=Armilly
+conversation_6rlzza_text	... {format emphasis} E {format reset} trabalhei extra em sua barraca de supermercado ate eu completar 256 anos.	Speaker=Armilly
+conversation_im9g70_text	Mas isso e bom, os usados ​​sao praticos e bons para o meio ambiente.	Speaker=Copernica
+conversation_pb2bdk_text	Entao, de certa forma, voce e quase... um bio-heroi!	Speaker=Copernica
+conversation_l4skou_text	... Bio-heroi?	Speaker=Armilly
+conversation_mwbmo0_text	Claro! E esse e definitivamente um dos tipos de herois mais importantes.	Speaker=Copernica
+conversation_mlqs0p_text	Uh-huh, mas nao e como ser um Heroi da Guilda.	Speaker=Armilly
+conversation_es66bn_text	Ah, Milly...	Speaker=Copernica
+
+# finding_chest		
+conversation_0250md_text	"""Nossos herois encontraram por acaso uma relíquia, um testemunho das gloriosas batalhas do passado..."""	Speaker=Armilly
+conversation_35xpnk_text	E alguns ha muito esquecidos {format emphasis}TESOURO!{format reset}	Speaker=Armilly
+conversation_krn504_text	Hm... mais provavelmente saque de coglin, roubado de viajantes incautos.	Speaker=Copernica
+conversation_p1s8ct_text	"""O Manual do Heroi declara: """"Depois de derrotar os rufioes de maneira justa e honesta, o campeao merece uma recompensa adequada."""	Speaker=Armilly
+
+# ch2_alchemy_headmistress_01		
+conversation_0tccdx_text	Agora {format emphasis} ESTE {format reset} e uma surpresa agradavel, neofito Copernica. Esta deve ser sua primeira visita desde que... saiu da faculdade.	Speaker=Headmistress Hyapathia
+conversation_6jnf7u_text	Professora Hiapatia!	Speaker=Copernica
+conversation_82dyhf_text	Na verdade, agora e {format emphasis} HEADMISTORES{format reset} Hyapathia.	Speaker=Headmistress Hyapathia
+conversation_7x5giz_text	Mmm... Eu adoro como isso sai da língua.	Speaker=Headmistress Hyapathia
+conversation_x0rlxo_text	Eh... hum...	Speaker=Copernica
+conversation_7r37ll_text	Ei!	Speaker=Armilly
+conversation_1g6swn_text	Acabamos de passar por um portao estranho, uma escola inteira hostil e algumas placas de metal deformadas para chegar aqui!	Speaker=Armilly
+conversation_f0rs0d_text	Tudo porque Copernica descobriu que voces, alquimistas, estao em conluio com o exercito do Vazio!	Speaker=Armilly
+conversation_z8uf9w_text	Fico satisfeito em ver que minha aluna favorita nao perdeu a cabeca.	Speaker=Headmistress Hyapathia
+conversation_m60fq6_text	Embora a maioria de nos nao se misture com sua especie tacanha, certamente estamos no mesmo caminho.	Speaker=Headmistress Hyapathia
+conversation_v8ca9l_text	No desenvolvimento das coisas que estao por vir, claro.	Speaker=Headmistress Hyapathia
+
+# ch1_mushroom_enteringforest		
+conversation_mk1eij_text	"""Como se tivessem sido enviados em uma missao pelos deuses antigos, nossos herois abriram caminho atraves do Bosque do Dedo Verde."""	Speaker=Armilly
+conversation_47wlq8_text	"""O cheiro de perigo e fungo os atingiu enquanto procuravam pelo lendario soprador de hortela-pimenta."""	Speaker=Armilly
+conversation_33j3uu_text	Voce pode parar de {format emphasis}NARRAR{format reset} tudo!	Speaker=Copernica
+conversation_ywgy34_text	O capítulo tres do Manual do Heroi {format emphasis} CLARAMENTE {format reset} aponta a importancia da visualizacao!	Speaker=Armilly
+conversation_lmsf0u_text	Visualizando meu pe. Esse seu livro totalmente ilustrado e um festival cheio de trocadilhos.	Speaker=Copernica
+conversation_j3huci_text	Ei, nao despreze o livro!	Speaker=Armilly
+conversation_7qjtkz_text	E por falar nisso, quando vamos comer?	Speaker=Armilly
+conversation_cirpfr_text	Devíamos ter aceitado a oferta do cafe da manha do Galleo antes de partirmos.	Speaker=Armilly
+conversation_zae3mq_text	Suspiro... Ele nao nos convidou para o cafe da manha...	Speaker=Copernica
+conversation_wtt2hi_text	... ele disse que preferia comer a poeira que se acumulava lentamente em seu porao antes de se juntar a nossa caca aos cogumelos.	Speaker=Copernica
+conversation_3pp292_text	E este cogumelo que estamos cacando e importante o suficiente para voce literalmente me tirar da cama?	Speaker=Armilly
+conversation_09hxkd_text	Voce nao pode fazer alquimia de verdade no conforto de uma cama!	Speaker=Copernica
+conversation_lun655_text	Alguns professores da faculdade realmente tentaram isso...	Speaker=Copernica
+conversation_maiv77_text	... mas o resto deles murchou com suas pesquisas em laboratorios mofados e abandonados pelo sol.	Speaker=Copernica
+conversation_yszxmq_text	Mas houve um professor que realmente me inspirou...	Speaker=Copernica
+conversation_pkrxn3_text	"""Ela sublinhou a importancia de realmente sair pelo mundo para """"implementar o conhecimento na pratica, para o bem de muitos""""."""	Speaker=Copernica
+conversation_m31y9y_text	A implantacao de hoje e sobre como encontrar o Baiacu de Hortela-Pimenta medicinal.	Speaker=Copernica
+conversation_0jbns5_text	Nao e apenas anti-hipertensivo, hepatoprotetor e nefroprotetor, mas tambem pode-	Speaker=Copernica
+conversation_mcp8mo_text	Mmm... Voce esta me deixando com vontade de ensopado!	Speaker=Armilly
+conversation_iifqpz_text	Estamos {format emphasis}NaO{format reset} fazendo ensopado. Olha, vamos indo.	Speaker=Copernica
+conversation_58ic0i_text	Eu sei que voce fica inquieto, entao por que nao assume a lideranca por um tempo?	Speaker=Copernica
+
+# ch1_first_coglin_encounter		
+conversation_rz59p8_text	G-gah! Mais daqueles posers pomposos da aldeia!	Speaker=Coglin
+conversation_pyu83c_text	Espere um minuto...	Speaker=Coglin
+conversation_vpplka_text	Eu sabia que a Guilda tinha alguns abrigos frageis, mas voce esta praticamente andando por aí com aquela armadura volumosa.	Speaker=Coglin
+conversation_auvv7r_text	Voce acabou de me chamar de {format emphasis}SCRAWNY?{format reset}	Speaker=Armilly
+conversation_df0acs_text	E-uau, calma agora, eu nao disse-	Speaker=Coglin
+conversation_7um7it_text	{format emphasis}ESTA ARMADURA SE ENCAIXA PERFEITAMENTE!{format reset}	Speaker=Armilly
+conversation_dfp63m_text	Aqui vamos nos...	Speaker=Copernica
+
+# village_entrance		
+conversation_mcbgfq_text	Espere um minuto... Algo nao esta certo.	Speaker=Copernica
+conversation_z76p92_text	Onde estao aqueles tipos grossos de Herois da Guilda que deveriam vigiar o portao?	Speaker=Copernica
+conversation_j3eova_text	"""Voce quer dizer aqueles que riram de nos e disseram """"Nao se perca na floresta""""?"""	Speaker=Armilly
+conversation_va9jow_text	Talvez Mestre Gainz tenha convocado todos para o Clube da Guilda.	Speaker=Armilly
+conversation_0tui64_text	Assim que conseguir minha adesao a Guilda, honrarei o codigo assim como Gilgamech, e atacarei a injustica com-	Speaker=Armilly
+conversation_upuym9_text	{format emphasis}FOGO!{format reset}	Speaker=Copernica
+conversation_cfj16l_text	Com certeza! Faíscas voarao se alguem tentar-	Speaker=Armilly
+conversation_tuf2uj_text	Nao! Veja {format emphasis}SMOKE{format reset}, algo esta queimando!	Speaker=Copernica
+conversation_k4s205_text	Depressa, vamos descobrir o que esta acontecendo.	Speaker=Copernica
+
+# canary_knight_intro		
+conversation_ijm2az_text	Uma vitoria decisiva para o Vazio! Esses halteres nunca souberam o que os atingiu.	Speaker=Captain Canary
+conversation_nltqpd_text	Fomos nos, senhor! Nos os atingimos, senhor!	Speaker=Budge
+conversation_mnez4e_text	O Cabo Budge, como nas aldeias anteriores, cuida para que todos os Herois da Guilda estejam bem embrulhados.	Speaker=Captain Canary
+conversation_2mbb6n_text	Sim senhor, uma honra, senhor! Teremos todos eles reunidos e prontos para transporte em pouco tempo!	Speaker=Budge
+
+# village_soldiers_confrontation		
+conversation_q51kb2_text	Isso e otimo! Eu sempre quis ser um capanga do mal!	Speaker=Wiggs
+conversation_8s22wu_text	Eu sei que o Lorde das Trevas ira remodelar o mundo e tudo mais, mas por que precisamos de todos esses Herois da Guilda?	Speaker=Wiggs
+conversation_ch5ykn_text	Voce e um dos novos recrutas, certo?	Speaker=Budge
+
+# village_soldiers_confrontation_02		
+conversation_ulqk7e_text	Nao fazemos perguntas no Vazio.	Speaker=Budge
+conversation_rx2lz7_text	Por que nao?	Speaker=Wiggs
+conversation_jjhhem_text	Cale-se.	Speaker=Budge
+
+# village_soldiers_confrontation_03		
+conversation_a7a5m4_text	Ah! Voces, idiotas, estao obviamente envolvidos com o incendio. Prepare-se para ser punido por direito!	Speaker=Armilly
+conversation_ws03ro_text	Mais herois da Guilda? O capitao ficara satisfeito.	Speaker=Wiggs
+conversation_qwwi1w_text	Ah, eu realmente nao faco parte da Guilda... ainda! Mas obrigado!	Speaker=Armilly
+conversation_jyd1sw_text	"""Erm, quero dizer - """"Preparem-se para cair, malfeitores!"""	Speaker=Armilly
+
+# village_soldiers_defeated		
+conversation_ya5qva_text	Isso vai ensina-los a nao brincar com fogo.	Speaker=Armilly
+conversation_awas5b_text	E voce ouviu? Eles pensaram que eu era um Heroi da Guilda!	Speaker=Armilly
+conversation_1bjomn_text	Falando nisso... Onde {format enfase}ESTaO{format reset} os Herois da Guilda?	Speaker=Copernica
+conversation_lxlj0k_text	Eles deveriam ter cuidado daqueles capangas desde o início.	Speaker=Copernica
+
+# recruit_green		
+conversation_qlq8sz_text	Hmpf, como eu saberia? E o que ha com as pessoas, afinal?	Speaker=Galleo
+conversation_q2ncbm_text	Acabei de chegar do padeiro e ele estava encolhido atras do balcao com os olhos bem fechados.	Speaker=Galleo
+conversation_5uaie8_text	"""Ele ficava dizendo""""Pegue o que quiser, so nao me machuque""""."""	Speaker=Galleo
+conversation_3ha3c6_text	Isso e terrível! Ele disse {format emphasis} ALGUMA COISA {format reset} sobre o que esta acontecendo?	Speaker=Copernica
+conversation_fy37m0_text	Nao, nao queria incomoda-lo, pensei em entrar no jogo. Paezinhos frescos, alguem?	Speaker=Galleo
+conversation_n33pcx_text	Cafe da manha, finalmente! {format emphasis} ME Da, Da, Da! {format reset}	Speaker=Armilly
+conversation_j0t7re_text	Mas isso e so... Quer dizer que voce nao ouviu ou viu {format enfatiza}NADA?{format reset}	Speaker=Copernica
+conversation_0wemoy_text	Nao. Estive fazendo coisas no porao a manha toda.	Speaker=Galleo
+conversation_uuk4l0_text	Ajustei a pressao da agua e mudei este bocal para que a agua esguiche de uma forma mais	Speaker=Galleo
+conversation_b01fpx_text	{format emphasis}TUDO BEM!{format reset} Temos que nos apressar. Parece que a fumaca esta mais espessa sobre a Prefeitura.	Speaker=Copernica
+conversation_qkexq0_text	E quando voce diz {format emphasis}NoS{format reset}, voce quer dizer...	Speaker=Galleo
+conversation_1omqd3_text	Nos tres, entao vamos em frente!	Speaker=Copernica
+conversation_ygzkgn_text	{format emphasis} WOOHOO! {format reset} Todas as coisas boas vem em tres!	Speaker=Armilly
+conversation_xkrnfy_text	Eu deveria ter ficado na cama...	Speaker=Galleo
+
+# canary_knight_pre_fight		
+conversation_bzkp63_text	O-o que? Por que voce nao esta com os outros prisioneiros? 	Speaker=Captain Canary
+conversation_flu2bl_text	Bah! Esses cabecas de lata incompetentes! Eles estao manchando a reputacao do exercito do Vazio!	Speaker=Captain Canary
+conversation_gmzmow_text	O exercito do Vazio? O que exatamente voce esta fazendo aqui?	Speaker=Copernica
+conversation_g6w5ot_text	Alem de incendiar a Camara Municipal, obviamente.	Speaker=Galleo
+conversation_6f9vu8_text	Eu nao respondo a nenhuma escoria da Guilda!	Speaker=Captain Canary
+conversation_v3redi_text	Eu obedeco as ordens do Lorde das Trevas, cujos sabatons voce nem sequer e digno de polir!	Speaker=Captain Canary
+conversation_6p7s5k_text	O Lorde das Trevas – quem? Nunca ouvi falar dele.	Speaker=Galleo
+conversation_2xrkim_text	Voce poderia fazer o lance de uma cabra, pelo que me importa.	Speaker=Armilly
+conversation_o8mcqu_text	Se voce nao contar tudo, nos contaremos para voce!	Speaker=Armilly
+
+# canary_knight_defeated		
+conversation_19kkeu_text	Se ha uma coisa que aprendi com o exercito e que uma boa retirada cobre uma grande perda.	Speaker=Captain Canary
+
+# ch1_village_seemerchant		
+conversation_vum03b_text	Ei, ali esta aquela carroca de novo!	Speaker=Armilly
+conversation_4b5u8k_text	Hum, pratico.	Speaker=Copernica
+conversation_jn0jew_text	Podemos ver se ela esta aberta para negocios?	Speaker=Armilly
+conversation_sdoyih_text	Confesso que tambem estou um pouco curioso.	Speaker=Copernica
+conversation_ewbpce_text	Sim! e hora de gastar um pouco desse saque suado!	Speaker=Armilly
+
+# hero_guild		
+conversation_jhhw9b_text	Pare! Este e um recurso exclusivo para membros.	Speaker=Guild Caddie Lenny Bardamax
+conversation_8lzbk3_text	Mostre-me seus cartoes de membro ou saia do local.	Speaker=Guild Caddie Lenny Bardamax
+conversation_m3knhj_text	Lenny! Acabamos de encontrar um exercito que tentou incendiar a Prefeitura, precisamos falar com o Mestre da Guilda Gainz!	Speaker=Armilly
+conversation_mojjuz_text	Voce esta olhando para {format emphasis}ACTING GUILD MASTER{format reset} Bardamax e, sim, eu sei sobre esse exercito.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_b4z8s3_text	Na verdade, como posso ter certeza de que voce nao esta com eles?	Speaker=Acting Guild Master Lenny Bardamax
+conversation_9r8vxc_text	Mas... crescemos juntos, voce nos conhece a vida toda! 	Speaker=Armilly
+conversation_wr206s_text	Essa {format emphasis}e {format reset} difícil de esquecer... 	Speaker=Acting Guild Master Lenny Bardamax
+conversation_97ddso_text	De qualquer forma, voce nao encontrara nenhum outro Heroi da Guilda aqui, o Vazio levou todos eles.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_kk6xam_text	{format emphasis}VOCe{format reset} e tudo o que resta?	Speaker=Galleo
+conversation_vm0fnd_text	Isso e serio! Por que voce nao esta se preparando para ir atras deles?	Speaker=Armilly
+conversation_vo3lgx_text	Os estatutos afirmam claramente que o Club House nunca pode ficar desprotegido.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_ewdon2_text	{format emphasis}ANTIGO{format reset} O Mestre da Guilda Gainz foi muito claro sobre esse assunto.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_bhwmfg_text	Sou obrigado a ficar aqui. {format enfatiza}VOCe{format reset} nao e membro da Guilda, entao nao consegue ver quanto trabalho e necessario para isso.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_qbh66i_text	A papelada por si so e um pesadelo.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_fj41wx_text	Mas temos que agir {format emphasis} RaPIDO! {format reset} Ei, por que os tres de {format emphasis}EUA {format reset} nao vao atras deles?	Speaker=Armilly
+conversation_grdwtf_text	Voce? Lembro-me do acampamento de verao, quando voce se perdeu em sua propria barraca.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_49kokf_text	Ah, vamos la! Estava {format emphasis} REALMENTE {format reset} escuro!	Speaker=Armilly
+conversation_9gn3py_text	Alem disso, voce precisa ser membro da Guilda para organizar uma festa oficial de resgate.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_cxeaf2_text	Ok, entao nao ha festa de resgate {format enfase}OFICIAL{format reset}. Que tal tornarmos esta operacao {format emphasis}NaO OFICIAL{format reset}?	Speaker=Armilly
+conversation_8u8wzd_text	Nao me facam rir, voces apenas seriam capturados e...	Speaker=Acting Guild Master Lenny Bardamax
+conversation_csghct_text	Ei, isso nao e uma ma ideia!	Speaker=Acting Guild Master Lenny Bardamax
+conversation_815pfo_text	Como Mestre Interino da Guilda, dou-lhe minha permissao para organizar uma equipe de resgate nao autorizada.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_aqmchc_text	Sem nenhum reconhecimento do Gremio, e claro.	Speaker=Acting Guild Master Lenny Bardamax
+conversation_p4uiqf_text	Certo! Agora, se me da licenca, preciso me familiarizar com meu novo escritorio. Ja e hora dos biscoitos e de uma sessao na cadeira de massagem.	Speaker=Acting Guild Master Lenny Bardamax
+
+# hero_guild_02		
+conversation_i92py9_text	Mestre da Guilda Lenny, hein? Alguem esta andando no trem da alegria...	Speaker=Galleo
+conversation_m8oz95_text	Esse e Lenny, sempre ansioso para subir na carreira.	Speaker=Copernica
+conversation_7g6dex_text	Mas nao posso deixar de pensar que ha algo mais acontecendo aqui do que uma promocao direta...	Speaker=Copernica
+conversation_tzv2xc_text	Nao importa, esta pode ser minha {format emphasis} GRANDE CHANCE {format reset} de obter uma {format emphasis} MEMBRO DA GUILDA! {format reset}	Speaker=Armilly
+conversation_7h9171_text	Armilly? Cada vez que voce fica com esse olhar, eu sei que vai haver problemas...	Speaker=Copernica
+conversation_8qf1w2_text	Ao salvar os Herois da Guilda, com certeza provarei meu valor para o Mestre Gainz!	Speaker=Armilly
+conversation_lamvyb_text	"""Ainda mais do que quando o ajudei a manter aqueles jogadores de golfe famintos longe dos """"Campos heroicos de caminhos justos""""."""	Speaker=Armilly
+conversation_kvwazz_text	Oh, eu realmente pensei que ele iria me tornar um membro daquela vez!	Speaker=Armilly
+conversation_nbwspl_text	Em primeiro lugar, ele disse {format emphasis}GOFERS{format reset}, nao {format emphasis}GOLFERS!{format reset}	Speaker=Copernica
+conversation_a0x07j_text	E Lenny deixou bem claro que isso nao lhe daria nenhum reconhecimento por parte do Cla.	Speaker=Copernica
+conversation_icerc9_text	Mas Lenny esta errado! O Manual do Heroi afirma que o verdadeiro heroísmo nao precisa ser sancionado.	Speaker=Armilly
+conversation_83n0yt_text	Alem disso, a vila esta desprotegida agora, precisamos dos Herois da Guilda de volta!	Speaker=Armilly
+conversation_v1m6yu_text	Nao sei... nao estou com vontade de fazer uma excursao e esses paezinhos nao comem sozinhos.	Speaker=Galleo
+conversation_zg337u_text	Comer paezinhos no porao da sua mae nao vai ajudar se o exercito do Vazio voltar.	Speaker=Armilly
+conversation_6u8r3b_text	Se continuarem incendiando casas, adeus aluguel gratis.	Speaker=Armilly
+conversation_ybdwza_text	Eu nao gosto de fogo...	Speaker=Galleo
+conversation_aijwuy_text	Ou pagando aluguel...	Speaker=Galleo
+conversation_o4cxdq_text	Poderíamos ficar aqui e apodrecer pelo resto de nossas vidas...	Speaker=Armilly
+conversation_73q2z2_text	... {format emphasis} OU {format reset} poderíamos ter um encontro com o destino e um exercito do mal!	Speaker=Armilly
+conversation_ahy7wq_text	"""Vamos, Coco! Se esta nao e uma chance de """"implementar o conhecimento na pratica, para o bem de muitos"""", entao o que e?"""	Speaker=Armilly
+conversation_ab0pgn_text	Nao acredito que estou dizendo isso, mas voce esta realmente fazendo sentido.	Speaker=Copernica
+conversation_d45k4i_text	Temos que levar isso a serio.	Speaker=Copernica
+conversation_vbuf1j_text	Tudo bem! Vamos seguir seus rastros.	Speaker=Armilly
+conversation_mpbgaz_text	Tudo bem, mas nao vou carregar todas as suas coisas.	Speaker=Galleo
+conversation_9tqyxw_text	Tambem me lembro do acampamento de verao...	Speaker=Galleo
+
+# ch1_yellow_cage_crossroads_a		
+conversation_ohgu6o_text	Ja chegamos?	Speaker=Galleo
+conversation_ttn1ol_text	As pegadas... estao por todo lado! Que bagunca...	Speaker=Armilly
+conversation_j58m8w_text	Talvez devessemos nos separar?	Speaker=Armilly
+conversation_s8qffc_text	Cada um sozinho no meio do nada?	Speaker=Copernica
+conversation_0olhs1_text	Eu voto na forca dos números.	Speaker=Copernica
+conversation_whf8sw_text	Eu voto em acampar aqui enquanto voces dois seguem essas trilhas.	Speaker=Galleo
+conversation_19mu31_text	Forca na paz e no sossego.	Speaker=Galleo
+conversation_amfdqn_text	Eu voto em perguntar ao estranho na jaula quem viu para onde eles foram.	Speaker=???
+conversation_jib96r_text	E eu voto a favor... Ei!!	Speaker=Armilly
+
+# key_guard		
+conversation_8csq5m_text	Ola, coglin de aparencia sorrateira cujos passos coincidem com os que estamos seguindo!	Speaker=Armilly
+conversation_xb9vva_text	Intrusos! Nao vou deixar voce roubar meus tesouros roubados honestamente.	Speaker=Keymaster Kleidon
+
+# recruit_yellow		
+conversation_8f1z9w_text	O que {format enfase}VOCe{format reset} esta fazendo aqui e como voce acabou em {format enfatiza}OUTRA gaiola{format reset}?	Speaker=Copernica
+conversation_fvj2bf_text	Isso e algum tipo de fetiche?	Speaker=Galleo
+conversation_qzh2d2_text	Voce acreditaria que e uma forma de meditacao?	Speaker=Orik
+conversation_54v510_text	O que quer que faca seu barco flutuar.	Speaker=Galleo
+conversation_1ycjgt_text	Bem, visto que voces ja me ajudaram duas vezes e se mostraram competentes o suficiente...	Speaker=Orik
+conversation_cpiyzy_text	Acho que me juntarei a sua busca, se puder.	Speaker=Orik
+conversation_sqdkx3_text	{format emphasis}SE VOCe PODE?{format reset} {format emphasis}ISSO e TaO LEGAL!{format reset} {format emphasis}TEMOS UM HERoI DE VERDADE EM NOSSA EQUIPE!{format reset}	Speaker=Armilly
+conversation_q25c4x_text	Vamos ver o quao útil ele e e se consegue evitar ficar preso em gaiolas por mais de uma hora...	Speaker=Copernica
+conversation_qm1rkl_text	Nao ha como nos parar agora!	Speaker=Armilly
+
+# dragon_boss_post_01		
+conversation_dwuzqq_text	Mestre Gainz! Viemos para te salvar!	Speaker=Armilly
+
+# dragon_boss_post_02		
+conversation_0rfcbd_text	e hora do jantar? Espere um minuto, voces nao sao os guardas!	Speaker=G.M. Gainz
+
+# dragon_boss_post_03		
+conversation_pr8v96_text	Nos cuidamos daqueles capangas do Void, cada um deles!	Speaker=Armilly
+conversation_zajh9m_text	Entendo, e voce e...?	Speaker=G.M. Gainz
+
+# dragon_boss_post_04		
+conversation_x1ymxl_text	Oh! Talvez voce se lembre de mim por causa das minhas inscricoes para a Guilda?	Speaker=Armilly
+conversation_byyv9p_text	Nao posso dizer que sim...	Speaker=G.M. Gainz
+
+# dragon_boss_post_05		
+conversation_zexek0_text	Tambem ajudei a reabastecer os suprimentos de inverno da Guilda e meus pais tem uma mercearia do lado de fora.	Speaker=Armilly
+conversation_2v8o2b_text	Voce e filha de George e Ezra Bigfinger?	Speaker=G.M. Gainz
+
+# dragon_boss_post_06		
+conversation_9xchtb_text	Ei, nao...	Speaker=Armilly
+conversation_oeos2g_text	Voce e Gertrude, aquela gordinha com a perna mole?	Speaker=G.M. Gainz
+
+# dragon_boss_post_07		
+conversation_1n1f1m_text	Bem, nao... e nao.	Speaker=Armilly
+conversation_60cgv5_text	Voce e filha de {format enfatiza}ALGUeM{format reset} da Guilda?	Speaker=G.M. Gainz
+
+# dragon_boss_post_08		
+conversation_eme80e_text	Como eu disse, meus pais sao donos de mercearia.	Speaker=Armilly
+conversation_ugla4q_text	Ah, voce faz parte da {format emphasis}AJUDA!{format reset} e por isso que nao me lembro de voce.	Speaker=G.M. Gainz
+conversation_ozz32h_text	Ah...	Speaker=Armilly
+conversation_yyszjj_text	Olha, agradeco tudo o que voce pensa que fez aqui, mas a Guilda esta reservada para um padrao mais elevado.	Speaker=G.M. Gainz
+conversation_iw473v_text	A adesao so pode ser atribuída a quem cumpra os requisitos.	Speaker=G.M. Gainz
+
+# dragon_boss_post_09		
+conversation_t3ftv0_text	Mas nos {format emphasis}SALVAMOS{format reset} voce!	Speaker=Armilly
+conversation_li0pdw_text	Agora, agora, pelo que sabemos, esses companheiros do exercito do Vazio perceberam seu erro...	Speaker=G.M. Gainz
+conversation_mrb37p_text	... de prender herois {format enfatiza}REAIS{format reset}.	Speaker=G.M. Gainz
+conversation_kzc89p_text	Sim! O simples pensamento os aterrorizou, pois temiam nosso proximo movimento.	Speaker=G.M. Gainz
+conversation_jsvjhi_text	A mudanca de... ficar na jaula?	Speaker=Galleo
+conversation_br8uqc_text	Ah, uma tatica bem testada!	Speaker=Orik
+conversation_u3jq0o_text	Hmpf, aqueles palhacos nos pegaram de surpresa.	Speaker=G.M. Gainz
+conversation_mordjg_text	"""Na verdade, ja estavamos com os olhos vendados nos preparando para a grande """"surpresa de churrasco""""..."""	Speaker=G.M. Gainz
+conversation_1gbiml_text	Certamente, voce deve estar curioso para saber por que este exercito do Vazio decidiu reunir os Herois da Guilda?	Speaker=Orik
+conversation_5inavl_text	Isso nao me parece tao importante e nao me chame de Shirley.	Speaker=G.M. Gainz  Notes=And don't call me Shirley = A pun and nod to the movie aAirplane!a where the substitute pilot says to Lesley Nielsen's character: - Surely, you can't be serious! Leslie
+conversation_y6nj0c_text	Tudo bem, Guilda, vamos voltar para a aldeia. Aqueles camaroes que deixamos na barbie ja devem estar bem bronzeados.	Speaker=G.M. Gainz
+
+# dragon_boss_post_10		
+conversation_fq114f_text	Camaroes bronzeados combinam perfeitamente com chocolate!	Speaker=More Guild Heroes
+
+# dragon_boss_post_11		
+conversation_c07zet_text	Bem, eles estao voltando e nos tambem deveríamos.	Speaker=Galleo
+conversation_4eysbc_text	Salvando os Herois da Guilda - verifique; derrotar um dragao - confira... O que mais posso fazer para impressionar a Guilda?!	Speaker=Armilly
+conversation_hrjcqz_text	Aquele fanfarrao do Gainz nao passa de um pavao mole.	Speaker=Galleo
+conversation_jq3v72_text	Isto e mais do que simples sequestros. O possível envolvimento do Alchemy College torna-o muito maior do que pensavamos inicialmente.	Speaker=Copernica
+conversation_chf1v1_text	O que {format emphasis}DID{format reset} pensamos? Na verdade, por que esse problema de {format emphasis}NOSSO{format reset}? Fizemos o que nos propusemos a fazer: salvar os herois. A aldeia esta segura.	Speaker=Galleo
+conversation_p6f3ps_text	Nao se trata apenas de {format emphasis}VILLAGE{format reset}, vai muito alem disso! Lordes das Trevas e os alquimistas envolvidos...	Speaker=Copernica
+conversation_4bosun_text	Ja vi os resultados do abuso da alquimia antes.	Speaker=Orik
+conversation_b2hjyc_text	Se voces, gente boa, nao se importam, gostaria de acompanha-los a esta Faculdade de Alquimia.	Speaker=Orik
+conversation_t10fjc_text	Tudo bem equipe!	Speaker=Armilly
+conversation_dapb3g_text	Se houver mais viloes para vencer, inscreva-me! Vou mostrar ao Guild Master... vou faze-lo mudar de ideia!	Speaker=Armilly
+
+# ch2_the_long_walk_arrive_01		
+conversation_orvnnt_text	Essa foi uma caminhada rapida.	Speaker=Orik
+
+# locked_gate		
+conversation_1xdknb_text	Ah, o ferro forjado de um condomínio devidamente fechado!	Speaker=Orik
+conversation_pp8o5v_text	E uma fechadura grande, resistente e brilhantemente tortuosa. Bravo!	Speaker=Orik
+conversation_9nczpd_text	O-o que? O portao da faculdade nunca foi trancado!	Speaker=Copernica
+conversation_qu1y70_text	A vizinhanca ficou difícil, talvez?	Speaker=Orik
+conversation_uzj1wd_text	Parece que alguem deu azar a isso...	Speaker=Armilly
+
+# locked_gate_02		
+conversation_h9mcvw_text	Sim, nao vai mudar.	Speaker=Armilly
+conversation_osy1uw_text	Isso... isso e {format emphasis} INSANO! {format reset}	Speaker=Copernica
+conversation_oo0bh3_text	O público sempre teve liberdade para dar um passeio no parque para se inspirar na atmosfera criativa, ou-	Speaker=Copernica
+conversation_m86ns0_text	Ei, idiotas, voces terminarao logo ou devemos comprar pipoca?	Speaker=???
+conversation_9e848k_text	Huh? Quem disse isso?	Speaker=Copernica
+conversation_sphmyl_text	Aponte seus olhos para ca.	Speaker=???
+
+# purples_introduced		
+conversation_kzjs0r_text	Íamos procurar coisas legais quando ouvimos sua confusao.	Speaker=Tarah
+conversation_7wc3d4_text	Hum, ola.	Speaker=Thayne
+conversation_pak1b7_text	Nao esperava muito, mas descobri que voce e bastante divertido.	Speaker=Tarah
+conversation_p9k83s_text	Procure por legal... Voce esta aqui para roubar?	Speaker=Orik
+conversation_tosmd0_text	Tssk, so e roubo se voce for pego.	Speaker=Tarah
+conversation_u1jolr_text	C-como voce entrou?!	Speaker=Copernica
+conversation_py46xn_text	"""Compramos um estranho """"Jimmy root"""" de um druida em casa e o usamos na fechadura."""	Speaker=Tarah
+conversation_2bm39n_text	Que bom que voce fechou atras de voce...	Speaker=Galleo
+conversation_mf6tud_text	Ah, por mais que eu adorasse ficar e tagarelar, ha muitos universitarios ricos aqui prontos para escolher.	Speaker=Tarah
+conversation_qkhjgs_text	Toodle-oo.	Speaker=Tarah
+conversation_ipnyvt_text	Hum, tchau.	Speaker=Thayne
+
+# get_ingredients_quest		
+conversation_e5pqty_text	Agora vejo como pode ter surgido a necessidade de uma fechadura azarada.	Speaker=Orik
+conversation_yfp2im_text	Ah! A {format emphasis}NERVE{format reset} para roubar de uma escola! {format emphasis}MINHA escola{format reset}!	Speaker=Copernica
+conversation_ccab48_text	Encare os fatos, aquele lugar pomposo tem muitas coisas propensas a roubos.	Speaker=Galleo
+conversation_p5qfpy_text	eu nao ouvi isso...	Speaker=Copernica
+conversation_ll0la7_text	Ei, talvez pudessemos tentar algo do Manual do Heroi!	Speaker=Armilly
+conversation_gs28ck_text	Vamos, Galleo, {format emphasis} TOSS ME! {format reset}	Speaker=Armilly
+conversation_voyqwd_text	O que sou eu, uma catapulta?	Speaker=Galleo
+conversation_h3vuv9_text	Nossa, e acampamento de verao de novo...	Speaker=Galleo
+conversation_9p1t5e_text	Uma catapulta, isso e ainda mais {format emphasis}BRILHANTE!{format reset}	Speaker=Armilly
+conversation_0nr294_text	Aquelas arvores grandes e estranhas que vimos no caminho para ca pareciam robustas o suficiente para...	Speaker=Armilly
+conversation_8orebf_text	Essas arvores ja foram plantadas pelos fundadores do Colegio, e nao as vou cortar para construir uma {format emphasis}CATAPULT!{format reset}	Speaker=Copernica
+conversation_w0bbd8_text	Ao contrario de alguns de nos, prefiro usar a cabeca para pensar do que como um projetil.	Speaker=Copernica
+conversation_o7axmr_text	Agora, para resolver a fechadura...	Speaker=Copernica
+conversation_s89j6a_text	"""Aqueles penetras falaram sobre um """"Jimmy root""""."""	Speaker=Copernica
+conversation_wi6udq_text	Normalmente nao me preocupo com essa baboseira de druida, mas...	Speaker=Copernica
+conversation_jp2vad_text	Dizem que um infame alquimista roubou uma muda de raiz dos druidas...	Speaker=Copernica
+conversation_ad4mdp_text	... e plantou-o bem no fundo de Astray Woods, uma parte coberta de vegetacao do parque original.	Speaker=Copernica
+conversation_arx6rs_text	So pode ser usado uma vez, mas supostamente desbloqueia qualquer coisa. Ate mesmo engenhocas azaradas, enfeiticadas ou melhoradas.	Speaker=Copernica
+conversation_pkk3el_text	Isso parece super pratico! Por que as pessoas nao os usam o tempo todo?	Speaker=Armilly
+conversation_aqa7om_text	Alem da raiz ser extremamente rara, voce quer dizer? Os únicos nao-druidas que sabem disso sao todos os alquimistas...	Speaker=Copernica
+conversation_2vpca4_text	... e eles preferem ficar sentados em seus laboratorios confortaveis do que se perder em uma floresta perigosa.	Speaker=Copernica
+conversation_mtcb9a_text	No momento, vejo isso como nossa única opcao.	Speaker=Copernica
+conversation_0y3c4e_text	Smashing, entao o jogo esta em andamento!	Speaker=Orik
+conversation_gd2gjf_text	Ainda acho que uma catapulta teria funcionado...	Speaker=Armilly
+
+# ch2_opening_gate_02		
+conversation_0v37la_text	Notavel!	Speaker=Orik
+conversation_kgd670_text	Fez o que deveria.	Speaker=Copernica
+conversation_ise0uo_text	Tudo bem, vamos para o predio principal.	Speaker=Copernica
+
+# alchemy_intro		
+conversation_tyyu24_text	Uau, depois de fazer o meu melhor para deixar as algemas deste lugar para tras...	Speaker=Copernica
+conversation_pu85bf_text	... Eu assaltei meu caminho de volta.	Speaker=Copernica
+conversation_j4blzm_text	Oh, Copernica... Estou feliz que voce nao seja como esses pirralhos esnobes.	Speaker=Armilly
+conversation_r1jha7_text	Tudo bem.	Speaker=Copernica
+conversation_hcq43v_text	Certo, de volta a escola. Vamos fazer isso.	Speaker=Copernica
+
+# ch2_alchemy_announcement_01		
+conversation_u5z5of_text	Atencao, todos os alunos! Por decreto da sua diretora...	Speaker=Loose Lips of Alloqui
+conversation_ccuc1q_text	"""Disciplina Burner"""" e removida da lista de cursos e substituída por """"Corpo, alma e ouro""""."""	Speaker=Loose Lips of Alloqui
+conversation_4okq0u_text	Huh? Que tipo de licao e-	Speaker=Armilly
+conversation_qcw82f_text	I-isto e... Parece quase como... como...	Speaker=Copernica
+conversation_1rikju_text	Essa voz tocou voce?	Speaker=Orik
+conversation_lnhfo9_text	E-eu... nao tenho certeza. De qualquer forma, vamos em frente.	Speaker=Copernica
+conversation_3pb8qs_text	Confuso...	Speaker=Orik
+
+# ch2_alchemy_recruit_purple_03		
+conversation_624bpo_text	Falando em pegos, isso faz de voces ladroes?	Speaker=Galleo
+conversation_ifwya5_text	Muito engracado, cara de sapo.	Speaker=Tarah
+conversation_948rht_text	E estamos no meio de uma coisa aqui, entao se voce nao se importa em se perder...?	Speaker=Tarah
+conversation_nrj8gv_text	"""Estou tentando entender onde voce encontrou um """"Navigator Prism"""" em primeiro lugar."	Speaker=Copernica
+conversation_fhxgao_text	Oh sim? Que tal voce pensar nisso...?	Speaker=Tarah
+conversation_3ijcg9_text	Acalmem-se a todos, tenho certeza que podemos resolver nossas diferencas e transformar esta situacao em vantagem mútua.	Speaker=Orik
+conversation_o5oxbt_text	Ficar do lado dos bandidos?	Speaker=Galleo
+conversation_0q2jow_text	Bem, os dois parecem engenhosos o suficiente para saberem se orientar, independentemente de truques e armadilhas. Eles poderiam ser aliados úteis.	Speaker=Orik
+conversation_jhuidh_text	Hmpf, este lugar nao e nada comparado as catacumbas labirínticas de casa. Nao queremos {format emphasis} OU {format reset} precisamos de voce-	Speaker=Tarah
+conversation_myl04q_text	"""{format enfase}WOOHOO!{format reset} """"Nossos herois aproveitaram a chance de expandir sua equipe {format enfase}E {format reset} para derrotar outro dragao!"""	Speaker=Armilly
+
+# ch2_alchemy_announcement_02		
+conversation_hsqafc_text	"""Atencao, todos os alunos! Conforme declarado na recentemente reformada """"Lei de Educacao em Alquimia""""..."""	Speaker=Loose Lips of Alloqui
+conversation_dqoyog_text	Qualquer violacao da integridade academica esta sujeita nao apenas a liberdade condicional...	Speaker=Loose Lips of Alloqui
+conversation_0ior6a_text	... mas tambem remar.	Speaker=Loose Lips of Alloqui
+conversation_dim9q6_text	G-gole! Isso e {format emphasis} LOUCO! {format reset}	Speaker=Copernica
+conversation_7qg1b0_text	{format emphasis} DEVE {format reset} ser ela, mas... por que?	Speaker=Copernica
+conversation_2o7x4l_text	Parece que cada novo par de labios faz com que suas apreensoes aumentem?	Speaker=Orik
+conversation_xlwxsj_text	Eles fazem... e isso me incomoda.	Speaker=Copernica
+conversation_vhj5al_text	Intrigante!	Speaker=Orik
+conversation_cq610k_text	Voce vai parar com esses latidos nervosos?	Speaker=Galleo
+
+# ch2_alchemy_announcement_03		
+conversation_m1p3ow_text	Atencao, todos os alunos! Chegou ao meu conhecimento que temos um grupo de delinquentes externos atormentando nosso campus.	Speaker=Loose Lips of Alloqui
+conversation_iuxp9b_text	Eles estao falando sobre nos.	Speaker=Tarah
+conversation_b38g0s_text	Esses delinquentes sao aconselhados a se entregar. Caso contrario, eles devem ser apreendidos imediatamente...	Speaker=Loose Lips of Alloqui
+conversation_9jgvzk_text	...com qualquer forca considerada necessaria.	Speaker=Loose Lips of Alloqui
+conversation_w5r65m_text	Elegante.	Speaker=Tarah
+conversation_q9ohai_text	Nao e assim que o decreto tradicional trataria as coisas...	Speaker=Copernica
+conversation_2308iu_text	Mas {format emphasis}ELA{format reset} nunca foi muito tradicional...	Speaker=Copernica
+conversation_piq3qo_text	A trama se complica!	Speaker=Orik
+conversation_pvpagx_text	Eu juro, vou colocar voce de volta naquela jaula...	Speaker=Galleo
+
+# canary_knight_ambush_02		
+conversation_8zhlm6_text	{format emphasis}A-HA!{format reset}	Speaker=Captain Canary
+conversation_036vxx_text	Abaixe-se e entregue todas as suas armas e objetos de valor.	Speaker=Captain Canary
+conversation_c9mctr_text	{format emphasis} VOCe!! {format reset}	Speaker=Captain Canary
+conversation_lc05zo_text	{format emphasis}VOCe{format reset} de novo?	Speaker=Galleo
+conversation_vg9beo_text	O exercito do Vazio se rebaixou tanto a ponto de recorrer a assaltos comuns nas estradas?	Speaker=Orik
+conversation_a33bti_text	Bem, na verdade nao... Depois de perder duas vezes para voces, eles me expulsaram...	Speaker=Captain Canary
+conversation_6qorq5_text	Entao, hum, apenas entregue todos os seus objetos de valor.	Speaker=Captain Canary
+conversation_fazfso_text	Aqui vamos nos outra vez! Terceira vez e o charme, ne!	Speaker=Armilly
+
+# canary_knight_defeated_again_01		
+conversation_0ycs3j_text	Va embora!	Speaker=Captain Canary
+
+# druid_bob_introduction_01		
+conversation_8vj1am_text	Ah, viajantes credulos!	Speaker=Archdruid Bob Lord IV
+conversation_3xxhuk_text	Eu, Arquidruida Bob Lord IV, saúdo voces, boas pessoas, no espírito da lua velada.	Speaker=Archdruid Bob Lord IV
+conversation_joijai_text	Pfft, druida bobagem.	Speaker=Copernica
+conversation_ou6gwt_text	Ah, um Alquimista? Geralmente nao recebemos muitos de sua especie aqui.	Speaker=Archdruid Bob Lord IV
+conversation_t0p247_text	E vejo que voce conheceu alguns dos... notaveis ​​por aqui.	Speaker=Archdruid Bob Lord IV
+conversation_qwwkdc_text	Ah, que bom ver voce de novo, Bob.	Speaker=Tarah
+conversation_j96vcf_text	"""Voce conseguiu alguma utilidade para aquele """"Jimmy root""""?"""	Speaker=Archdruid Bob Lord IV
+conversation_yeare7_text	Sim, funcionou e depois secou e murchou.	Speaker=Tarah
+conversation_gxp5ly_text	E o prisma? Se voce nao precisar mais dele, talvez considere vende-lo de volta? Por um terco do preco, e claro.	Speaker=Archdruid Bob Lord IV
+conversation_59usjw_text	Nao posso... Foi comido por um dragao.	Speaker=Tarah
+conversation_ex5esy_text	Entendo... Bem, eles podem ser bastante irritados.	Speaker=Archdruid Bob Lord IV
+conversation_7gr6m6_text	Bob, foi? Entao voce deveria ser o cara responsavel pelas informacoes por aqui.	Speaker=Copernica
+conversation_f9ftj1_text	Cara, cara? Eu gostaria de me ver mais como um patrono da cidade.	Speaker=Archdruid Bob Lord IV
+conversation_rcxudo_text	Aqui vai ele...	Speaker=Tarah
+conversation_7f1566_text	Nos, druidas, transformamos essas ruínas em uma sociedade agrícola prospera, beneficiando-nos do apice semanal da Lua.	Speaker=Archdruid Bob Lord IV
+conversation_e2i24b_text	Semanalmente? Voce esta insinuando que o ciclo lunar e diferente aqui?	Speaker=Orik
+conversation_uag7pa_text	Como isso e mesmo-	Speaker=Orik
+conversation_dilfm3_text	Prefiro olhar para a lua e ve-la meio cheia do que meio vazia, sabe o que estou dizendo?	Speaker=Archdruid Bob Lord IV
+conversation_49lzwb_text	Nao e assim-	Speaker=Orik
+conversation_2yh8fw_text	Honrando a generosidade da lua, valorizamos o seu impacto na natureza destilando um suco especial.	Speaker=Archdruid Bob Lord IV
+conversation_pkg34d_text	"""Um """"moonjuice"""", se voce preferir, isso e generosidade distribuída... generosidade..."""	Speaker=Archdruid Bob Lord IV
+conversation_8421sf_text	... {format emphasis}RICAMENTE{format reset} entre nossos vizinhos em ruínas.	Speaker=Archdruid Bob Lord IV
+conversation_8w0b96_text	Suco lunar?	Speaker=Galleo
+conversation_1aqqcv_text	Traz todos os bardos para o quintal!	Speaker=Archdruid Bob Lord IV Notes=It brings all the bards to the yard! - Pun and reference to Kelis song aMy milkshake brings all the boys to the yard.a
+conversation_uasxos_text	Cada novo barril e celebrado com música e danca em torno da nossa arvore Sagrada, seguida de uma corrida rapida pelos campos.	Speaker=Archdruid Bob Lord IV
+conversation_gv5xwd_text	Completamente nu.	Speaker=Archdruid Bob Lord IV
+conversation_mkqa42_text	{format emphasis}COMPLETAMENTE{format reset} nu?	Speaker=Galleo
+conversation_8bwkah_text	Voce deveria se juntar a nos no proximo ciclo, sera epico!	Speaker=Archdruid Bob Lord IV
+conversation_krgvw8_text	Bem, Bob... Posso te chamar de Bob? Isso soa-	Speaker=Galleo
+conversation_moq431_text	{format emphasis}NaO VAMOS ENTRAR EM NENHUM DOS SEUS HOCUS POCUS!{format reset}	Speaker=Copernica
+conversation_3cq8th_text	Uma vez, acordei a beira do rio...	Speaker=Archdruid Bob Lord IV
+conversation_lemu1n_text	... e quando me inclinei para beber, vi que estava com cara de cavalo.	Speaker=Archdruid Bob Lord IV
+conversation_pc2wm0_text	Hmpf, a cara de vergonha que voce quer dizer.	Speaker=Copernica
+conversation_xr9sfn_text	Nao, literalmente a cara de um cavalo.	Speaker=Archdruid Bob Lord IV
+conversation_nm9yj6_text	Eca...	Speaker=Armilly
+conversation_inp8fd_text	Mas onde estao meus modos?	Speaker=Archdruid Bob Lord IV
+conversation_ue41s2_text	Deixe-me lhe dar uma amostra dos nossos deliciosos produtos!	Speaker=Archdruid Bob Lord IV
+conversation_lhiqx3_text	"""Estamos {format emphasis}NaO{format reset} interessados em seu """"moonjuice"""", sua abordagem distorcida de campista feliz ou-"""	Speaker=Copernica
+conversation_pmdhlc_text	Sluuuuuuuuuuuuurp!	Speaker=Galleo
+conversation_2m1q7o_text	Ah, mas por uma questao de...	Speaker=Copernica
+conversation_f3bbi7_text	Voce poderia {format emphasis}PARAR DE SLURPING{format reset} para que possamos comecar a procurar pelo Necronomicog!	Speaker=Copernica
+conversation_x9ym8g_text	Hum, o que e isso?	Speaker=Archdruid Bob Lord IV
+conversation_h4znlp_text	Procuramos informacoes sobre o Necronomicog. e por isso que estamos aqui.	Speaker=Copernica
+conversation_0pcge7_text	Ah... Esta enterrado em algum lugar embaixo da cidade, nem eu sei exatamente onde esta.	Speaker=Archdruid Bob Lord IV
+conversation_pjqe2z_text	Deveria ter alterado consideravelmente seu entorno.	Speaker=Orik
+conversation_s3laa4_text	Voce saberia se algum local se distingue como particularmente sombrio? 	Speaker=Orik
+conversation_fhlmq2_text	Um lugar que as pessoas evitam ou onde crescem plantas estranhas?	Speaker=Orik
+conversation_rj4flw_text	Isso descreve praticamente toda a cidade.	Speaker=Archdruid Bob Lord IV
+conversation_0vj1c4_text	Mas talvez as partes do norte sejam um pouco mais degradadas que o resto. As pessoas geralmente os evitam por algum motivo.	Speaker=Archdruid Bob Lord IV
+conversation_vw2ap7_text	Sim, especialmente o antigo mosteiro e seus arredores. e o lugar perfeito para se livrar de coisas velhas das quais voce deseja se livrar.	Speaker=Tarah
+conversation_ac9ttk_text	Ou mantenha-se seguro ate precisar deles. O mosteiro geralmente esta trancado.	Speaker=Archdruid Bob Lord IV
+conversation_shud95_text	Agora, se me der licenca, tenho alguns, uh... assuntos arquidruidas para resolver.	Speaker=Archdruid Bob Lord IV
+
+# ch3_searchcursed_orphanage_01		
+conversation_spin5q_text	Ha alguns edifícios muito cansados ​​por aqui.	Speaker=Galleo
+
+# ch3_searchcursed_orphanage_02		
+conversation_9608j6_text	Na verdade, mas voce ainda pode identificar uma arquitetura bastante bonita por baixo do cansaco.	Speaker=Orik
+conversation_3dge8s_text	Este fixador superior aqui parece interessante.	Speaker=Galleo
+conversation_jq7k6j_text	Eh... nao fique atras, vamos continuar procurando.	Speaker=Tarah
+conversation_ys8bf1_text	Deve ter sido uma grande luta crescer por aqui.	Speaker=Orik
+
+# ch3_searchcursed_orphanage_03		
+conversation_x9kpr9_text	Bem... nao apenas por aqui, neste mesmo lugar.	Speaker=Tarah
+
+# ch3_searchcursed_orphanage_04		
+conversation_o3wojw_text	Voce quer dizer esse barraco?	Speaker=Galleo
+conversation_mn89jb_text	...	Speaker=Tarah
+conversation_fnf3md_text	"""Esta """"barraca"""" e o antigo orfanato da cidade."""	Speaker=Tarah
+conversation_ty5oz4_text	Ah...	Speaker=Galleo
+conversation_tf40b9_text	"""Nao prestem atencao nele, ele sofre de um caso grave de """"pe-na-boca""""."""	Speaker=Copernica
+conversation_49zeeb_text	Tudo bem.	Speaker=Tarah
+conversation_9x9j0l_text	Engracado, este lugar e provavelmente o mais proximo que podemos chamar de lar...	Speaker=Tarah
+conversation_qvvqza_text	... mas os gerentes nao eram muito parentais.	Speaker=Thayne
+conversation_is87fl_text	Eles nao trataram voce de maneira adequada?	Speaker=Orik
+conversation_3lejvq_text	Eles nos alugaram para uma gangue de mercenarios que trabalhava nas cidades em expansao do sul.	Speaker=Tarah
+conversation_hgc4ob_text	Repetidamente...	Speaker=Thayne
+
+# ch3_searchcursed_orphanage_05		
+conversation_va8bc0_text	{format emphasis}O QUe?!{format reset}	Speaker=Copernica
+conversation_hk0h03_text	Ladroes pequenos o suficiente para entrar furtivamente em estabelecimentos sofisticados e abrir por dentro sempre foram muito procurados.	Speaker=Tarah
+conversation_6o38oe_text	Eventualmente, fizemos trilhas para sempre e partimos por conta propria.	Speaker=Tarah
+conversation_vhuato_text	"""Entao, se todos ja se cansaram de"" ""This Is Your Life"""" por enquanto..."""	Speaker=Tarah
+conversation_832q2a_text	... Eu sugiro que continuemos andando.	Speaker=Tarah
+conversation_cmxwor_text	"""Pe na boca, nossos herois decidiram mancar em direcao a gloria!"""	Speaker=Armilly
+conversation_mxszuz_text	...	Speaker=Galleo
+
+# church_dragon_06		
+conversation_hc01ne_text	Sinta aquela {format emphasis}STEAM RUSH!{format reset}	Speaker=Armilly
+conversation_o38cdf_text	Pare com isso, ainda nao encontramos o Necronomicog.	Speaker=Copernica
+conversation_nluiyh_text	Pelo menos nao pagamos nada a Bob pelas informacoes inúteis que nos trouxeram ate aqui.	Speaker=Tarah
+conversation_3wowty_text	Pareceu-me que ele sabia um pouco mais do que deixava transparecer. Talvez devessemos voltar e ser um pouco mais persuasivos.	Speaker=Orik
+conversation_duhepd_text	"""Depois de derrotar outro dragao, nossos herois decidiram retornar ao autoproclamado patrono da cidade."""	Speaker=Armilly
+
+# ch3_bob_colosseum_03		
+conversation_779hje_text	Ja voltou?	Speaker=Archdruid Bob Lord IV
+conversation_uiol6f_text	Acontece que, Bob, voce nos mandou direto para a cova de um dragao.	Speaker=Copernica
+conversation_frqoyl_text	Mas nao se preocupe, nos vencemos isso para voce!	Speaker=Armilly
+conversation_y0zq52_text	Voce {format emphasis} MATOU {format reset} meu dragao?	Speaker=Archdruid Bob Lord IV
+conversation_l7yz3i_text	Mas coloquei la para mante-lo seguro, precisava dele para pagar ao diretor do Coliseu!	Speaker=Archdruid Bob Lord IV
+conversation_512caa_text	Agora voce realmente me colocou em apuros... Ele e muito desagradavel e tem todos esses guardas que-	Speaker=Archdruid Bob Lord IV
+conversation_6medvv_text	Sobre o que voce esta tagarelando? Quem e esse cara? E que coliseu?	Speaker=Tarah
+conversation_rdznh6_text	Ele chegou aqui na mesma epoca em que voce se aventurou, acabou de se mudar para o meu territorio.	Speaker=Archdruid Bob Lord IV
+conversation_r7gn8u_text	Quase da noite para o dia, ele transformou a antiga casa de leiloes em uma arena e-	Speaker=Archdruid Bob Lord IV
+conversation_ijwh3w_text	Basta nos dizer onde o Necronomicog ja esta!	Speaker=Copernica
+conversation_wxuct9_text	Bem, ele e corrupto ate a medula!	Speaker=Archdruid Bob Lord IV
+conversation_smyek1_text	Se alguem por aqui sabe alguma coisa sobre um artefato antigo que corrompeu os coracoes e as mentes das pessoas, aposto que ele!	Speaker=Archdruid Bob Lord IV
+conversation_ge4zqi_text	E se voce ja esta indo para la... talvez voce possa dizer a ele que vai demorar um pouco ate que eu consiga um novo dragao?	Speaker=Archdruid Bob Lord IV
+conversation_pnhsbo_text	Tenho certeza que ele sera razoavel sobre isso... 	Speaker=Archdruid Bob Lord IV
+
+# ch3_cursedtree_boss_defeated		
+conversation_2cmwgz_text	{format emphasis} WOOHOO! {format reset} So latido e sem mordida!	Speaker=Armilly
+conversation_hwlvgy_text	E agora, o Necronomicog nos espera neste... buraco?	Speaker=Copernica
+conversation_z2jqfc_text	So ha uma maneira de descobrir.	Speaker=Armilly
+
+# ch3_cursedtree_gilgamech_steal_cog_01		
+conversation_5yyzr6_text	Voce esta cercado. Fique onde voce esta!	Speaker=Void Soldiers
+conversation_6kq19k_text	Oh sucata!	Speaker=Tarah
+conversation_hm3kpb_text	e o exercito do Vazio!	Speaker=Copernica
+conversation_ktqubu_text	"""Sem hesitar, nossos herois avaliaram a situacao e se prepararam para-"""	Speaker=Armilly
+conversation_hu1rxg_text	Acho que e melhor ficarmos calmos. Muito calmo.	Speaker=Copernica
+conversation_tzgz5o_text	O Lorde das Trevas se aproxima, abram caminho! Todos saudam o Lorde das Trevas!	Speaker=Void Soldiers
+conversation_0uti49_text	Bem, bem, o que temos aqui?	Speaker=Dark, Mysterious Voice
+
+# ch3_cursedtree_gilgamech_steal_cog_02		
+conversation_nz6sds_text	Um curioso grupo de cacadores de fortuna, sem dúvida liderados por suas crencas equivocadas e...	Speaker=The Dark Lord
+conversation_rhvtch_text	{format emphasis}VOCe.{format reset}	Speaker=The Dark Lord
+conversation_30xmjj_text	Ola, velho amigo.	Speaker=Orik
+
+# ch3_cursedtree_gilgamech_steal_cog_02b		
+conversation_kpvge0_text	{format emphasis}O QUe?!{format reset}	Speaker=Armilly
+conversation_3fjycb_text	Parece que voce fez meu trabalho por mim.	Speaker=The Dark Lord
+conversation_vdh0se_text	Depois de mil anos, eu nunca imaginaria {format emphasis} VOCe {format reset} diante de {format emphasis}EU {format reset} tao corajoso com o Necronomicog ja ativado.	Speaker=The Dark Lord
+conversation_kdbeoj_text	Mas aqui estou.	Speaker=Orik
+conversation_biarj1_text	"""Aqui esta voce, aqui estamos nos... """"Em um sonho de silencio, em uma noite reconfortante, as engrenagens do tempo sem fim param para recuperar o fôlego."""	Speaker=The Dark Lord
+
+# ch3_cursedtree_gilgamech_steal_cog_03		
+conversation_ld4uov_text	Esse versículo! e... Voce e Gilgamech, o verdadeiro heroi antigo!	Speaker=Armilly
+conversation_to1w6o_text	{format emphasis}O QUe?!{format reset}	Speaker=Copernica
+conversation_pddurt_text	Hmpf, pelo menos {format emphasis} ALGUeM {format reset} lembra {format emphasis} QUEM {format reset} salvou o mundo da aniquilacao total.	Speaker=Gilgamech
+conversation_5a8lrm_text	Mas ainda nao e suficiente, Orik.	Speaker=Gilgamech
+conversation_5kc4t2_text	Mas este grupo e a prova de que eu estava certo. O verdadeiro heroísmo nunca desapareceu completamente. 	Speaker=Orik
+conversation_bjca56_text	Eles acordaram o Necronomicog de seu sono. Reagiu aos seus atos e qualidades!	Speaker=Orik
+conversation_3fb6lb_text	Pensei ter sido claro quando coloquei voce naquela jaula. Estou farto do seu raciocínio tolo.	Speaker=Gilgamech
+conversation_ciktc4_text	Seu grupo nada mais e do que uma excecao.	Speaker=Gilgamech
+conversation_7jgf9f_text	Tenho que admitir, fiquei um pouco preocupado quando voce derrotou meu alquimista passaro raro.	Speaker=Gilgamech
+conversation_uu56k5_text	Ela me prometeu que se eu reunisse um número suficiente desses Herois da Guilda inúteis, ela seria capaz de despertar o Necronomicog para mim.	Speaker=Gilgamech
+conversation_nwuier_text	Se {format emphasis} ELA {format reset} conseguiu fazer isso sem verdadeiros herois, entao seu bando nao prova nada.	Speaker=Gilgamech
+conversation_tig9ru_text	Mas pelo menos voce me poupou o trabalho de encontrar um novo mestre alquimista.	Speaker=Gilgamech
+conversation_68vb3w_text	Os feitos deste grupo provam {format emphasis} TUDO! {format reset} Pequenas faíscas de heroísmo podem se transformar em grandes mudancas!	Speaker=Orik
+conversation_3kyhx7_text	Mudar o mundo exige um ato real e potente de verdadeiro heroísmo.	Speaker=Gilgamech
+conversation_7urni9_text	Um farol para romper a escuridao, nao uma pequena faísca.	Speaker=Gilgamech
+conversation_yl92p1_text	O estado corrupto da sociedade nao pode ser contestado, basta ver quao facilmente eu poderia reunir este exercito maligno.	Speaker=Gilgamech
+
+# ch3_cursedtree_gilgamech_steal_cog_04		
+conversation_b12ekc_text	Ele esta falando sobre nos! Viva o Lorde das Trevas!	Speaker=Void Soldiers
+conversation_9ctxeq_text	Bah, esses fantoches de vontade fraca que se agarram a mim apenas sublinham a obscuridade pela qual devemos caminhar.	Speaker=Gilgamech
+conversation_oh23ef_text	So eu posso consertar as coisas, assim como fiz antes.	Speaker=Gilgamech
+conversation_v0v6mt_text	Voce ficou ao meu lado entao, Orik. Agora me de o Necronomicog e vamos remodelar este mundo juntos!	Speaker=Gilgamech
+conversation_3nq6m0_text	Eu sei que voce esta triste porque sente que as pessoas se esqueceram completamente do seu heroísmo, mas isso nao e sobre voce!	Speaker=Orik
+conversation_pcj9k2_text	Nao tenho tempo para essa tagarelice sem sentido! {format emphasis}EU SOU O FAROL!{format reset}	Speaker=Gilgamech
+conversation_oj5y8s_text	E ja que voce nao vai entregar o Necronomicog de boa vontade, velho amigo, voce me forca.	Speaker=Gilgamech
+
+# ch3_cursedtree_gilgamech_steal_cog_05		
+conversation_lpjxbf_text	O-o que e... isso... Nao consigo... me mover...!	Speaker=Copernica
+
+# ch3_cursedtree_gilgamech_steal_cog_06		
+conversation_w7kgua_text	Agora, com o Necronomicog em minhas maos, e hora de nos retirarmos para os preparativos finais.	Speaker=Gilgamech
+conversation_yoinmq_text	A mao alta do destino chama.	Speaker=Gilgamech
+
+# ch3_cursedtree_gilgamech_steal_cog_07		
+conversation_7xzu44_text	O Lorde das Trevas parte, abram caminho! Todos saudam o Lorde das Trevas!	Speaker=Void Soldiers
+
+# ch3_cursedtree_gilgamech_steal_cog_08		
+conversation_pshj35_text	M-mas... voce e... o... h-heroi... Nao... va...	Speaker=Armilly
+conversation_skbiy9_text	Por favor...	Speaker=Armilly
+
+# ch1_defeated_coglin		
+conversation_48nb8n_text	Facil como uma torta de cogumelos! Hum... Torta...	Speaker=Armilly
+conversation_6cpoy2_text	Nos claramente entramos no territorio de Coglin aqui.	Speaker=Copernica
+conversation_4m32ec_text	Vamos tentar sair inteiros, ok?	Speaker=Copernica
+conversation_em1zp1_text	Voce acha que ha mais deles? {format emphasis}INCRÍVEL!{format reset}	Speaker=Armilly
+conversation_x7gsvu_text	e como pastorear um pequeno tornado...	Speaker=Copernica
+
+# ch1_mushroom_seemushrooms1		
+conversation_99763r_text	Espere!! Pode ser...?	Speaker=Copernica
+
+# ch1_mushroom_seemushrooms2		
+conversation_rfrzih_text	O soprador de hortela-pimenta!	Speaker=Copernica
+conversation_74db9w_text	e ainda mais majestoso do que eu poderia imaginar!	Speaker=Copernica
+conversation_0jr86z_text	O sucesso tem cheiro de hortela!	Speaker=Armilly
+conversation_lwai7r_text	Sera como tomar cafe da manha, sobremesa {format emphasis} E {format reset} escovar os dentes ao mesmo tempo!	Speaker=Armilly
+conversation_83unxk_text	{format emphasis}NaO VAMOS...{format reset} quer saber, vamos pega-lo e sair daqui.	Speaker=Copernica
+
+# voidsoldiers_defeated_prepareyourself		
+conversation_rq1nbo_text	Alguem esta vindo! {format emphasis}EN GARDE{format reset}, seus piromaníacos!	Speaker=Armilly
+
+# ch1_mushroom_usemushroom1		
+conversation_vj6pfa_text	"""Assim como as engrenagens do tempo sem fim, nossos herois pararam para recuperar o fôlego."""	Speaker=Armilly
+conversation_tndyg7_text	"""Com seu premio perfumado de hortela-pimenta em maos, eles prepararam suas espadas..."""	Speaker=Armilly
+conversation_45yv80_text	{format emphasis}MaOS FORA!{format reset} Este soprador de hortela-pimenta limpara o mofo do funil no poco antigo. Estamos ajudando toda a vila!	Speaker=Copernica
+conversation_hvsye8_text	Voce precisa seca-lo inteiro para extrair tudo-	Speaker=Copernica
+conversation_eo3i2u_text	Uau! Voce ouviu isso?	Speaker=Copernica
+conversation_67mfie_text	Nao consigo evitar, esse aroma doce e fresco me deixa com mais fome a cada segundo!	Speaker=Armilly
+conversation_qk1x37_text	Acho que nao foi sua barriga...	Speaker=Copernica
+
+# ch1_mushroom_usemushroom2		
+conversation_8q7fm0_text	Ah, droga.	Speaker=Copernica
+conversation_6lk7o1_text	Uau, eu sei o que voce vai dizer, mas imagine quanto ensopado poderíamos-	Speaker=Armilly
+conversation_l82xv4_text	{format angry}HRRAAAAAHH!{format reset}	Speaker=Gomphus
+conversation_qhwlfc_text	Eeeek! 	Speaker=Copernica
+conversation_g28rw0_text	{format emphasis}MEUS COGUMELOS!{format reset} Quem se atreve a roubar os lindos cogumelos de Gomphus?!	Speaker=Gomphus
+conversation_vxaopk_text	Calma, chefe, estamos aqui apenas para escolher alguns destes-	Speaker=Armilly
+conversation_61tpwc_text	... cogumelos inocentes e desavisados? {format emphasis}RAVAGERS!{format reset}	Speaker=Gomphus
+conversation_gnkphi_text	E-eu nao sou um devastador, sou um alquimista!	Speaker=Copernica
+conversation_43v7q7_text	Gomphus nao se importa, Gomphus vai te ensinar a nao {format emphasis} SAQUEAR A NATUREZA! {format reset}	Speaker=Gomphus
+
+# ch1_mushroom_usemushroom3		
+conversation_phpdfj_text	Ha! Nem sequer suei.	Speaker=Armilly
+conversation_yknj1y_text	Serei aceito na Guilda em pouco tempo.	Speaker=Armilly
+conversation_w7pc73_text	Eu deixei voce ir ate a floresta e {format emphasis} VOCe A TRANSFORMA EM UM CLUBE DE LUTA!! {format reset}	Speaker=Copernica
+conversation_izlkyg_text	Ei, voce queria experimentar a natureza na pratica, certo?	Speaker=Armilly
+conversation_32fofw_text	Sugiro que enchamos os sacos de cogumelos e voltemos para a aldeia.	Speaker=Armilly
+conversation_65sq0i_text	As coisas que faco para aprender...	Speaker=Copernica
+
+# ch1_mushroom_tryleave		
+conversation_8wrrh4_text	{format emphasis}EI!{format reset} Nos {format emphasis}NaO{format reset} vamos sair sem o Puffer!	Speaker=Copernica
+
+# canary_knight_intro_02		
+conversation_9f70wz_text	Voce ouviu o capitao, vamos varrer a aldeia com orgulho no peito. Uma nova ordem mundial esta proxima!	Speaker=Budge
+
+# voidsoldiers_defeated_prepareyourself_02		
+conversation_am7kxh_text	{format emphasis}ESPERE!{format reset} e Galleo!	Speaker=Copernica
+
+# ch1_mushroom_tryleave_start		
+conversation_5sfc0a_text	Ja revistamos aquela parte da floresta. Vamos tentar procurar em outro lugar.	Speaker=Copernica
+
+# ch1_mushroom_tryleave_start_alt		
+conversation_r3lshr_text	Nada la atras, exceto paus e pedras. Nem mesmo monstros para derrotar!	Speaker=Armilly
+conversation_s9626m_text	Acredite, eu olhei.	Speaker=Armilly
+
+# ch1_hero_statue_b		
+conversation_wqwhjt_text	Ate os coglins ergueram estatuas sobre Gilgamech, o Verdadeiro Heroi Antigo.	Speaker=Armilly
+conversation_1a0i51_text	A pose majestosa! O orgulho de um grande feito emana de cada corte do cinzel!	Speaker=Armilly
+conversation_yj2bzg_text	Ugh, essas estatuas estao literalmente por toda parte...	Speaker=Copernica
+conversation_db6z82_text	Claro que sao! Gilgamech salvou nosso reino da destruicao certa!	Speaker=Armilly
+conversation_3y654h_text	Ele derrotou um gigante enorme e rosnante, arrancou seu coracao maligno com as proprias maos e-	Speaker=Armilly
+conversation_phdwk8_text	"""E voce pode reviver esse exato momento em seu """"Hero's Coloring Handbook""""."""	Speaker=Copernica
+conversation_yj8a5m_text	Hmpf, pelo menos os Coglins sabem apreciar os herois do passado.	Speaker=Armilly
+conversation_3vjj3j_text	e improvavel que parecam estar mais em pilhas de lixo e madeira unidas por fios.	Speaker=Copernica
+
+# ch1_hero_statue_a		
+conversation_cupca3_text	Olha, Copernica!	Speaker=Armilly
+
+# voidsoldiers_defeated_prepareyourself_03		
+conversation_a168ez_text	Seu grande rabugento, por que nao veio conosco para a floresta?	Speaker=Armilly
+conversation_c0lbo7_text	Conhecemos esse cogumelo gigante e encontramos uma carroca legal com um-	Speaker=Armilly
+conversation_3ek9a3_text	Nao importa {format emphasis} ISSO {format reset}, o que diabos aconteceu {format emphasis}AQUI?! {format reset}	Speaker=Copernica
+
+# ch1_wrong_mushrooms1		
+conversation_cq0v58_text	Ei, isso foi facil. Tempo suficiente para prepara-los antes que o galo cante!	Speaker=Armilly
+conversation_qcsmde_text	Infelizmente, estes sao Amanitas Brushwood comuns. Estamos atras de um Peppermint Puffer, lembra?	Speaker=Copernica
+conversation_3e1tfm_text	Droga.	Speaker=Armilly
+conversation_xy76gb_text	Alem disso, eles sao venenosos, entao nao os coma.	Speaker=Copernica
+conversation_wjaqzu_text	Droga dupla!	Speaker=Armilly
+
+# saveheroes_bossdoor_locked		
+conversation_ctzgap_text	Existem dois cabos separados operando o mecanismo.	Speaker=Galleo
+conversation_jqf9hg_text	Portanto, estamos procurando pelo menos {format emphasis} DUAS {format reset} alavancas para abri-lo.	Speaker=Galleo
+
+# saveheroes_onesidedoor_a		
+conversation_6iagch_text	Hmm... Esta trancado do outro lado.	Speaker=Orik
+
+# saveheroes_onesidedoor_b		
+conversation_u0n2rz_text	Pronto, a porta esta destrancada agora.	Speaker=Orik
+
+# saveheroes_bossdoor_unlocked		
+conversation_2n09s8_text	Abra o Sesamo!	Speaker=Galleo
+conversation_nr8tc3_text	Aaah! Posso {format emphasis} QUASE CHEIRAR {format reset} meu cartao de membro da Guilda!	Speaker=Armilly
+
+# saveheroes_door_a_locked		
+conversation_9fvc46_text	"""O portao das tristezas contadas ainda estava trancado."""	Speaker=Armilly
+
+# saveheroes_door_a_unlocked		
+conversation_yvengj_text	"""A equipe de resgate continuou incansavelmente pela masmorra úmida e escura!"""	Speaker=Armilly
+
+# saveheroes_lever_door_a		
+conversation_20v0i4_text	Tudo bem! Aposto que isso abriu o portao.	Speaker=Armilly
+
+# saveheroes_shortcut		
+conversation_0jcd0i_text	Hmm... Acho que pousaremos bem perto daquele portao se pularmos aqui.	Speaker=Copernica
+
+# saveheroes_levers		
+conversation_uwfst2_text	Isso provavelmente operava um portao em algum lugar aqui.	Speaker=Galleo
+
+# ch1_ambush_coglins_a		
+conversation_5j905f_text	Ah, atire! Mais daqueles pequenos encrenqueiros.	Speaker=Copernica
+
+# ch1_ambush_coglins_b		
+conversation_s3fgxi_text	Vamos embosca-los! O Manual do Heroi descreve exatamente o que fazer em uma situacao como essa! 	Speaker=Armilly
+conversation_7abiwb_text	Sao duas paginas inteiras com diagramas de como assustar um coglin!	Speaker=Armilly
+conversation_ri6qp7_text	E?	Speaker=Copernica
+conversation_9qpaom_text	Nos nos esgueiramos por tras deles, atacamos primeiro e ganhamos vantagem!	Speaker=Armilly
+conversation_kw20rt_text	Voce deve perceber que, independentemente de qual {format enfatiza}DIRECTION{format reset} voce vier brandindo uma espada para {format enfatiza}ANYONE{format reset}, voce ainda ira assusta-los.	Speaker=Copernica
+conversation_b8cvp9_text	Uau, entao voce diz que o metodo funciona com QUALQUER PESSOA?! O livro e oTIMO!	Speaker=Armilly
+conversation_peyh6e_text	...	Speaker=Copernica
+
+# key_guard_defeated_02		
+conversation_sl2ldd_text	"""Tendo vencido o terror de tamanho pequeno e seu filhote, nossos herois retornaram para a jaula triunfalmente com o premio na mao!"""	Speaker=Armilly
+conversation_ri8n4y_text	So... nao comece a rimar, ok?	Speaker=Galleo
+
+# merchant_ch1_village		
+conversation_qsq7ae_text	Ola? Misteriosa lojista, voce esta?	Speaker=Armilly
+conversation_ra563t_text	Ah, se nao for o jovem cavaleiro da floresta e seu amigo erudito.	Speaker=Mysterious Merchant
+conversation_6dml3m_text	Um pouco pior desde a última vez que nos encontramos, embora voce pareca ter encontrado um amigo no caminho.	Speaker=Mysterious Merchant
+conversation_xek4s9_text	Esta e uma colecao de coisas que voce tem aqui.	Speaker=Galleo
+conversation_2ivzm2_text	Oh, nada tao grandioso quanto uma colecao. Bagatelas, bugigangas e bugigangas...	Speaker=Mysterious Merchant
+conversation_75hwjq_text	Apenas quaisquer probabilidades em que uma velha tenha conseguido colocar as patas, so isso.	Speaker=Mysterious Merchant
+conversation_7l6n9b_text	Que tal espadas? Eu gosto de espadas.	Speaker=Armilly
+conversation_3splnt_text	Tenho certeza que voce encontrara algo do seu agrado, fique a vontade para navegar.	Speaker=Mysterious Merchant
+
+# ch1_see_merchantwagon		
+conversation_xgdh7k_text	... e por isso que ja disse um milhao de vezes, voce deve {format enfase}NUNCA{format reset} acariciar um pato contra o vento.	Speaker=Copernica
+conversation_uvc9v9_text	Mas foi tao {format emphasis}FOFO{format reset} e {format emphasis}FLUFFY{format reset} e... {format emphasis}UM VAGaO!{format reset}	Speaker=Armilly
+conversation_sf382f_text	Um pato fofo de carroca...?	Speaker=Copernica
+
+# ch1_knock_merchantwagon		
+conversation_noe6a1_text	Ola? Ola...? Alguem aí?	Speaker=Armilly
+conversation_wiruhv_text	Talvez eles estejam fora.	Speaker=Armilly
+
+# ch1_knock_merchantwagon_02		
+conversation_dcq2ci_text	Hum? Um cavaleiro andante batendo na carroca de uma velha tao cedo?	Speaker=Mysterious Merchant
+conversation_gqsvpw_text	Desculpe incomodar. Estavamos apenas curiosos...	Speaker=Copernica
+conversation_z1jfbp_text	Voce e uma velha totalmente sabia, certo? Oh! Voce distribui missoes?! Porque estou mais do que pronto para-	Speaker=Armilly
+conversation_mf39lo_text	Haha! Nao, nao. Infelizmente, sou apenas um velho lojista viajante e a loja ainda nao esta totalmente aberta.	Speaker=Mysterious Merchant
+conversation_yjsuf0_text	Ah, estivemos em uma missao dos deuses antigos e-	Speaker=Armilly
+conversation_bvqqvz_text	Estamos escolhendo {format emphasis}COGUMELOS!{format reset}	Speaker=Copernica
+conversation_2lqpfl_text	Desculpe meu amigo, nao queríamos incomoda-lo.	Speaker=Copernica
+conversation_wvsgar_text	Ah, de jeito nenhum. Na verdade, que tipo de comerciante eu seria se deixasse voce sair sem uma pequena amostra?	Speaker=Mysterious Merchant
+conversation_19rw50_text	Oh, uma homenagem de um anciao sabio!	Speaker=Armilly
+conversation_y2gnkd_text	Acho que e o ideal para dois jovens empreendedores como voces.	Speaker=Mysterious Merchant
+conversation_33b04k_text	Adeus, e nao deixe de visitar minha loja na cidade mais tarde, quando a confusao acabar.	Speaker=Mysterious Merchant
+
+# ch1_knock_merchantwagon_03		
+conversation_6f3ndn_text	Que velhinha simpatica.	Speaker=Armilly
+conversation_sixa3l_text	"""Sim... o que ela quis dizer com """"tumulto""""?"""	Speaker=Copernica
+
+# ch1_yellow_cage_crossroads_b		
+conversation_l7e1aw_text	Tentando se aproximar de nos, hein?	Speaker=Galleo
+conversation_5t7a94_text	Claro. Eu e minha gaiola, sem falar nessa engenhoca pesada presa na arvore aqui...	Speaker=Orik
+conversation_3y44re_text	Estamos perseguindo voce ha horas.	Speaker=Orik
+conversation_bx8bpm_text	Ah.	Speaker=Galleo
+conversation_2yes0a_text	Quem e voce e por que esta aí?	Speaker=Copernica
+conversation_gsegda_text	Ah, indo direto ao assunto.	Speaker=Orik
+conversation_ffxxhe_text	O nome e Orik, ao seu humilde servico.	Speaker=Orik
+conversation_fv527c_text	E, bem, digamos apenas que uma discussao terminou com uma nota bastante ruim.	Speaker=Orik
+conversation_f6j0zg_text	Nao se preocupe com isso.	Speaker=Orik
+conversation_xo20r9_text	Com uma nota ruim?	Speaker=Galleo
+conversation_biyi9o_text	Deve ter sido uma música e tanto deixar voce trancado como um presidiario.	Speaker=Galleo
+conversation_rhpedh_text	Eu ja vi voce em algum lugar antes...	Speaker=Armilly
+conversation_3aizgz_text	Claro! O livro!	Speaker=Armilly
+conversation_rmmoux_text	Voce esta no livro! O Manual do Heroi! Olha, eu tenho isso aqui!	Speaker=Armilly
+conversation_7a2phz_text	Ah, isso foi ha muito tempo. Nada para falar, na verdade.	Speaker=Orik
+conversation_usslyy_text	Nada para falar?!	Speaker=Armilly
+conversation_f5d38q_text	Voce e {format emphasis}ORIK{format reset}, o companheiro lendario de Gilgamech, o verdadeiro heroi antigo!	Speaker=Armilly
+conversation_ppo2kt_text	O livro esta cheio de historias sobre voces dois! Como aquele onde-	Speaker=Armilly
+conversation_ww5lvm_text	Agora estou corando, mas sim, a mesma coisa. Perdoe-me por nao me levantar. 	Speaker=Orik
+conversation_52ovxa_text	Falando nisso, voce nao se importaria de me tirar daqui, nao e?	Speaker=Orik
+conversation_6se3e4_text	Ah, claro! Deixe-me apenas...	Speaker=Armilly
+conversation_kwq0ge_text	Espere. {format emphasis} ANTES de{format reset} fizermos algo precipitado, vamos parar por um segundo e considerar os fatos aqui.	Speaker=Copernica
+conversation_s4001s_text	Acabamos de conhecer um estranho mascarado no meio do nada....	Speaker=Copernica
+conversation_7dxmjw_text	...em uma gaiola.	Speaker=Copernica
+conversation_k2zrqi_text	E se este estranho enjaulado - e enfatizo a palavra {format emphasis}CAGED {format reset} - que acabamos de conhecer, estiver em conluio com aquele exercito?	Speaker=Copernica
+conversation_im6n8s_text	Eu mencionei que vi para onde aquele exercito foi?	Speaker=Orik
+conversation_gn4aen_text	Eles arrastaram uma grande jaula para o norte, atraves daquele arco, ate uma caverna.	Speaker=Orik
+conversation_thwf82_text	Embora eu nao recomendasse um grupo tao... inexperiente como o seu para perseguir uma horda tao intimidante.	Speaker=Orik
+conversation_ip1xvy_text	De qualquer forma, eles trancaram a caverna, e o guarda com o chaveiro foi para o outro lado, passando pela minha charmosa jaula e indo para o sul.	Speaker=Orik
+conversation_w5fz5k_text	Coincidentemente, o chaveiro tambem contem a chave desta gaiola que mantem a sua pessoa em segredo.	Speaker=Orik
+conversation_xl2npf_text	{format emphasis}SE{format reset} voce estiver perseguindo o exercito, precisara dessas chaves de uma forma ou de outra.	Speaker=Orik
+conversation_hrierd_text	...	Speaker=Copernica
+conversation_70v03n_text	Assim que tiver isso, eu apreciaria muito se voce me deixasse sair.	Speaker=Orik
+conversation_ke0cak_text	Conte conosco! Pegaremos as chaves e voltaremos em um piscar de olhos!	Speaker=Armilly
+
+# ch1_yellow_cage_banter		
+conversation_jgx0wm_text	O guarda com o chaveiro passou por mim e foi para o sul. Tenho certeza que voce ainda pode pega-lo.	Speaker=Orik
+conversation_f9mrg6_text	Tenho tantas perguntas para voce! Tipo, vamos ver...	Speaker=Armilly
+conversation_j58a9k_text	Se nao se importa, podemos guardar isso para quando eu escapar desta engenhoca?	Speaker=Orik
+
+# ch1_yellow_cage_release_a		
+conversation_8tyg0b_text	Encontramos as chaves, senhor Orik!	Speaker=Armilly
+conversation_zcm32v_text	otimo, ficar sentado aqui faz mal as minhas articulacoes.	Speaker=Orik
+conversation_l350ce_text	Vou reiterar que isso e uma ma ideia. Ainda nao sabemos nada sobre esse cara.	Speaker=Copernica
+conversation_7a7x38_text	Copernica, eu sei tudo sobre esse cara! O livro e muito detalhado.	Speaker=Armilly
+conversation_5rma15_text	Sim, bem, por mais que eu goste de relembrar a era dos herois, voce se importaria...?	Speaker=Orik
+conversation_pqlauu_text	Oh! Sim. Claro. Desculpe. Vamos ver aqui...	Speaker=Armilly
+
+# ch1_yellow_cage_release_b		
+conversation_4smbhb_text	Ah, isso e muito melhor.	Speaker=Orik
+conversation_e5tlsn_text	Ah! Eu tenho uma pergunta! Como era Gilgamech? Aposto que ele era muito inteligente, corajoso e...	Speaker=Armilly
+conversation_qc9030_text	Oucam, amigos, estou muito grato por voces me deixarem sair e assim por diante.	Speaker=Orik
+conversation_rh46ow_text	No entanto, nao posso ficar parado o dia todo. Tenho assuntos bastante urgentes para tratar.	Speaker=Orik
+conversation_9e0e94_text	Ta-ta.	Speaker=Orik
+
+# ch1_yellow_cage_release_c		
+conversation_1y6kmu_text	... Continuo dizendo que aquele cara e muito suspeito.	Speaker=Copernica
+conversation_yeaflf_text	Vamos, de um tempo a ele. Quem sabe quanto tempo ele ficou naquela jaula?	Speaker=Armilly
+conversation_x3byai_text	Isso e outra coisa. Ainda nao sabemos por que ele estava la.	Speaker=Copernica
+conversation_nn02r3_text	Nao importa. Temos o chaveiro. Vamos acabar com isso para que possamos todos ir para casa.	Speaker=Galleo
+conversation_chyxi2_text	Voce tem razao.	Speaker=Copernica
+conversation_c9o6f6_text	Entao, a caverna fica logo apos o arco ao norte. Esperemos que uma dessas chaves funcione.	Speaker=Copernica
+
+# ch1_yellow_cage_try_leave		
+conversation_uq9ki0_text	Aguentar. Eu sei que precisamos resgatar os Herois da Guilda, mas nao podemos simplesmente deixar Sir Orik naquela jaula.	Speaker=Armilly
+conversation_n85237_text	Nos podemos muito! Eu nao confio nele.	Speaker=Copernica
+conversation_15np9h_text	Vamos, ele e um heroi! Um lendario, nada menos. Alem disso, ele pode saber alguma coisa sobre o exercito.	Speaker=Armilly
+conversation_apqpx8_text	Multar.	Speaker=Copernica
+conversation_xl8f17_text	Devíamos libertar o Orik antes de verificarmos a caverna.	Speaker=Armilly
+
+# key_guard_02		
+conversation_3i1tnp_text	Voce nao teria encontrado um chaveiro naquele cadaver la fora, nao e?	Speaker=Armilly
+conversation_5tp0kt_text	Ele... hum... tropecou na minha espada e eu peguei o chaveiro de forma justa. e o que ele teria desejado.	Speaker=Keymaster Kleidon
+conversation_3f997e_text	Deve ser valioso para tantas pessoas depois dele, entao acho que vou mante-lo.	Speaker=Keymaster Kleidon
+
+# key_guard_03		
+conversation_nds15s_text	Abra este portao e nos de as chaves, seu cleptomaníaco encapuzado!	Speaker=Armilly
+conversation_hefajp_text	Bem, foi bom explorar as masmorras com voces. Vejo voce de volta na aldeia.	Speaker=Galleo
+conversation_pf64p4_text	Boa tentativa, cara. Agora, vamos mudar o foco dos músculos para o cerebro e procurar alguma outra maneira de contornar o portao...	Speaker=Copernica
+
+# key_guard_04		
+conversation_f7hkcn_text	... como esta passagem estreita aqui.	Speaker=Copernica
+conversation_1qyjqg_text	Isto e como um capítulo do Manual do Heroi, onde Gilgamech abriu caminho atraves de um labirinto de-	Speaker=Armilly
+conversation_fpywf1_text	Vamos nos concentrar novamente enquanto estamos quietos.	Speaker=Copernica
+
+# key_guard_05		
+conversation_s0oojr_text	Voce simplesmente nao sabe quando desistir, nao e? Ainda nao vou te dar o chaveiro, entao se perca!	Speaker=Keymaster Kleidon
+conversation_xo3xzl_text	Ei, estou ouvindo, amiguinho. Basta chegar um pouquinho mais perto do portao e seguiremos nosso caminho.	Speaker=Armilly
+conversation_ajsl7r_text	Ha, so porque sou baixo nao significa que meu cerebro seja pequeno!	Speaker=Keymaster Kleidon
+conversation_kjxwj5_text	Tudo bem, entao voce nao vai conseguir... tudo isso... {format emphasis}CANDY{format reset} que tenho aqui! Mmm, sim, doce... e tao gostoso, omnomnom...	Speaker=Armilly
+conversation_q47dap_text	Nao, eu nao quero nenhum.	Speaker=Keymaster Kleidon
+conversation_svu03h_text	Caramba!	Speaker=Armilly
+conversation_et2ix1_text	Voce comeu doces esse tempo todo e nao disse nada?	Speaker=Galleo
+
+# key_guard_06		
+conversation_qryis4_text	Impossível! Como voces, perdedores, chegaram ate aqui?	Speaker=Keymaster Kleidon
+conversation_anovz3_text	Nao pense que vou desistir deste precioso chaveiro tao facilmente!	Speaker=Keymaster Kleidon
+
+# key_guard_07		
+conversation_vm8oww_text	"""Tendo encurralado o keynapper camuflado, nossos herois se prepararam para uma luta!"""	Speaker=Armilly
+
+# key_guard_08		
+conversation_wbql6k_text	Voce realmente pensou que eu me deixaria ficar preso na minha propria toca?	Speaker=Keymaster Kleidon
+conversation_c6kgxe_text	{format emphasis} VENHA AQUI, FILHOTE! {format reset}	Speaker=Keymaster Kleidon
+
+# key_guard_defeated_01		
+conversation_6m504t_text	Ufa, toda aquela correria so para pegar aquele chaveiro.	Speaker=Copernica
+
+# key_locked_gate		
+conversation_sjjw0a_text	Parece que esta trancado do outro lado.	Speaker=Copernica
+
+# key_locked_lever_gate		
+conversation_d1v31a_text	Hm... parece que este portao esta realmente conectado a um mecanismo de mola.	Speaker=Galleo
+conversation_0u4y8m_text	Ou seja, provavelmente poderemos encontrar uma alavanca que o opere... em algum lugar por aqui.	Speaker=Galleo
+
+# ch4_gilgamech_finale_gloat		
+conversation_dufewz_text	Voce fez o seu melhor com a mao que lhe foi dada...	Speaker=Gilgamech
+conversation_al6rxb_text	Mas o baralho esta sempre a favor da forca.	Speaker=Gilgamech
+conversation_xhmen5_text	Agora afaste-se e testemunhe como eu, Gilgamech, cumpro o destino deste mundo corrompido!	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_1		
+conversation_pw0xhg_text	Eis o Behemoth!	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_2		
+conversation_krppgk_text	e... maior que da última vez?	Speaker=Gilgamech
+conversation_69dvlx_text	Nao importa, este mundo esta a apenas alguns minutos da libertacao. Vamos levar nosso confronto para fora para todo mundo ver.	Speaker=Gilgamech
+conversation_q6g07y_text	E enquanto eu, mais uma vez, cavalgo vitoriosamente neste mundo estreito - o {format emphasis} NOVO {format reset} o amanhecer da Era dos Herois comecara!	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_3		
+conversation_fh780o_text	Nao esta disposto a fazer sua parte?	Speaker=Gilgamech
+conversation_xsln0v_text	Entao deixe-me lembra-lo qual de nos tem o papel principal nesta performance.	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_4		
+conversation_xwp55u_text	...	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_5		
+conversation_fsf1am_text	M-mas... eu sou o {format emphasis} VERDADEIRO HERoI! {format reset} Eu seguro o infinito na palma da minha-	Speaker=Gilgamech
+
+# ch3_cursedtree_boss_01		
+conversation_j9wv4m_text	Aí esta o velho canalha agora!	Speaker=Armilly
+
+# ch3_cursedtree_boss_02		
+conversation_b0gmvq_text	arvore calma, bela arvore.	Speaker=Archdruid Bob Lord IV
+conversation_rl6dwf_text	Agora que enviei aqueles bisbilhoteiros para brigar com o diretor do ringue, posso comprar de volta as pecas deles e entrega-las a voce!	Speaker=Archdruid Bob Lord IV
+conversation_tuvidz_text	Isso deve mante-lo calmo o suficiente para que eu possa beber ainda mais daquele doce, doce suco de lua!	Speaker=Archdruid Bob Lord IV
+
+# ch3_cursedtree_boss_03		
+conversation_65spfg_text	Esta abominacao e definitivamente causada pelos poderes do Necronomicog.	Speaker=Orik
+
+# ch3_cursedtree_boss_04		
+conversation_83xas8_text	{format emphasis} VOCe DE NOVO! {format reset} M-mas como voce-	Speaker=Archdruid Bob Lord IV
+conversation_y56snr_text	Acabou o jogo, estamos aqui para parar sua macabra lojinha de química.	Speaker=Copernica
+conversation_b251a2_text	Sim, nos {format emphasis} SABEMOS {format reset} que voce tem o Necronomicog!	Speaker=Armilly
+conversation_ebkm8w_text	Ele realmente {format emphasis} TE DISSE? {format reset}	Speaker=Archdruid Bob Lord IV
+conversation_cen160_text	E {format emphasis}SHHHH{format reset}, nao tao alto, voce esta perturbando a arvore! Acabei de dar um lanche antes de dormir.	Speaker=Archdruid Bob Lord IV
+conversation_hzleon_text	Ah, Bob, eu sempre soube que voce era escorregadio, mas {format emphasis}OLa?{format reset} Voce nao pode simplesmente andar por aí alimentando arvores malignas com sua propria base de clientes!	Speaker=Tarah
+conversation_it7nuu_text	E-e daí? e o círculo da vida! 	Speaker=Archdruid Bob Lord IV
+conversation_kqs1r7_text	Agora saia daqui, ou voce transformara o trabalho da minha vida em ruínas!	Speaker=Archdruid Bob Lord IV
+conversation_us3zcv_text	Cale a boca, voce ja engana as pessoas ha muito tempo. Vou cortar voce e aquela sua arvore inchada.	Speaker=Tarah
+conversation_fgm53k_text	Nao toque na arvore! Ele precisa do seu sono de beleza para produzir o suco!	Speaker=Archdruid Bob Lord IV
+conversation_u3s1cw_text	E realmente nao gosta de {format emphasis}FALAR SOBRE CORTE!{format reset}	Speaker=Archdruid Bob Lord IV
+
+# ch3_cursedtree_boss_05		
+conversation_ew9etg_text	{format emphasis}S-SHRAAAAAA!!!{format reset}	Speaker=Ta©ras Koloss
+conversation_cqfoj1_text	Agora voce conseguiu, {format enfase}VOCe IRRITOU!!{format reset}	Speaker=Archdruid Bob Lord IV
+conversation_tyum5b_text	{format emphasis}SHRIIIEEEEEEEEEK!!!{format reset}	Speaker=Ta©ras Koloss
+conversation_2tb0pz_text	Acalme-se, querido, tenho um novo lote de pecas para voce nas catacumbas!	Speaker=Archdruid Bob Lord IV
+conversation_x1h4ys_text	Vou apenas ter que {format emphasis}CORTAR{format reset} um pouco primeiro e- {format emphasis}OH NaOOOOO!{format reset} {format emphasis}AAAAAHHRGH!!{format reset}	Speaker=Archdruid Bob Lord IV
+
+# ch3_cursedtree_boss_06		
+conversation_iq0pre_text	Justica poetica na sua forma mais macabra.	Speaker=Orik
+conversation_fbj8bu_text	{format emphasis}TIMBEEER!{format reset}	Speaker=Armilly
+
+# ch1_village_banter_nearboss		
+conversation_1q5tu2_text	Sou so eu ou esta ficando mais quente?	Speaker=Galleo
+conversation_xwccvb_text	Metade da aldeia esta em chamas! Claro que esta quente!	Speaker=Copernica
+conversation_lydj22_text	A fumaca e mais espessa assim, no entanto. Estamos chegando perto da Camara Municipal.	Speaker=Copernica
+
+# ch1_village_entrance_2		
+conversation_mxqgj8_text	Uau, isso e fogo, certo!	Speaker=Armilly
+conversation_3if3ks_text	O que aconteceu? So ficamos fora por algumas horas!	Speaker=Copernica
+conversation_ob2qeq_text	Olha, ha alguma comocao acontecendo na praca do mercado. Vamos dar uma olhada!	Speaker=Armilly
+
+# ch3_cursedtree_necronomicog_02		
+conversation_8dc2vm_text	Entao e isso... o lendario Necronomicog.	Speaker=Armilly
+conversation_0inpry_text	Imaginar que esse artefato e a raiz de tanto sofrimento...	Speaker=Orik
+conversation_74h9jl_text	Achei que seria mais... em formato de coracao.	Speaker=Armilly
+conversation_k6aaik_text	Na verdade e um coracao, mas o coracao de um monstro.	Speaker=Orik
+conversation_8y5y0r_text	"""Criado pela """"Deusa do Engano"""", a partir dos corpos de alquimistas ilustres e guerreiros notaveis."""	Speaker=Orik
+conversation_1ncdsg_text	Derretidos para impulsionar para sempre o pulso do Behemoth...	Speaker=Orik
+conversation_2ljh47_text	Essa... versao nao estava no Manual do Heroi...	Speaker=Armilly
+conversation_j5enf7_text	Tanta dor e sofrimento trouxeram para este mundo...	Speaker=Orik
+conversation_pqtj2r_text	Nao admira que as suas energias estivessem tao completamente corrompidas e destrutivas.	Speaker=Orik
+conversation_03w51v_text	Ei, o que esta acontecendo? Esta comecando a brilhar.	Speaker=Galleo
+conversation_yx7alg_text	R-notavel!	Speaker=Orik
+
+# ch3_cursedtree_necronomicog_03		
+conversation_0dl0al_text	"""Nossos herois pegaram o artefato antigo..."""	Speaker=Armilly
+
+# druid_bob_introduction_02		
+conversation_esgjri_text	Que cara legal!	Speaker=Armilly
+
+# druid_bob_introduction_03		
+conversation_me39pb_text	Hmpf, nao confio nem um pouco nesse maluco. Meia lua cheia... tssk.	Speaker=Copernica
+conversation_881s2g_text	Eu digo para acreditarmos na palavra de Bob e comecarmos a procurar o Necronomicog na parte norte da cidade.	Speaker=Orik
+
+# druid_bob_introduction_short		
+conversation_w4pdq5_text	Voce pode querer comecar a explorar as partes norte da cidade.	Speaker=Archdruid Bob Lord IV
+
+# ch1_see_merchantwagon_2		
+conversation_ggdwgi_text	Uau! Nunca vi uma carroca assim antes. Eu me pergunto de quem e.	Speaker=Armilly
+conversation_ut7ufu_text	Isso estava aqui antes? Nao faria mal nenhum dar uma olhada, suponho.	Speaker=Copernica
+
+# ch1_village_wagon_tryleave		
+conversation_ghvsso_text	Copernica, eu realmente quero dar uma olhada naquela carroca... Por favor?	Speaker=Armilly
+conversation_2dmsob_text	Tudo bem, vamos bater na porta.	Speaker=Copernica
+
+# ch3_bob_colosseum_04		
+conversation_327eg1_text	Se ele nao o fizer, vamos endireita-lo! Vamos dar uma olhada neste Coliseu!	Speaker=Armilly
+
+# druid_bob_colosseum_directions_short		
+conversation_1z2si7_text	Entao... eh... voce realmente deveria ir ao Coliseu.	Speaker=Archdruid Bob Lord IV
+
+# ch1_orchard_intro		
+conversation_x0i4c8_text	Ok, acho que esse foi o último dos incendios.	Speaker=Copernica
+conversation_0u3bn6_text	Urghhh... me sinto como um pedaco de pano torcido.	Speaker=Galleo
+conversation_e3ng7m_text	Ficou incrível, Galeo!	Speaker=Armilly
+conversation_e19875_text	Dar tudo ate a última gota, e isso que significa ser um heroi!	Speaker=Armilly
+conversation_a2idq4_text	Nem todo mundo e obcecado por essas coisas tanto quanto voce, sabe...	Speaker=Galleo
+conversation_88yckx_text	Estou tirando uma soneca. Apenas me acorde quando o jantar estiver pronto.	Speaker=Galleo
+conversation_4i2mdk_text	Nao ha tempo para descansar! Precisamos descobrir onde estao os Herois da Guilda!	Speaker=Armilly
+conversation_4stq4a_text	"""Por mais que eu gostaria de nao ser arrastado para outra das """"aventuras"""" de Armilly, ela esta certa."""	Speaker=Copernica
+conversation_00jw1n_text	Os Herois da Guilda estao desaparecidos, a cidade quase foi totalmente incendiada... 	Speaker=Copernica
+conversation_kfbfep_text	Sem mencionar um exercito invasor liderado por algum Lorde das Trevas!	Speaker=Armilly
+conversation_ikr2m0_text	Oh! Talvez alguem ainda esteja no Guild Club!	Speaker=Armilly
+conversation_h623t4_text	Hum. Essa e uma boa ideia. E o caminho mais rapido que existe...	Speaker=Copernica
+conversation_t82lua_text	Estou {format emphasis} NaO estou {format reset} andando pelo pomar de macieiras novamente!	Speaker=Galleo
+conversation_b80cjz_text	Da última vez fui picado nove vezes!	Speaker=Galleo
+conversation_j233t7_text	As abelhas sao irritantes, mas nao temos tempo de sobra. Vamos.	Speaker=Copernica
+conversation_da47ib_text	Perseguido pelo infortúnio...	Speaker=Galleo
+
+# ch1_village_after_canary_boss		
+conversation_zflyz3_text	Volte aqui, seu passaro tweety!	Speaker=Armilly
+conversation_36pqvl_text	Vamos, vamos atras dele!	Speaker=Armilly
+conversation_0iynuq_text	Armilly... Odeio ser o portador de mas notícias, mas a {format emphasis}A CIDADE ESTa EM FOGO!{format reset}	Speaker=Copernica
+conversation_ndkc5f_text	Ah... certo. Acho que deveríamos apagar esses incendios.	Speaker=Armilly
+conversation_kftdyn_text	... ainda assim, chutamos a lata dele muito bem!	Speaker=Armilly
+
+# church_dragon_01		
+conversation_mfjjzk_text	Ok, se o Necronomicog realmente estiver por aqui...	Speaker=Copernica
+conversation_foy4v1_text	... provavelmente deveríamos conversar sobre a melhor maneira de abordar isso.	Speaker=Copernica
+conversation_3sudye_text	Na verdade, um acordo claro e a arteria para qualquer golpe de estado.	Speaker=Orik
+conversation_kdb7fn_text	Armilly, nem e preciso dizer, mas nao vamos precipitar-nos cegamente.	Speaker=Copernica
+conversation_0ftqr9_text	Nao estou apontando nenhum dedo aqui, mas...	Speaker=Copernica
+conversation_btdlpn_text	Ah, Armilly?	Speaker=Copernica
+conversation_wp4vej_text	Voce ouviu uma palavra do que acabamos de dizer?	Speaker=Copernica
+conversation_aax0em_text	"""As engrenagens do tempo infinito, mais uma vez, pararam para recuperar o fôlego."""	Speaker=Armilly
+conversation_krk7pu_text	Suspiro... Isso nao e uma passagem do seu Manual? Ola? Alguem em casa?	Speaker=Copernica
+conversation_xmy1xx_text	"""Humilhados pelo grande santuario, nossos herois decidiram se orientar."""	Speaker=Armilly
+conversation_1uengm_text	"""De repente, a base de seus cranios comecou a zumbir com intuicao..."""	Speaker=Armilly
+
+# church_dragon_02		
+conversation_mhsa21_text	{format emphasis}GLoRIA AOS BRAVOS!{format reset}	Speaker=Armilly
+
+# church_dragon_03		
+conversation_zhw5y0_text	Como eu poderia nao ver isso chegando...	Speaker=Copernica
+
+# church_dragon_04		
+conversation_0rilka_text	Ola, Orik!	Speaker=Armilly
+conversation_p4gmou_text	Por acaso o Necronomicog nao tem cauda longa e pontuda, nao e?	Speaker=Armilly
+conversation_46bus9_text	Nada disso.	Speaker=Orik
+conversation_o6sdj0_text	Ele mantem o formato de uma roda dentada redonda, talvez ate ligeiramente oval.	Speaker=Orik
+conversation_manqfj_text	Ah, certo.	Speaker=Armilly
+conversation_6nakgw_text	Que tal dentes longos e afiados?	Speaker=Armilly
+conversation_qce6ie_text	De forma alguma, suas pontas sao mais para o lado curto e rombudo.	Speaker=Orik
+conversation_y4fzfa_text	Entendi.	Speaker=Armilly
+conversation_6bj8b7_text	Suponho que tambem nao tenha mau halito e baba pior do que um ogro da floresta.	Speaker=Armilly
+conversation_2lku84_text	Correto, nao tem nem tem.	Speaker=Orik
+conversation_cdydrh_text	Verificar.	Speaker=Armilly
+conversation_40pu4v_text	Tenho boas e mas notícias.	Speaker=Armilly
+conversation_foigz7_text	Esplendido! Deixe-nos fazer isso.	Speaker=Orik
+conversation_0p37gh_text	Pessoal, acho melhor voces virem aqui.	Speaker=Armilly
+
+# church_dragon_05		
+conversation_dyoang_text	Deixe-me adivinhar a ma notícia: este e {format emphasis} NaO {format reset} o Necronomicog.	Speaker=Tarah
+conversation_0dvwyp_text	Sim, que chatice total.	Speaker=Armilly
+conversation_4nv5ts_text	E as {format emphasis}BOAS notícias{format reset}?!	Speaker=Galleo
+conversation_uaivua_text	Vamos turma! Uma chance de derrotar {format emphasis}OUTRO DRAGaO!{format reset}	Speaker=Armilly
+
+# ch3_druids_secret_01		
+conversation_jo3q58_text	Suspiro...	Speaker=Thayne
+conversation_7ts1xo_text	Acho que conheco essa mao...	Speaker=Tarah
+conversation_tdv4ht_text	Sim, essa e a mao de Hawker Jim, certo. Depois de todas aquelas aulas de furto, eu o reconheceria em qualquer lugar...	Speaker=Tarah
+conversation_ow8n3f_text	Isso esta confuso.	Speaker=Thayne
+conversation_r59yr9_text	E se continuar assim, nao sobrarao outros habitantes alem dos druidas...	Speaker=Tarah
+
+# ch3_druids_secret_02		
+conversation_9q46di_text	Acho que acabamos de encontrar o desmanche do Bob.	Speaker=Copernica
+conversation_6t4ywc_text	Tudo isso por suco de lua... Urgh...	Speaker=Galleo
+conversation_a9gtg3_text	"""Depois desta experiencia horrível, nossos herois permaneceram determinados a levar o arquidruida a justica."""	Speaker=Armilly
+
+# bob_betrayed_us_04		
+conversation_efwf9a_text	Este lugar parece uma cena de alguma peca de misterio.	Speaker=Galleo
+conversation_x7ukz0_text	Nossa, voce acha que {format emphasis} ISSO {format reset} e estranho?	Speaker=Tarah
+conversation_v6b8l4_text	Nao e nada comparado ao porao do orfanato.	Speaker=Tarah
+conversation_vbdgu1_text	Costumavamos brincar de esconde-esconde com os dirigentes o tempo todo.	Speaker=Tarah
+conversation_n8cqkk_text	"""Jogar""""..."""	Speaker=Thayne
+
+# MISSING_PLACEHOLDER		
+conversation_pefzw4_text	*PLACEHOLDER* {var missing_conversation_id}	Speaker=Armilly Notes=Do not localize
+
+# ch2_alchemy_headmistress_02		
+conversation_7o4itw_text	E- eu nao entendo... Em todas as suas aulas voce sempre destacou que a alquimia deveria servir ao mundo...	Speaker=Copernica
+conversation_b0yv73_text	... para o bem do povo!	Speaker=Copernica
+conversation_ukfd3b_text	Entre todas as mentes ausentes e divagantes durante minhas palestras, sempre pude contar com seu entusiasmo e total atencao.	Speaker=Headmistress Hyapathia
+conversation_o8oxik_text	Mas... como ajudar o Vazio beneficia o nosso mundo? Ciencia usada para o poder pessoal atraves da violencia-	Speaker=Copernica
+conversation_10jnvl_text	Como voce sabe, nunca concordei com sua suspensao. Voce era diferente do resto, nos dois eramos...	Speaker=Headmistress Hyapathia
+conversation_krz5c6_text	... escondendo o nosso verdadeiro eu sob camadas de estruturas conservadoras.	Speaker=Headmistress Hyapathia
+conversation_0uo38p_text	...	Speaker=Copernica
+conversation_rr41lp_text	Eu conduzi esta escola por um novo caminho.	Speaker=Headmistress Hyapathia
+conversation_f7xmeh_text	Eles sempre disseram que era tao aberto e inclusivo para todos, {format emphasis}HA!{format reset}	Speaker=Headmistress Hyapathia
+conversation_nxe5dl_text	O currículo foi enterrado sob tantas regras e regulamentos, tudo para beneficiar o crème de la crème.	Speaker=Headmistress Hyapathia
+conversation_ybxiyc_text	Posso ter colocado uma fechadura no portao, mas ao mesmo tempo revivi o núcleo original de liberdade e exploracao da escola.	Speaker=Headmistress Hyapathia
+
+# ch2_alchemy_headmistress_post_battle_01		
+conversation_vor7r4_text	Dominado pelo meu proprio aluno... Mas ainda assim, voce me deixa decepcionado.	Speaker=Headmistress Hyapathia
+conversation_2epb6b_text	Me desculpe, eu-	Speaker=Copernica
+conversation_2k1hxa_text	Pare de pedir desculpas, voce me bateu, ponto final.	Speaker=Headmistress Hyapathia
+conversation_3n4qmy_text	No entanto, sua mente reprimida obviamente esta impedindo voce, e isso torna o caso menos espetacular.	Speaker=Headmistress Hyapathia
+conversation_vnqxb2_text	...	Speaker=Copernica
+conversation_0i3bnk_text	Estas nao sao as suas verdadeiras cores, Copernica. Todos esses medos que voce carrega, se voce simplesmente os deixasse ir...	Speaker=Headmistress Hyapathia
+conversation_ul8oxv_text	Ding-dong, hora de cantar. O Necronomicog, onde esta?	Speaker=Armilly
+conversation_64w86b_text	{format emphasis} POR QUE {format reset} eu agradaria voce, cereja? Voce esta do lado errado da historia.	Speaker=Headmistress Hyapathia
+conversation_2lfoag_text	Nos vamos vencer o Vazio e encontrar o Necronomicog com ou sem a sua ajuda, entao voce tambem pode-	Speaker=Armilly
+conversation_dt76f0_text	Nao e meu estilo cair como um cachorro ganindo. Termino minha historia com meus proprios tracos.	Speaker=Headmistress Hyapathia
+conversation_3ttrh0_text	Adeus, Copernica. Lembre-se de mim com carinho.	Speaker=Headmistress Hyapathia
+conversation_m98gwc_text	{format emphasis}WAAAIIIT!{format reset}	Speaker=Copernica
+
+# ch2_alchemy_headmistress_post_battle_02		
+conversation_kr3bv5_text	Droga!	Speaker=Armilly
+conversation_cc91cs_text	Ela seguiu sua conviccao ate o fim.	Speaker=Orik
+conversation_nr6khr_text	O que foi {format emphasis} ISSO {format reset}? Alguma crise de meia-idade?	Speaker=Tarah
+conversation_ot7wtj_text	Parecia... triste.	Speaker=Thayne
+conversation_d2czai_text	Ela realmente achou que eu iria... Ela estava...	Speaker=Copernica
+conversation_59bc8n_text	Ei, nao sei se isso faz voce se sentir melhor... mas estou orgulhoso de voce.	Speaker=Armilly
+conversation_j0qxvi_text	Ela fez isso consigo mesma.	Speaker=Galleo
+conversation_zdm2hb_text	Eu sei, eu... {format emphasis} NoS {format reset} precisamos descobrir o que esta acontecendo e como o Necronomicog se encaixa em tudo isso.	Speaker=Copernica
+conversation_bni4sh_text	O Necronomicog e muito mais perigoso do que os alquimistas podem imaginar.	Speaker=Orik
+conversation_unqoan_text	Caso caia em maos erradas...	Speaker=Orik
+conversation_81s82i_text	As consequencias seriam cataclísmicas, nao so para as pessoas, mas tambem para toda a biosfera.	Speaker=Orik
+conversation_ofv36l_text	Na verdade, a sua localizacao ja deve estar consideravelmente afetada.	Speaker=Orik
+conversation_cx5se0_text	O local de descanso do Necronomicog e um misterio, e sem o conhecimento do seu professor sobre o seu paradeiro, como iremos encontra-lo?	Speaker=Orik
+conversation_gtcad2_text	Nos sabemos onde esta.	Speaker=Tarah
+conversation_fmotum_text	H-hein?! Impossível!	Speaker=Orik
+conversation_3uhz48_text	De onde viemos, todo mundo conhece o Necronomicog. e de conhecimento comum.	Speaker=Tarah
+conversation_ht4es1_text	Mas, mas... Mesmo com poderes desaparecendo...	Speaker=Orik
+conversation_ktqi1k_text	Depois de todo esse tempo, a energia do Necronomicog deve ter alterado severamente o ambiente ao seu redor!	Speaker=Orik
+conversation_4jsu0k_text	Bem, a vida selvagem e diferente de outras partes do país.	Speaker=Tarah
+conversation_wwcx6k_text	Diferente? Como alturas caipiras diferentes?	Speaker=Galleo
+conversation_uqwqh5_text	Pareco que toco banjo?	Speaker=Tarah
+conversation_1ki9ue_text	"""Gracas a pessoas ignorantes como """"Jolly Green Giant"""" aqui..."""	Speaker=Tarah
+conversation_9nmwji_text	... estranhos comecaram a chama-la de Cidade Amaldicoada e, com certeza, o nome pegou.	Speaker=Tarah
+conversation_e62ro3_text	Nao ha nada de errado com os habitantes locais, eles simplesmente nao se adaptavam a nenhum outro lugar. Exceto os druidas, eles sao muito astutos.	Speaker=Tarah
+conversation_3b88l3_text	Druidas? Nunca me importei muito com seus metodos.	Speaker=Copernica
+conversation_4c8zix_text	Ah, o espírito inclusivo da alquimia...	Speaker=Galleo
+conversation_rqf85f_text	Sim, eles parecem pensar que administram o lugar.	Speaker=Tarah
+conversation_ad2jcl_text	Eles se espalharam e, nao sei, agarram o maximo de terras que podem para seus negocios obscuros.	Speaker=Tarah
+conversation_69m3hv_text	Se o que voce diz e verdade, nao devemos perder tempo recuperando o Necronomicog!	Speaker=Orik
+conversation_pjpcnw_text	Talvez voces dois fizessem a gentileza de mostrar o caminho?	Speaker=Orik
+conversation_cpb3sn_text	Bem... nos {format emphasis} PRECISAMOS {format reset} precisamos avancar em nosso último lancamento.	Speaker=Tarah
+conversation_6rw8nt_text	Tudo bem, siga-nos e nao fique para tras.	Speaker=Tarah
+conversation_vsshdc_text	"""O crescente grupo de herois decidiu viajar para a Cidade Amaldicoada."""	Speaker=Armilly
+conversation_6xua4p_text	Vamos!	Speaker=Armilly
+
+# ch2_alchemy_headmistress_post_battle_03		
+conversation_k9f2sz_text	Vejo voce alem do fogo, meu professor...	Speaker=Copernica
+
+# ch2_behindgate_bridge_missing_01		
+conversation_5x039k_text	Parece que o pedreiro fez uma pausa prolongada para o almoco.	Speaker=Galleo
+conversation_oqsqg3_text	"""Olhando para um abismo inesperado, nossos herois mediram a distancia, esticaram as pernas e se prepararam para-"""	Speaker=Armilly
+conversation_0abhgi_text	Nos {format enfase}NaO{format reset} vamos pular! Esta e uma medida regular de seguranca do campus, o Olho Errante do Groundkeeper, como e chamado.	Speaker=Copernica
+conversation_dqx2b3_text	Entendo, entao a ponte {format emphasis} ESTa {format reset} la, mas apenas se voce tomar as medidas corretas?	Speaker=Orik
+conversation_jfr10q_text	Bem, esta no nome, na verdade. Precisamos encontrar o olho real.	Speaker=Copernica
+conversation_omwzft_text	Acredito que eles o mantem na torre do portao.	Speaker=Copernica
+
+# ch2_behindgate_bridge_missing_02		
+conversation_j0kc89_text	Plebeus!	Speaker=Omega Theta Brat
+conversation_zhcvye_text	Mas... A diretora disse que nosso portao estava inarrombado!	Speaker=Omega Theta Brat
+conversation_twlzjp_text	"""Uau! Primeiro de tudo, o que ha com esse tom esnobe? E segundo, o que voce quer dizer com """"Diretora""""?"""	Speaker=Copernica
+conversation_ew3v2z_text	Meus labios estao selados, mas cuidar de voce certamente me deixara do lado dela, {format enfase}COMMONER!{format reset}	Speaker=Omega Theta Brat
+
+# ch2_behindgate_bridge_missing_pickup_key_01		
+conversation_vjihaw_text	Esse foi um forte lembrete de por que me apaixonei por este lugar.	Speaker=Copernica
+conversation_wv6qgw_text	Pirralhos elitistas inundaram o campus, afetaram o clima e mancharam a reputacao da escola entre os-	Speaker=Copernica
+conversation_2rxc5j_text	Plebeus?	Speaker=Galleo
+conversation_i8kpaq_text	Aldeoes.	Speaker=Copernica
+
+# ch2_behindgate_bridge_missing_pickup_key_02		
+conversation_z1lme2_text	Ei, parece que aquele pirralho deixou cair alguma coisa.	Speaker=Armilly
+
+# ch2_behindgate_bridge_missing_pickup_key_03		
+conversation_ttvrpl_text	Ah! Talvez seja a chave daquela porta pela qual passamos?	Speaker=Armilly
+conversation_rfajl8_text	Isso pareceria nao apenas possível, mas provavel.	Speaker=Orik
+
+# ch2_behindgate_open_tower_door_01		
+conversation_0n8c0g_text	"""O velho reitor sempre se vangloriava de que comandava as coisas """"ate que os porcos voassem reto e parassem de bater em suas petúnias""""..."""	Speaker=Copernica
+conversation_jf0p55_text	"""... entao eu realmente gostaria de saber mais sobre essa nova """"Diretora""""."""	Speaker=Copernica
+
+# ch2_behindgate_open_tower_door_02		
+conversation_mrbq71_text	Ok, vamos encontrar o que precisamos.	Speaker=Copernica
+conversation_76qkb3_text	Olho, olho, capitao!	Speaker=Armilly Notes=A pun, the characters are looking for an eye.
+
+# ch2_behindgate_activate_teleporters		
+conversation_94u0cx_text	Ah, o que temos aqui? Um prisma navegador?	Speaker=Copernica
+conversation_1o63d5_text	Parece real tambem!	Speaker=Copernica
+conversation_xa31u8_text	Muitas coisas estranhas com nomes chiques por aqui...	Speaker=Galleo
+conversation_47ydai_text	Isso sera muito útil! Agora podemos usar os Portoes do Viajante... Eles sao uma especie de dispositivo de teletransporte no campus!	Speaker=Copernica
+conversation_xfwqo8_text	Eles se parecem um pouco com grandes discos de ferro com gravuras. Quando ativados, eles acendem.	Speaker=Copernica
+conversation_84pzul_text	Acredito que vi algo semelhante ha pouco tempo.	Speaker=Orik
+
+# ch2_behindgate_pickup_bridge_eye		
+conversation_lws65p_text	E este deve ser o... hum... Olho Errante do Zelador?	Speaker=Orik
+conversation_2vucoy_text	Que legal sair vagando assim, pobre coitado.	Speaker=Galleo
+conversation_q42qwe_text	Isso e exatamente o que precisamos para ativar a ponte!	Speaker=Copernica
+
+# ch2_behindgate_bridge_restoration_01		
+conversation_uzn6xd_text	"""De fe ao que nao e visto, como voce daria ao que se pode tocar e olhar."""	Speaker=Copernica Notes=An nod to Oscar Wilde's aDe Profundisa. Original text: aThe faith that others give to what is unseen, I give to what one can touch, and look at.a
+
+# ch2_behindgate_bridge_restoration_02		
+conversation_800ggu_text	Ok, isso foi realmente muito legal.	Speaker=Galleo
+conversation_5w8qj4_text	"""Depois de usar o velho olho nojento da torre, nossos herois correram pela ponte."""	Speaker=Armilly
+
+# ch2_ingredienta_lost_woods_intro		
+conversation_wdyxbd_text	Esta e a entrada para Astray Woods.	Speaker=Copernica
+conversation_dmrnse_text	Precisamos ficar alertas e ter cuidado com o caminho que seguimos.	Speaker=Copernica
+conversation_lr3ngn_text	Nao sei quantas vezes me perdi e acabei voltando aqui.	Speaker=Copernica
+
+# ch4_gilgafortressa_second_mouth_01		
+conversation_neea9t_text	De acordo com nosso decreto, os alunos que tem uma queda por seus professores sao aconselhados a nao mostrar o coracao na manga.	Speaker=Loose Lips of Alloqui
+conversation_7vwmeo_text	{format emphasis} E-EI! {format reset} Pare de brincar com voce ... voce ...	Speaker=Copernica
+conversation_qyylnv_text	Relaxe, provavelmente e apenas um daqueles retoscopios de novo.	Speaker=Tarah
+conversation_mzreyn_text	Isso e {format emphasis} NaO {format reset} o correto-	Speaker=Orik
+conversation_qk4vlp_text	Nossas relacoes eram profissionais, intelectuais e estritamente platônicas!	Speaker=Copernica
+conversation_v1jcx6_text	Certo.	Speaker=Loose Lips of Alloqui
+conversation_to8uvn_text	{format emphasis}GRRR!{format reset}	Speaker=Copernica
+
+# ch4_gilgafortressa_first_mouth_01		
+conversation_i6evot_text	Atencao, alunos: Neofito Copernica e requisitado no escritorio da diretora...	Speaker=Loose Lips of Alloqui
+conversation_jb4kj2_text	... para uma avaliacao de desempenho completa. E torne-o rapido.	Speaker=Loose Lips of Alloqui
+
+# ch4_gilgafortressa_first_mouth_02		
+conversation_3sg4lk_text	O-o que? Voces tambem puderam ouvir isso, certo?	Speaker=Copernica
+
+# ch4_gilgafortressa_headmistress_01		
+conversation_wwqqig_text	Voce nao e... real. Esta apenas na minha cabeca!	Speaker=Copernica
+conversation_wfo96f_text	e assim que voce fala com sua diretora?	Speaker=Shadow Headmistress
+conversation_7mwxqe_text	Acho que uma pequena detencao ja deveria ter sido feita.	Speaker=Shadow Headmistress
+conversation_03uhzk_text	Nos podemos ver isso tambem. Voce mostra aquele passaro, Coco!	Speaker=Armilly
+conversation_lsvdxh_text	Voce {format emphasis} FAZ {format reset} sabe que este e apenas o espectro retro que-	Speaker=Orik
+conversation_78a5mi_text	Carregue!	Speaker=Armilly
+
+# ch4_gilgafortressa_headmistress_02		
+conversation_vfym0e_text	Eu sei que ela era importante para voce.	Speaker=Armilly
+conversation_gd2oyy_text	Ela estava. De qualquer forma, vamos continuar.	Speaker=Copernica
+conversation_c6lton_text	Esse e o espírito, siga em frente.	Speaker=Orik
+
+# ch4_gilgafortressa_encounter_mushroom_01		
+conversation_ktu0ol_text	Isso e... estranho...	Speaker=Copernica
+conversation_qe3nm3_text	O que e?	Speaker=Galleo
+conversation_uv5kx7_text	Voce {format emphasis}NaO{format reset} esta vendo o Peppermint Puffer azul bem na nossa frente?	Speaker=Copernica
+conversation_y5ns1n_text	Nao sei... mas e um castelo velho e úmido, entao nada fora do comum, certo?	Speaker=Galleo
+conversation_h2bhzf_text	...	Speaker=Copernica
+
+# ch4_gilgafortressa_guild_heroes_01		
+conversation_mjhz26_text	Os herois da guilda! Eu tenho que salva-los!	Speaker=Armilly
+conversation_wuwux5_text	O que?	Speaker=Galleo
+
+# ch4_gilgafortressa_guild_heroes_02		
+conversation_dbsrw1_text	Para onde eles foram?	Speaker=Armilly
+conversation_vyc278_text	Alguma razao para voce ter plantado aquela parede?	Speaker=Tarah
+conversation_udb1ni_text	Mas... os Herois da Guilda, eu os vi tao claramente quanto vejo voces!	Speaker=Armilly
+
+# ch4_gilgafortressa_dragon_01		
+conversation_vsol1t_text	Ei, e o dragao da caverna onde salvamos a Guilda!	Speaker=Armilly
+conversation_4e6y17_text	Pelo contrario, um retro-espectro que se mostra de uma forma mais tangível.	Speaker=Orik
+conversation_tm8lkw_text	Eu gostava mais quando nao conseguia ver.	Speaker=Galleo
+conversation_wscetv_text	Voce venceu da última vez, Milly, vamos fazer de novo.	Speaker=Copernica
+
+# ch4_gilgafortressa_dragon_02		
+conversation_uvxpy5_text	Quantos dragoes derrotados entram em uma associacao de Guilda...?	Speaker=Armilly
+conversation_gr2kgm_text	Aqueles idiotas da Guilda nao se comparam a voce.	Speaker=Copernica
+conversation_i891fs_text	...	Speaker=Armilly
+
+# ch4_gilgafortressa_gate_no_key		
+conversation_ptcckr_text	Parece estar trancado e precisaremos de duas chaves para abri-lo.	Speaker=Galleo
+
+# ch4_gilgafortressa_gate_one_more		
+conversation_8zt6oa_text	Mais um...	Speaker=Thayne
+
+# ch4_gilgafortressa_final_illusions_01		
+conversation_4cei3t_text	"""Nossos herois se encontraram diante de um... hum... magicamente... giratorio... vortice?"""	Speaker=Armilly
+conversation_cfsmv1_text	Os retro-espectros devem ter exagerado na influencia do Necronomicog.	Speaker=Orik
+conversation_7q24kh_text	Trippy.	Speaker=Galleo
+conversation_i7tvgx_text	Entao, como podemos nos livrar dessa coisa?	Speaker=Copernica
+conversation_i4il01_text	Uma cogitacao focada e purificadora deveria elimina-lo.	Speaker=Orik
+conversation_7pqhso_text	Voce quer que limpemos nossas mentes?	Speaker=Tarah
+conversation_za8tok_text	Bastante.	Speaker=Orik
+conversation_mq5bbq_text	Coloque todas as experiencias em exibicao diante dos olhos da sua mente...	Speaker=Orik
+conversation_daba7c_text	... e deixe-os vagar pelo reino do esquecimento.	Speaker=Orik
+
+# ch4_gilgafortressa_final_illusions_02		
+conversation_316pqg_text	Minha cabeca parece... vazia.	Speaker=Armilly
+conversation_il33z2_text	Mordendo meu labio aqui, mas eu tambem sinto isso.	Speaker=Tarah
+conversation_5sy5wv_text	Parece que os retro-espectros desapareceram.	Speaker=Orik
+conversation_ub6sh6_text	Entao vamos continuar.	Speaker=Copernica
+
+# ch4_gilgafortressa_treeboss_01		
+conversation_7vhmn4_text	Definitivamente um espectro retro.	Speaker=Orik
+conversation_h4ynug_text	Ainda bem. Eu estava comecando a pensar que ele realmente tinha enlouquecido.	Speaker=Tarah
+conversation_rh2fy6_text	Vamos nos apressar e derrubar essa coisa antes que mais daquele... urgh... moonjuice apareca.	Speaker=Galleo
+
+# ch4_gilgafortressa_treeboss_02		
+conversation_u7a6x5_text	... e fique abaixado, seu broto de betula.	Speaker=Tarah
+conversation_o50a7j_text	Isso foi tudo? Terminamos com esses pesadelos agora?	Speaker=Galleo
+
+# ch4_gilgafortressa_retro_spectre		
+conversation_czbvf8_text	"""Estou comecando a suspeitar de algum tipo de """"retro-espectro"""" em acao aqui."""	Speaker=Orik
+conversation_swn87x_text	"""O que diabos e um """"retro-espectro""""?"""	Speaker=Tarah
+conversation_pris7d_text	Retira velhos encontros do seu subconsciente, forcando voce a revive-los.	Speaker=Orik
+conversation_0klzgr_text	Um eco mental, se voce preferir.	Speaker=Orik
+conversation_e925bl_text	Parece bastante divertido.	Speaker=Tarah
+conversation_pwxsx3_text	Eles sao perigosos?	Speaker=Thayne
+conversation_4hg2bl_text	Embora eles possam ser muito fortes...	Speaker=Orik
+conversation_vwj8ou_text	... eles raramente alcancam todo o poder da memoria de onde surgiram.	Speaker=Orik
+conversation_673ed8_text	Isso e um alívio...	Speaker=Thayne
+
+# ch4_gilgafortressa_jailed_canary_knight_01		
+conversation_eydoug_text	{format emphasis}OH!{format reset} Estou feliz em ver voces, pessoal!	Speaker=Captain Canary
+conversation_fdgtj5_text	Olha, eu sei que tivemos nossas diferencas e tudo mais...	Speaker=Captain Canary
+conversation_l3ml9p_text	... mas estou trancado aqui desde entao-	Speaker=Captain Canary
+conversation_xjz3wr_text	Ha, nao vou cair nessa de novo.	Speaker=Armilly
+conversation_ngnwzv_text	Suponho que possa haver alguma ligeira persistencia mnemônica por um curto período de tempo.	Speaker=Orik
+conversation_85o0pv_text	Sim, va se ferrar, seu bicho-papao.	Speaker=Tarah
+
+# ch4_gilgafortressa_jailed_canary_knight_02		
+conversation_leosqw_text	{format emphasis}O QUe?{format reset} E-ei! Onde voce esta indo?	Speaker=Captain Canary
+conversation_eqrxxt_text	Voltar!	Speaker=Captain Canary
+
+# ch2_alchemy_recruit_purple_01		
+conversation_fqtvs4_text	Dragao estúpido! Pagamos um bom dinheiro por aquela coisa de pedra de prisma, agora desembolse antes que eu obrigue voce.	Speaker=Tarah
+conversation_2yxx0t_text	O acido estomacal vai derreter...	Speaker=Thayne
+
+# ch4_shadow_redbluegreen_01		
+conversation_3d6dag_text	Brr! Nao esta muito frio de repente?	Speaker=Armilly
+conversation_1xtgxg_text	Nos {format emphasis}ESTAMOS{format reset} fora...	Speaker=Galleo
+conversation_n54svr_text	Nao estou falando sobre {format emphasis}AQUELE{format reset} meio frio. Isso parece mais... 	Speaker=Armilly
+conversation_0bdvpg_text	Bem, bem, se nao e a filha do dono da mercearia...	Speaker=Reckless Knight
+
+# ch4_shadow_redbluegreen_02		
+conversation_4m5b2y_text	O-o que esta acontecendo?!	Speaker=Armilly
+conversation_g767j7_text	Voce ja deveria ter aprendido seu lugar...	Speaker=Reckless Knight
+conversation_g5rpfn_text	... com sua origem humilde e tudo.	Speaker=Reckless Knight
+conversation_dg6um9_text	Nao admira que a Guilda nao quisesse voce.	Speaker=Reckless Knight
+conversation_sp1q6l_text	{format emphasis} PERDIDO. {format reset}	Speaker=Reckless Knight
+conversation_plht7o_text	Ei! Quem voce pensa que e?	Speaker=Copernica
+
+# ch4_shadow_redbluegreen_03		
+conversation_87z27k_text	E aqui esta a ovelha negra da sociedade alquímica...	Speaker=Arrogant Alchemist
+conversation_d4m4sm_text	N-nao, isso nao e verdade!!	Speaker=Copernica
+conversation_6gdse2_text	Tao inteligente. Sempre pensando que ela sabe melhor do que todos os outros.	Speaker=Arrogant Alchemist
+conversation_2xdvqs_text	... mas ainda assim nunca correspondeu as expectativas de ninguem.	Speaker=Arrogant Alchemist
+conversation_ohwvhd_text	{format emphasis}PATeTICO.{format reset}	Speaker=Arrogant Alchemist
+conversation_ue5ne9_text	Ei, idiota! Deixe-a em paz!	Speaker=Galleo
+conversation_rh8bz5_text	Finalmente, o eremita taciturno...	Speaker=Brooding Hermit
+conversation_im8865_text	E-ei, nao me chame assim!!	Speaker=Galleo
+conversation_0x0ax2_text	Sempre afastando as pessoas antes que elas possam te deixar.	Speaker=Brooding Hermit
+conversation_su0cmu_text	Esconder-se no porao da sua mae parece um futuro solido...	Speaker=Brooding Hermit
+conversation_rrh6fx_text	... mas ela deve estar tao cansada de voce quanto nos.	Speaker=Brooding Hermit
+conversation_uiuvoh_text	{format emphasis}REJEITAR.{format reset}	Speaker=Brooding Hermit
+conversation_f78g1w_text	Nao de ouvidos a eles, confronte-os!	Speaker=Orik
+
+# ch4_shadow_redbluegreen_04		
+conversation_pkgtou_text	Nos conseguimos, eles se foram.	Speaker=Copernica
+conversation_betlg6_text	Pessoal...	Speaker=Galleo
+conversation_6530hp_text	...	Speaker=Galleo
+conversation_uafyoy_text	Voce... nao vai me deixar, certo?	Speaker=Galleo
+conversation_ldjk9t_text	O que? Nunca!	Speaker=Armilly
+conversation_xvx6eg_text	Lembra do que eu te disse no acampamento de verao?	Speaker=Armilly
+conversation_76epm5_text	"""Carregar minhas malas""""?"""	Speaker=Galleo
+conversation_m9d8pf_text	{format emphasis}NaO{format reset}, bobo!	Speaker=Armilly
+conversation_m8nxsj_text	Somos uma {format emphasis}EQUIPE!{format reset} Para melhor ou para pior.	Speaker=Armilly
+conversation_xq6hf6_text	Sim! Nao importa o que aconteca, sempre protegemos um ao outro.	Speaker=Copernica
+conversation_xujhvc_text	Ei, voce esta... chorando?	Speaker=Copernica
+conversation_1zkdks_text	Claro que nao!	Speaker=Galleo
+conversation_t7r0nv_text	Esta ventando muito aqui.	Speaker=Galleo
+conversation_stfcbd_text	"""Tendo lutado contra seus inimigos internos e sombrios, nossos herois avancaram."""	Speaker=Armilly
+conversation_y6l3ua_text	"""Fortalecido em espírito {format emphasis}E {format reset} amizade."""	Speaker=Armilly
+conversation_2vbea8_text	*Sobre*	Speaker=Galleo
+
+# ch4_shadow_purple_01		
+conversation_2qxsk0_text	O que e esse... sentimento estranho?	Speaker=Thayne
+conversation_cdam5d_text	Sim, estou sentindo mais frio, mas nao por fora?	Speaker=Tarah
+conversation_hoa4ox_text	O que voce vai fazer, choramingar sobre isso?	Speaker=Repressive Sister
+conversation_nlqqn6_text	{format emphasis} O QUE? {format reset} Voce esta falando comigo {format emphasis}{format reset}, idiota?	Speaker=Tarah
+conversation_jutsbg_text	Tao durao e nervoso, pensando que voce e o temerario que protegera a todos...	Speaker=Repressive Sister
+
+# ch4_shadow_purple_02		
+conversation_hll5ii_text	... mas tudo o que voce faz e sufocar as pessoas de quem voce gosta.	Speaker=Repressive Sister
+conversation_88jqit_text	I-isso nao e verdade... eu...	Speaker=Tarah
+conversation_6qbpf2_text	Voce nos deixou ser usados por outros. E eu odeio voce por sempre me tratar como uma crianca infeliz!	Speaker=Burdensome Brother
+conversation_y5zo53_text	Eu-eu nao quero!!	Speaker=Tarah
+conversation_v11t8g_text	Nao de ouvidos a eles, mana!	Speaker=Thayne
+conversation_sajzb3_text	Ha, e {format emphasis} VOCe {format reset} esta apenas atrapalhando, arrastando todo mundo para baixo!	Speaker=Burdensome Brother
+conversation_wr8ovv_text	Voce nao consegue fazer nada sozinho? Pff, voce esta apenas nos impedindo!	Speaker=Repressive Sister
+conversation_xx118l_text	M-mas eu so nao quero que voce fique desapontado!	Speaker=Thayne
+conversation_evkx7x_text	O que dizem nao e verdade, todos vimos que o vínculo de voces e forte! Enfrente-os!	Speaker=Orik
+
+# ch4_shadow_purple_03		
+conversation_5bet8g_text	Eu sei que as vezes dou ordens em voce, mas isso nao significa que nao estou orgulhoso de voce!	Speaker=Tarah
+conversation_u6e8bl_text	Voce e tudo que me resta, e se algo acontecer com voce...	Speaker=Tarah
+conversation_eo23g0_text	Eu deixei voce assumir a lideranca o tempo todo... Voce sempre foi tao forte!	Speaker=Thayne
+conversation_d7o2h4_text	Mas nao se esqueca, voce sempre pode contar comigo quando precisar.	Speaker=Thayne
+conversation_b8zvl3_text	*SOB* {format emphasis}O QUE ACONTECE COM OS VENTOS FORTES AQUI?!{format reset} *SOB*	Speaker=Galleo
+
+# ch4_shadow_yellow_01		
+conversation_ixx6dv_text	Hmm, agora sinto um arrepio na medula. Eu nao vou deixar isso me afetar.	Speaker=Orik
+conversation_nzcwsb_text	Veja o heroi estoico. Tao sabio e autoconfiante...	Speaker=Wayward Spirit
+conversation_wt246b_text	... sempre disponível para os outros, mas nunca para o ato principal.	Speaker=Wayward Spirit
+conversation_8x3uya_text	Nada alem de truques de salao.	Speaker=Orik
+conversation_ilkqam_text	Estou bem ciente da minha parte mais solidaria.	Speaker=Orik
+
+# ch4_shadow_yellow_02		
+conversation_66qs79_text	Voce acha que se conhece tao bem, mas nem sabe quem voce realmente e.	Speaker=Wayward Spirit
+conversation_p3dl36_text	Voce ajuda este grupo a enfrentar seu inimigo...	Speaker=Wayward Spirit
+
+# ch4_shadow_yellow_03		
+conversation_e8pev5_text	... mas quando eles chegarem ao seu fim horrível, voce mais uma vez ficara a margem, escondendo sua verdadeira face.	Speaker=Demon Warrior
+
+# ch4_shadow_yellow_04		
+conversation_z73ups_text	{format emphasis}VOCe{format reset} e {format emphasis}NaO{format reset} destinado as legendas.	Speaker=Jovial Deity
+conversation_v3t0jn_text	Eu-eu...	Speaker=Orik
+conversation_x7mvds_text	Eles estao certos, Orik, este nao e {format emphasis}SEU{format reset} destino...	Speaker=Armilly
+conversation_bjv7r6_text	...e {format emphasis}NOSSO{format reset}, juntos, como um grupo! Para o inferno com historias e lendas!	Speaker=Armilly
+conversation_dh5glw_text	Bastante! Vamos silenciar estes fantasmas enganadores!	Speaker=Orik
+
+# ch4_shadow_yellow_05		
+conversation_5sni7y_text	e verdade... tive minhas dúvidas sobre nossas chances de sucesso...	Speaker=Orik
+conversation_mgn7eg_text	... mas vitoriosos ou nao, temos de levar isto ate ao fim.	Speaker=Orik
+conversation_ccvbgh_text	E fazer isso {format emphasis} JUNTOS {format reset} e nossa única chance.	Speaker=Orik
+conversation_ba5wrq_text	*Snivel * Vamos encontrar Gilgamech ja.	Speaker=Galleo
+
+# ch2_alchemy_headmistress_03		
+conversation_qey5w8_text	Ok, o que a bruxa esta dizendo aqui?	Speaker=Galleo
+conversation_7im12c_text	Hahaha! A bruxa esta dizendo que o mundo vai passar por serias mudancas.	Speaker=Headmistress Hyapathia
+conversation_tt0a4z_text	Ja ouviu falar do Necronomicog?	Speaker=Headmistress Hyapathia
+conversation_vbw87d_text	...!	Speaker=Orik
+conversation_t5bnyd_text	Seu amigo com cabeca de raposa parece saber do que se trata.	Speaker=Headmistress Hyapathia
+conversation_o8v9wk_text	Assim como mudei esta escola, existe uma grande forca la fora, decidida a remodelar o mundo.	Speaker=Headmistress Hyapathia
+conversation_jfa0q9_text	O Necronomicog tem o poder de alterar e manipular a propria vida!	Speaker=Headmistress Hyapathia
+conversation_mpoy98_text	 Nao so pode influenciar o que ja cresce, como tambem pode criar espírito em questoes impotentes!	Speaker=Headmistress Hyapathia
+conversation_3ln33c_text	Esta nao e apenas uma historia para dormir, e o sonho noturno da sociedade alquímica!	Speaker=Headmistress Hyapathia
+conversation_p2r2we_text	O paradeiro do Necronomicog tornou-se conhecido.	Speaker=Headmistress Hyapathia
+conversation_ojg7np_text	Meus servicos foram chamados para ajudar a desperta-lo de seu sono.	Speaker=Headmistress Hyapathia
+conversation_vjqlxz_text	Imagine explorar o poder ilimitado! Enviando onda apos onda de energia crua e indomavel atraves do cosmos.	Speaker=Headmistress Hyapathia
+conversation_et2ch3_text	So de pensar nisso me faz tremer de antecipacao.	Speaker=Headmistress Hyapathia
+conversation_z9do52_text	Se este Necronomicog tiver pelo menos {format emphasis} METADE {format reset} dos poderes que voce descreve ...	Speaker=Copernica
+conversation_kr9fma_text	 ... como voce pode seriamente {format emphasis}CONSIDERAR{format reset} usa-lo para manipular os elementos?!	Speaker=Copernica
+conversation_qjzihl_text	Parece que a estrutura desta velha escola ainda tem voce sob seu controle. Que decepcionante!	Speaker=Headmistress Hyapathia
+conversation_ezzyfv_text	Copernica, estou convidando voce a fazer parte da revolucao. Basta olhar para voce, rasgando minha fechadura com seu potencial contido.	Speaker=Headmistress Hyapathia
+conversation_ahtneh_text	Sacuda seus medos, pegue minha mao e deixe-me guia-lo. Atraves do fogo a natureza renasce.	Speaker=Headmistress Hyapathia
+conversation_vodvuf_text	Eu... eu nao posso. {format emphasis} NaO VOU! {format reset}	Speaker=Copernica
+conversation_o9ip5g_text	Nosso chamado e prover o bem de muitos, e disso que se trata a alquimia.	Speaker=Copernica
+conversation_7znieb_text	Nao vou seguir voce nesse caminho distorcido e megalomaníaco.	Speaker=Copernica
+conversation_hiwg4j_text	Etiquetas, etiquetas, etiquetas...	Speaker=Headmistress Hyapathia
+conversation_2qvary_text	Se voce esta tao decidido a residir na parte submissa, entao deixe que isso seja um problema para lembrar.	Speaker=Headmistress Hyapathia
+
+# ch4_gilgamech_first_01		
+conversation_j5mzhw_text	Acabou o jogo, Gilgamech! Nao vamos deixar voce acordar aquele monstro.	Speaker=Copernica
+conversation_vgfa0s_text	Se voce nao prestar atencao as minhas palavras, tudo que me resta e minha lamina...	Speaker=Orik
+
+# ch4_gilgamech_first_02		
+conversation_0i0i00_text	Finalmente estamos de acordo. Voce sabe que sempre preferi a acao as palavras.	Speaker=Gilgamech
+
+# ch4_gilgamech_first_03		
+conversation_540ttg_text	Nem sempre concordamos sobre a melhor maneira de resolver um problema...	Speaker=Orik
+conversation_r0jpge_text	... mas acordar o Behemoth e {format emphasis}ALeM{format reset} imprudente. Mesmo para os seus padroes.	Speaker=Orik
+
+# ch4_gilgamech_first_04		
+conversation_or2qlk_text	"""Reckless"""" eu ja matei aquela fera antes, e farei isso de novo."""	Speaker=Gilgamech
+conversation_ejxbyq_text	Mas vou lhe dizer uma coisa: se sua lamentavel trupe sentir que o destino esta acenando, de um passo a frente.	Speaker=Gilgamech
+
+# ch4_gilgamech_first_05		
+conversation_27qhjq_text	Uma luta justa contra o Verdadeiro Heroi Antigo.	Speaker=Gilgamech
+
+# ch4_gilgamech_first_06		
+conversation_14r2mv_text	Ah, que fofo. Bem, minhas articulacoes precisam de um pouco de flexibilidade.	Speaker=Gilgamech
+
+# ch4_gilgamech_first_07		
+conversation_bpuhjl_text	Eu nao vou desistir.	Speaker=Orik
+
+# ch4_gilgamech_first_08		
+conversation_bb9pfx_text	Eu ficaria desapontado se voce fizesse isso.	Speaker=Gilgamech
+
+# ch4_gilgafortressa_moonjuice_01		
+conversation_5s2w5p_text	Finalmente algo legal!	Speaker=Galleo
+
+# ch4_gilgafortressa_moonjuice_02		
+conversation_mdbvnh_text	Suco produzido a partir de partes do corpo...? Obrigado, mas nao, obrigado.	Speaker=Galleo
+conversation_sg36zo_text	Vamos passar para o baú número dois.	Speaker=Galleo
+
+# ch4_gilgafortressa_moonjuice_03		
+conversation_55mfb2_text	Do que voce esta falando?	Speaker=Tarah
+conversation_n1vu5m_text	Outro retro-espectro, talvez?	Speaker=Orik
+conversation_539cdx_text	Sim, ou isso ou ele esta completamente perdido.	Speaker=Tarah
+
+# ch4_gilgafortressa_moonjuice_04		
+conversation_w63pfo_text	Ah, sucata, nao...	Speaker=Galleo
+conversation_nzfzy5_text	Hein? Nao vejo {format emphasis}NADA?{format reset}	Speaker=Tarah
+
+# ch4_gilgafortressa_moonjuice_05		
+conversation_d00ra3_text	Difícil dizer, realmente.	Speaker=Orik
+
+# ch4_gilgafortressa_moonjuice_06		
+conversation_mu3fyi_text	Seja o que for, acabe com isso para que possamos continuar!	Speaker=Tarah
+conversation_r1aeu9_text	acho que vou passar mal...	Speaker=Galleo
+
+# ch4_gilgafortressa_moonjuice_07		
+conversation_oknbrp_text	Urgh, quase posso sentir o gosto novamente.	Speaker=Galleo
+
+# ch3_cursedtree_darkness_01		
+conversation_a9h7df_text	E-esta escuro como breu! e como olhar para um ônix preto...	Speaker=Copernica
+conversation_rmjos0_text	Pessoal! Sinto algo realmente viscoso e nojento aqui!	Speaker=Armilly
+conversation_ilqazq_text	Tmmk voce e um ai da minha mae.	Speaker=Galleo
+
+# ch3_cursedtree_after_gilga_campsite		
+conversation_aurh77_text	Mas Orik, se durante todo esse tempo voce soube que Gilgamech era o Lorde das Trevas, por que escondeu isso de nos?	Speaker=Copernica
+conversation_lylj2a_text	Eu precisava ter certeza de que voce estava pronto para a tarefa, ou simplesmente mandaria voce para uma sepultura precoce.	Speaker=Orik
+conversation_kxg7bp_text	Voces provaram ser, sem sombra de dúvida, verdadeiros herois, e lamento te-los desencaminhado.	Speaker=Orik
+conversation_9lkuz4_text	Como e que acabamos aqui nesta confusao...? Ha muitas coisas que voce precisa nos contar.	Speaker=Galleo
+conversation_79qr0n_text	Hmpf, por que isso importa? Nada importa...	Speaker=Armilly
+conversation_ebp3aj_text	A primeira vez que conheci Gilgamech foi na Temperanca de Lux Ultima, uma ordem de cavaleiros nas montanhas mais ao norte.	Speaker=Orik
+conversation_nngmdh_text	Desde o primeiro dia, todos o adoraram e ele simplesmente adorou.	Speaker=Orik
+conversation_cx3pas_text	Ele era puro como a neve, incomparavel em forca e bravura, mas, hum...	Speaker=Orik
+conversation_yh4ja8_text	... propenso a abrir caminho atraves das disciplinas mais autorreflexivas.	Speaker=Orik
+conversation_951j3x_text	Suspiro, quantas noites nao passei tentando entusiasma-lo pela filosofia ou pelas artes visuais?	Speaker=Orik
+conversation_k2rvnb_text	Quando o Grande Cavaleiro escolheu Gilgamech para enfrentar o Behemoth...	Speaker=Orik
+conversation_07itjj_text	... Eu, por sua vez, fui escolhido para ser seu companheiro e escudeiro. Ajudante, se voce quiser.	Speaker=Orik
+conversation_5or86w_text	Todos voces ja ouviram a historia de como derrotamos o monstro, entao nao vou entrar em detalhes.	Speaker=Orik
+conversation_wn3ybx_text	Basta dizer que Gilgamech arrancou o Necronomicog do monstro.	Speaker=Orik
+conversation_nbn6jd_text	O Grande Cavaleiro de Lux Ultima fez questao de encontrar um lugar adequado para o Necronomicog...	Speaker=Orik
+conversation_vsdvmv_text	... enterra-lo em um local secreto e remoto, onde nao faria mal.	Speaker=Orik
+conversation_fws2ve_text	De qualquer forma, quando encontrei Gilgamech pela última vez, depois de todo esse tempo, ele havia mudado. Ele se considerou esquecido e que a era dos herois havia acabado.	Speaker=Orik
+conversation_8iasye_text	Ele queria usar o Necronomicog. Seu plano era despertar novamente o Behemoth para que pudesse derrota-lo e ser o grande heroi novamente.	Speaker=Orik
+conversation_zdfmuu_text	"""Ou como ele disse: """"Mostre as pessoas o que realmente e o verdadeiro heroísmo."""	Speaker=Orik
+conversation_vz4t6t_text	Armilly, voce sabia que Gilgamech criou a primeira Guilda organizada, naquela epoca, para promover o verdadeiro heroísmo?	Speaker=Orik
+conversation_ap7lbg_text	... Tanto faz...	Speaker=Armilly
+conversation_nhoe5r_text	...	Speaker=Orik
+conversation_h0csoo_text	Tentei faze-lo ver a loucura do seu plano, mas pude ver nos seus grandes e corajosos olhos que as minhas palavras...	Speaker=Orik
+conversation_zbneh0_text	A mensagem caiu em ouvidos surdos.	Speaker=Orik
+conversation_05oza9_text	O Grande Cavaleiro nunca divulgaria o paradeiro do Necronomicog.	Speaker=Orik
+conversation_tjz4z2_text	Mas eu nao podia confiar na sua localizacao secreta para impedir que Gilgamech alcancasse seu objetivo, entao precisava encontrar outra maneira de dete-lo.	Speaker=Orik
+conversation_08pwyu_text	Eu precisava convence-lo de que o verdadeiro heroísmo ainda existia, e quando ele me enjaulou e minhas esperancas estavam no nível mais baixo, eu encontrei voce...	Speaker=Orik
+conversation_2kuolf_text	E voce me mostrou verdadeiro heroísmo, mas agora vejo como meu velho amigo esta perdido. e tudo uma questao de sua propria gloria. Que idiota eu fui.	Speaker=Orik
+conversation_l5mba0_text	Voce acha que {format emphasis} VOCe e {format reset} o tolo?	Speaker=Galleo
+conversation_qa4fev_text	Huh?!	Speaker=Orik
+conversation_0r6qzv_text	"""Desde que comecamos este balanco, estou cheio de """"herois"""" fracotes... """	Speaker=Galleo
+conversation_f005a3_text	... alquimistas presuncosos, druidas alimentados com milho e diabos sabe.	Speaker=Galleo
+conversation_5aq9xy_text	Deixando de lado alguns protestos moderados, deixei-me arrastar por meio reino sem muito barulho.	Speaker=Galleo
+conversation_hixigx_text	Certo...	Speaker=Copernica
+conversation_gykvcw_text	Mas uma coisa {format emphasis} que REALMENTE {format reset} nao posso aceitar e ter feito tudo isso para simplesmente desistir assim que as coisas ficarem um pouco mais difíceis.	Speaker=Galleo
+conversation_ya8unw_text	Muito certo! Nao vou deixar aquele valentao acabar com o mundo.	Speaker=Tarah
+conversation_pjh4it_text	Eu e meu irmao nao saímos de todos os infernos que existem apenas para atacar algum atleta chauvinista com complexo de superioridade.	Speaker=Tarah
+conversation_gcw3x0_text	...	Speaker=Orik
+conversation_ihu3p0_text	Eu vi como e facil desviar-se ate mesmo do caminho da ciencia...	Speaker=Copernica
+conversation_poroey_text	Quando a alquimia e usada para o mal do mundo em vez do bem. Muito menos o que isso faz com as pessoas que amamos...	Speaker=Copernica
+conversation_it631i_text	Eu nao posso deixar isso acontecer. Nao posso deixar que isso molde o mundo para as geracoes futuras.	Speaker=Copernica
+conversation_7qh0kl_text	eu...	Speaker=Orik
+conversation_e6040a_text	Sinto-me envergonhado por ter trazido o desespero para tao longe em minha mente.	Speaker=Orik
+conversation_y7krsa_text	Nosso tempo juntos sublinha, repetidamente, que os herois existem em todas as formas e tamanhos.	Speaker=Orik
+conversation_78ea8k_text	Nunca devemos desistir de nos mesmos. Nunca devemos desistir do mundo.	Speaker=Orik
+conversation_8vxzei_text	A fe esta ganhando terreno...	Speaker=Orik
+conversation_mdcuzj_text	Ainda ha tempo...	Speaker=Orik
+conversation_atiabb_text	Ainda ha tempo!	Speaker=Orik
+conversation_cf5edb_text	O que voce diz, Armilly?	Speaker=Orik
+conversation_ufqfh2_text	...	Speaker=Armilly
+conversation_uild13_text	"""Vamos, Milly! Se esta nao e uma chance de """"implementar o conhecimento na pratica, para o bem de muitos"""", entao o que e?"""	Speaker=Copernica
+conversation_foj2z1_text	...	Speaker=Armilly
+conversation_i0wwlf_text	"""Nossos herois estavam sem sorte e no seu nível mais baixo, mas ainda assim... havia uma centelha de esperanca."""	Speaker=Armilly
+conversation_yzei30_text	Entao o que estamos esperando? Vamos derrotar um Lorde das Trevas!	Speaker=Galleo
+
+# canary_knight_dragon_defeated		
+conversation_yeusuw_text	Ainda bem que estou acostumada a rodar!	Speaker=Captain Canary
+
+# ch1_rescue_first_heroes_01		
+conversation_w76eor_text	"""{format enfase}NoS ENCONTRAMOS-NOS!{format reset} """"Depois de procurar por todos os lados, nossa corajosa gangue finalmente encontrou os herois sequestrados!"""	Speaker=Armilly
+conversation_dr24uf_text	"""Oprimido pela situacao, o Mestre da Guilda olhou para eles e-"""	Speaker=Armilly
+
+# ch1_rescue_first_heroes_02		
+conversation_ax9y2j_text	Espere um minuto, nao consigo ver o Guild Master Gainz em lugar nenhum...	Speaker=Armilly
+conversation_skbf5f_text	Eles nos organizaram em celas diferentes. Ei... 	Speaker=Party of Guild Heroes
+conversation_uznwuc_text	... voce nao e aquele campones maluco que tentou invadir nossa festa de Natal no Guild Club?	Speaker=Party of Guild Heroes
+conversation_dnzlg2_text	Eu e meus pais estavamos entregando frutas...	Speaker=Armilly
+conversation_5fhabh_text	Eu so queria dizer ola ao Mestre da Guilda e perguntar se ele recebeu minha última inscricao...	Speaker=Armilly
+conversation_1z20bf_text	Agora que temos alguns herois {format emphasis}OFICIAL{format reset} do nosso lado, salvar os outros nao sera um problema!	Speaker=Armilly
+conversation_1r0lhl_text	"""Nao sei como voce esta chamando sua pequena""""reuniao"""", mas para encenar uma missao de resgate {format emphasis}OFICIAL{format reset}, teríamos que preencher o formulario 13-37..."""	Speaker=Party of Guild Heroes
+conversation_9prhte_text	... e esses documentos estao no Guild Club, ao lado da fonte de chocolate.	Speaker=Party of Guild Heroes
+conversation_lsftib_text	Entao voce ve, precisamos voltar para la.	Speaker=Party of Guild Heroes
+conversation_0v60bf_text	Certo, me desculpe...	Speaker=Armilly
+
+# ch1_rescue_first_heroes_03		
+conversation_8rrw9l_text	Eles com certeza saíram com pressa. Tanta coisa para bravura e todas essas coisas.	Speaker=Galleo
+conversation_5k6ql2_text	... Guild Master Gainz e os outros ainda estao presos, precisamos seguir em frente!	Speaker=Armilly
+conversation_9ol996_text	Admiravel!	Speaker=Orik
+
+# ch1_saveheroes_dragon_01		
+conversation_44loqe_text	Uau, um dragao! Eu nunca vi um dragao de verdade antes!	Speaker=Armilly
+conversation_a1mdd5_text	Sim, mas apenas contido com seguranca no terreno da faculdade...	Speaker=Copernica
+conversation_xi4z1b_text	... e este usa o mesmo tipo de barda com símbolos identicos.	Speaker=Copernica
+conversation_a7k4nr_text	As diretrizes e o espírito do Colegio de Alquimia foram claramente violados.	Speaker=Copernica
+conversation_6dglyz_text	Aquele bando teimoso da aldeia!	Speaker=Captain Canary
+conversation_bgkovy_text	Esteja avisado, recebi este dragao de meus novos amigos alquímicos e nao vou me conter desta vez!	Speaker=Captain Canary
+conversation_g30zk1_text	Diga-nos quem e seu aliado, seu cerebro de passaro giratorio!	Speaker=Copernica
+conversation_wcomul_text	Hmpf, voce vai se arrepender dessa frase.	Speaker=Captain Canary
+conversation_gqane2_text	Ha! Vencemos voce uma vez, venceremos de novo!	Speaker=Armilly
+
+# ch1_alchemy_first_hint_01		
+conversation_d7ylnt_text	O que e isso? Esses pergaminhos trazem a insígnia da Biblioteca do Alchemy College!	Speaker=Copernica
+
+# ch1_alchemy_first_hint_02		
+conversation_bm6d9a_text	Talvez os capangas do Void estejam tentando fazer uma leitura leve?	Speaker=Galleo
+
+# ch1_alchemy_first_hint_03		
+conversation_m6o2dj_text	"""Aprimoramentos e conjuracao de nível IV - um guia avancado para modificacoes de feitico."""	Speaker=Copernica
+conversation_biw65j_text	Talvez nao tao leve...	Speaker=Galleo
+conversation_k5p814_text	"""As paginas estao todas marcadas com """"R"""", o que significa que sao da secao restrita da biblioteca. Elas nunca devem sair das dependencias da faculdade!"	Speaker=Copernica
+conversation_5n43gl_text	Voce acha que alguem os contrabandeou para fora da Faculdade de Alquimia?	Speaker=Armilly
+conversation_0a8fy9_text	Independentemente de como chegaram aqui, e uma clara violacao dos regulamentos da Faculdade.	Speaker=Copernica
+
+# ch1_alchemy_second_hint_01		
+conversation_v0pt1n_text	"""Huh? Mais documentos... """"Ganhando alquimicamente a confianca de um dragao - domine, treine, aumente o calor""""."""	Speaker=Copernica
+conversation_d8gq0i_text	Isso e mais abrangente do que aqueles outros pergaminhos que encontramos...	Speaker=Copernica
+
+# ch1_alchemy_second_hint_02		
+conversation_f1g105_text	Somente os professores universitarios teriam acesso a material de nível tao elevado!	Speaker=Copernica
+conversation_4okoc1_text	"""Deixe-me adivinhar, """"Double-R"""" para {format emphasis}REALMENTE{format reset} restrito?"""	Speaker=Galleo
+conversation_3jmu8x_text	Voce suspeita de podridao entre os professores da faculdade? Uma raposa no galinheiro?	Speaker=Orik
+
+# ch1_alchemy_second_hint_03		
+conversation_bdxbrj_text	Nao sei o que pensar... Isso tudo e tao inesperado.	Speaker=Copernica
+conversation_fzy8jd_text	Ate mesmo imaginar que o conhecimento do Colegio seria usado em benefício de um exercito maligno...	Speaker=Copernica
+conversation_mwjcff_text	e melhor nos apressarmos e encontrarmos os Herois da Guilda.	Speaker=Copernica
+
+# ch1_saveheroes_see_merchant		
+conversation_5z0xyu_text	Huh? Como diabos a carroca entrou aqui?	Speaker=Armilly
+conversation_pfdegt_text	Bem, envolvia uma escada e um par de salto alto. De qualquer forma, nao foi facil!	Speaker=Mysterious Merchant
+
+# ch3_haunted_enter_cursed_city_01		
+conversation_a2s2sk_text	Algo parece errado...	Speaker=Tarah
+
+# ch3_haunted_enter_cursed_city_02		
+conversation_p13s03_text	Onde estao os comerciantes e a rale local?	Speaker=Tarah
+conversation_o8lh7y_text	Normalmente, agora voce estaria nadando em vendedores ambulantes tentando lhe vender lixo ou roubar suas coisas.	Speaker=Tarah
+conversation_r4hw2v_text	Apenas me indique as fontes termais e o centro turístico.	Speaker=Galleo
+conversation_x10zxs_text	Meu Deus, o comediante e um sapo...	Speaker=Tarah
+
+# ch3_haunted_enter_cursed_city_03		
+conversation_s4gg4q_text	Estou falando serio, idiotas, ha alguns assuntos engracados acontecendo aqui. Mais engracado do que o normal, claro.	Speaker=Tarah
+conversation_tvb4i9_text	Onde esta o velho Hawker Jim?	Speaker=Thayne
+
+# ch3_haunted_enter_cursed_city_04		
+conversation_3nxc95_text	Voce tem razao! Basta pensar no que ele passou para pousar em uma esquina perto da entrada da cidade.	Speaker=Tarah
+conversation_xql86o_text	Para chamar a atencao ou carteiras de clientes em potencial.	Speaker=Thayne
+conversation_ukn2ub_text	Ele nunca desistiria de seu lugar, a menos que algo serio tivesse acontecido.	Speaker=Tarah
+conversation_kgcwuf_text	Voce sugere algo acima da trapaca habitual que esta em jogo aqui?	Speaker=Orik
+conversation_x7g9sk_text	Ei, essas pessoas podem ter sido vigaristas e enganadores, mas ainda estavam lado a lado.	Speaker=Tarah
+
+# ch3_haunted_enter_cursed_city_05		
+conversation_29303l_text	Claro, eles roubariam um do outro...	Speaker=Thayne
+conversation_yw9qa3_text	... mas nunca cruzou a linha de derramar sangue.	Speaker=Tarah
+conversation_ilkge7_text	"""Ou como Hawker Jim costumava dizer: """"Voce escolhe um batedor de carteiras, voce escolhe todos nos."""" """	Speaker=Tarah
+conversation_gy2fg5_text	Isso nao e importante agora... Onde esta o Necronomicog?	Speaker=Copernica
+conversation_5h08c4_text	Bem, nao dissemos que sabíamos {format emphasis}EXATAMENTE{format reset} onde esta...	Speaker=Tarah
+
+# ch3_haunted_enter_cursed_city_06		
+conversation_3vkd3j_text	Esta por aqui em algum lugar. Devíamos falar com Bob, ele esta envolvido em tudo o que acontece por aqui.	Speaker=Tarah
+conversation_wrrp14_text	Ele e duvidoso, mas se voce tiver dinheiro, ele fornecera o que voce precisa.	Speaker=Tarah
+conversation_570a00_text	Isso e reconfortante...	Speaker=Galleo
+
+# key_guard_09		
+conversation_bwkpcv_text	Agora {format emphasis} ISSO e {format reset} um bom cachorrinho!	Speaker=Keymaster Kleidon
+
+# ch1_findthekey_lever_pulled		
+conversation_zhvbc2_text	Parecia um portao se abrindo para mim.	Speaker=Galleo
+
+# ch1_saveheroes_first_gate_01		
+conversation_ik8cx4_text	Parece que este portao esta conectado a um mecanismo de mola.	Speaker=Galleo
+conversation_ha8jak_text	Ou seja, provavelmente poderemos encontrar uma alavanca que o opere... em algum lugar por aqui.	Speaker=Galleo
+
+# ch1_saveheroes_first_gate_02		
+conversation_rl5vs8_text	"""Nossos herois estavam determinados a superar o inflexível obstaculo de ferro colocado em seu caminho."""	Speaker=Armilly
+
+# ch2_the_long_walk_arrive_02		
+conversation_sndz2r_text	Um pouco rapido demais para o meu gosto.	Speaker=Galleo
+conversation_bysug4_text	Estamos quase la, o portao da faculdade fica logo a frente.	Speaker=Copernica
+
+# ch2_collegegate_wagon		
+conversation_pj4jmg_text	E olha, o comerciante ja esta aqui!	Speaker=Armilly
+conversation_7c4fq9_text	Bem, seguir voce e bom para os negocios, assim como seguir abutres ate um cadaver fresco.	Speaker=Mysterious Merchant
+
+# ch2_alchemy_recruit_purple_02		
+conversation_rqa6hd_text	Ah! Parece que alcancamos os invasores e {format enfatiza}OUTRO{format reset} dragao!	Speaker=Armilly
+
+# ch2_alchemy_recruit_purple_04		
+conversation_4ti59z_text	O prisma... desapareceu totalmente...	Speaker=Thayne
+conversation_tjmpp0_text	{format emphasis} OLHA O QUE VOCe FEZ! {format reset} Vamos demorar ainda mais para sair agora!	Speaker=Tarah
+conversation_1xzvyy_text	Minhas sinceras desculpas por qualquer inconveniente de sua parte.	Speaker=Orik
+conversation_27cr18_text	No entanto, do nosso lado, ainda temos os meios necessarios para avancar atraves dos Portoes do Viajante.	Speaker=Orik
+conversation_skbju6_text	Neste ponto, a colaboracao certamente beneficiaria a todos nos.	Speaker=Orik
+
+# ch2_alchemy_recruit_purple_05		
+conversation_83jmxj_text	Temos escolha? Hmpf, tudo bem. Mas somos {format emphasis} NaO somos {format reset} parceiros, aliados, amigos ou algo assim.	Speaker=Tarah
+conversation_z6gx4w_text	Estamos apenas andando na mesma direcao.	Speaker=Tarah
+conversation_dpd8jf_text	Se eu vir algo que me apetece, vou agarra-lo, quer pertenca a voce ou nao... e nao ha nada que voce possa fazer a respeito.	Speaker=Tarah
+conversation_g3yglr_text	Seu furtivo estridente...	Speaker=Copernica
+conversation_hyafdy_text	Esplendido! Deu tudo certo sem que ninguem se machucasse.	Speaker=Orik
+conversation_eymh77_text	Coloque uma meia, cabeca peluda.	Speaker=Tarah
+conversation_4uddqb_text	Exceto pelos meus sentimentos, claro.	Speaker=Orik
+
+# ch2_merchant_travel		
+conversation_vumlrg_text	Ah, voce esta indo para algum lugar novo?	Speaker=Mysterious Merchant
+conversation_bmyuq9_text	Com certeza estamos! E ja que voce provavelmente nos seguira de qualquer maneira, podemos leva-lo nesse passeio?	Speaker=Armilly
+conversation_bosiz5_text	Basta subir a bordo. Os trechos mais longos tendem a ser um pouco solitarios, entao eu certamente precisaria de alguma companhia!	Speaker=Mysterious Merchant
+
+# ch3_ladder_chapter_end_01		
+conversation_j96dlp_text	Para cima vamos.	Speaker=Orik
+
+# ch3_cursedtree_necronomicog_04		
+conversation_8487bw_text	"""... e voltou com o premio para a luz acima."""	Speaker=Armilly
+
+# ch4_mountain_intro_02		
+conversation_b1dwgv_text	La impediremos que Gilgamech o desperte.	Speaker=Orik
+conversation_lm2qtg_text	Eu mudei de ideia. Voltemos a fogueira.	Speaker=Galleo
+conversation_9dhftf_text	Armilly? Voce nao disse nada desde que saímos da Cidade Amaldicoada...	Speaker=Copernica
+conversation_1qf0gu_text	Nao se preocupe.	Speaker=Armilly
+conversation_2cky4j_text	Mexa-se antes que minhas palpebras congelem.	Speaker=Tarah
+
+# ch4_mountain_intro_01		
+conversation_0j2bbn_text	Devemos atravessar as Montanhas Darkfrost para chegar a fortaleza sob a qual reside o Behemoth.	Speaker=Orik
+
+# ch3_colosseum_guard_01		
+conversation_9oydpv_text	A multidao esta ficando turbulenta... Onde esta aquele vigarista?	Speaker=Ringmaster
+
+# ch3_colosseum_guard_02		
+conversation_ntbyvi_text	Ei, voce e o mestre de cerimônias? Bob acabou de nos contar-	Speaker=Armilly
+conversation_yz4pnj_text	{format emphasis}ESPERE{format reset} so um minuto! Voce disse Bob? e melhor que aquele encantador de serpentes traicoeiro venha para ca, ele me deve um dragao!	Speaker=Ringmaster
+conversation_l3b2lo_text	Bem... sobre isso, esta morto.	Speaker=Armilly
+conversation_lm4m1z_text	{format emphasis}O QUe?!{format reset} Mas preciso de um ato final para as... festividades desta noite.	Speaker=Ringmaster
+conversation_1zumw6_text	Ei, voce parece um bando durao!	Speaker=Ringmaster
+conversation_yl6vg7_text	Nao estamos aqui para o show.	Speaker=Copernica
+conversation_7615co_text	Bob nos disse que voce talvez saiba onde o Necronomicog esta enterrado.	Speaker=Copernica
+conversation_cf4yua_text	Bem, esse nao e o tipo de informacao que voce distribui de graca...	Speaker=Ringmaster
+conversation_sz6a8y_text	... mas se voce concordar em me ajudar entrando em algumas brigas e fazendo disso um espetaculo...	Speaker=Ringmaster
+conversation_ggnc23_text	Voce aí, grandalhao verde, como se sentiria ao vestir esse traje de pele sublimemente estampado em escamas de dragao?	Speaker=Ringmaster
+conversation_88u0k3_text	Que tipo de show e esse mesmo?	Speaker=Galleo
+conversation_hr2he2_text	Nao e grande coisa, na verdade. Voce apenas precisa abordar alguns dos habitantes locais de uma maneira divertida.	Speaker=Ringmaster
+conversation_05gc4y_text	Se fizermos isto, nao sera contra nenhum dos habitantes locais.	Speaker=Tarah
+conversation_mijalm_text	Queremos enfrentar lutadores experientes, mercenarios, assassinos - voce escolhe.	Speaker=Tarah
+conversation_td3f9n_text	e mais assim! Vou coloca-lo contra a pior escoria que voce puder encontrar!	Speaker=Ringmaster
+conversation_r0c1hz_text	E se formos os últimos sobreviventes, voce nos dira o que queremos saber.	Speaker=Tarah
+conversation_vea07c_text	Hahaha! Gosto do seu estilo, garoto. Negocio.	Speaker=Ringmaster
+conversation_quqlkm_text	"""Com um convite para brigar, nossos herois entraram na briga."""	Speaker=Armilly
+
+# ch3_colosseum_battle_01		
+conversation_bfciwt_text	Senhoras, senhores e todos os demais – Bem-vindos ao nosso Coliseu, onde um futuro melhor espera por tras do proximo punho!	Speaker=Ringmaster
+conversation_m5cosd_text	Houve uma pequena mudanca no programa de hoje, mas eu diria que e para seu benefício. Em vez de um dragao chato e previsível...	Speaker=Ringmaster
+conversation_72g228_text	... Apresento a voces: {format emphasis}PLANO B E OS oRFaOS!{format reset}	Speaker=Ringmaster
+conversation_ab2gjt_text	Somos nos? Ele esta falando sobre nos?	Speaker=Armilly
+conversation_lb6jq2_text	Nao hesite e deixe a luta comecar!	Speaker=Ringmaster
+
+# ch3_colosseum_battle_02		
+conversation_drybal_text	Tudo bem, e disso que estou falando! Boa diversao a moda antiga para toda a família!	Speaker=Ringmaster
+conversation_fxknpc_text	Vamos aumentar um pouco a aposta! Rodada {format emphasis}DOIS{format reset} a Luta!	Speaker=Ringmaster
+
+# ch3_colosseum_battle_03		
+conversation_91lcv8_text	Uau, quem viu aquele chegando? Eu nao!	Speaker=Ringmaster
+conversation_5m1adw_text	Mas ainda nao acabou. Rodada {format emphasis} TReS {format reset} a Luta!	Speaker=Ringmaster
+
+# ch3_colosseum_battle_04		
+conversation_pqemu6_text	Um bando teimoso, mas eles nao sao imparaveis!	Speaker=Ringmaster
+conversation_ld4yyz_text	Vamos forcar um pouco mais. Rodada {format emphasis} QUATRO {format reset} a Luta!	Speaker=Ringmaster
+
+# ch3_colosseum_battle_finish		
+conversation_7nb17k_text	"""Nossos herois derrotaram tudo o que foi jogado contra eles e conquistaram o Coliseu!"""	Speaker=Armilly
+conversation_aa5x38_text	Entao, onde esta o Necronomicog?	Speaker=Copernica
+conversation_isqe63_text	Um acordo e um acordo.	Speaker=Ringmaster
+conversation_51uy5s_text	Bob tem isso, ele ja tem isso ha muito tempo. Ouvi dizer que ele o usa para produzir seu suco lunar.	Speaker=Ringmaster
+conversation_1c72pd_text	Druidas típicos... Sem ofensa.	Speaker=Copernica
+conversation_qiu2fs_text	Nada levado, ele esta fazendo o resto de nos ficar mal, isso e certo.	Speaker=Ringmaster
+conversation_b96ahn_text	E isso vem de mim, o cara que vende partes do corpo para ele.	Speaker=Ringmaster
+conversation_p3ckia_text	Por alguma razao ele precisa de muitos deles e me prometeu um dragao em troca.	Speaker=Ringmaster
+conversation_1uo59h_text	Essa fraude viscosa! Acho que e hora de apertarmos os parafusos nele.	Speaker=Tarah
+
+# ch3_bob_gone_01		
+conversation_lvqe0g_text	Onde esta esse vilao?	Speaker=Armilly
+conversation_8j0ez2_text	Talvez ele suspeitasse que estavamos atras dele.	Speaker=Orik
+
+# ch3_bob_gone_02		
+conversation_fobuww_text	Parece que ele foi levado para as catacumbas. Hmpf, adequado para um rato.	Speaker=Tarah
+conversation_9zyqby_text	Por que parece que estamos caindo em outra armadilha?	Speaker=Copernica
+conversation_4m53y7_text	"""Seguindo pela trilha dos ratos como se estivesse quente, eles decidiram se disfarcar."""	Speaker=Armilly
+
+# ch1_guards_stolen_key_01		
+conversation_6mt1ou_text	Se este fosse o soldado que guardava as chaves, entao este seria um beco sem saída.	Speaker=Galleo
+
+# ch1_guards_stolen_key_02		
+conversation_8qdfz4_text	Ha sinais de luta aqui e outros passos menores que levam na direcao daquela caverna.	Speaker=Copernica
+
+# ch1_guards_stolen_key_03		
+conversation_scy5nz_text	Ficar bisbilhotando pegadas o dia todo e divertido...	Speaker=Galleo
+conversation_179rdv_text	Mamae ficara feliz em saber que seu filho esta praticando podologia...	Speaker=Galleo
+conversation_9lgsuo_text	Contanto que isso tire voce daquele porao, tenho certeza que ela-	Speaker=Copernica
+conversation_k4e396_text	"""Depois de brincadeiras amigaveis, nossos herois decidiram deixar de lado o cansaco para seguir esta nova lideranca."""	Speaker=Armilly
+
+# ch1_see_guild_house		
+conversation_m6z70n_text	"""Uau, """"The Heroic Fields of Fair Ways"""", onde os bravos herois da Guilda relaxam tranquilamente entre seus feitos heroicos!"""	Speaker=Armilly
+conversation_msyoj0_text	e apenas um campo de golfe...	Speaker=Copernica
+
+# ch1_search_the_adventure_begins_01		
+conversation_3tqc9i_text	Olhe as pegadas, elas devem ter vindo por aqui!	Speaker=Armilly
+
+# ch1_saveheroes_first_lever_pulled		
+conversation_ykl1ku_text	Um ja foi, falta um!	Speaker=Armilly
+
+# ch1_saveheroes_second_lever_pulled		
+conversation_l2zt6t_text	Isso faz dois! Vamos voltar ao portao e salvar alguns herois!	Speaker=Armilly
+
+# ch2_alchemy_stair_to_headmistress_01		
+conversation_fisjiw_text	O escritorio do reitor... quero dizer, o escritorio da diretora fica nessas escadas.	Speaker=Copernica
+
+# ch3_searchcursed_first_clue_01		
+conversation_qwsgzv_text	Olha, arte druida!	Speaker=Armilly
+conversation_xkkg5x_text	Eu nao chamaria isso de arte, mas de marcacao de grama...	Speaker=Tarah
+conversation_9ng7mo_text	Se os símbolos sao importantes para os druidas, talvez valha a pena mante-los em mente.	Speaker=Orik
+
+# ch3_searchcursed_puzzle_01		
+conversation_vdt26d_text	Olha, uma exposicao de arte inteira!	Speaker=Armilly
+conversation_1hs27g_text	Bob nao disse que o mosteiro geralmente fica trancado?	Speaker=Copernica
+conversation_l23oqo_text	Isso torna mais provavel que esses símbolos sejam algum tipo de quebra-cabeca conectado a essa porta.	Speaker=Copernica
+
+# ch3_cursedcatacombs_puzzle_01		
+conversation_jt9xq9_text	"""Atravessando o submundo amaldicoado, nossos herois tropecaram em outra passagem barrada."""	Speaker=Armilly
+conversation_5vcvew_text	Isso e simplesmente irritante.	"Speaker=Galleo Notes=A pun referring to the barred passage being a grate. Instead of saying ""That's just great"", the word grate is used."
+
+# ch3_cursedcatacombs_puzzle_02		
+conversation_8d8m41_text	Ouso sugerir que esses símbolos rúnicos possam funcionar da mesma maneira que os da cidade?	Speaker=Orik
+conversation_g5huv6_text	Se sim, vamos manter os olhos abertos.	Speaker=Copernica
+
+# ch4_mountain_outro_01		
+conversation_5xrbap_text	Aqui esta, o local de descanso final do Behemoth.	Speaker=Orik
+
+# ch4_mountain_outro_02		
+conversation_iof5gf_text	Antes de eles proprios entrarem silenciosamente nas paginas da historia, a Temperanca de Lux Ultima ergueu esta fortaleza sobre o corpo sem vida do monstro.	Speaker=Orik
+conversation_44qseb_text	Tudo bem, vamos!	Speaker=Tarah
+
+# ch4_gilgafortressa_dragon_03		
+conversation_6ro4rl_text	Vamos pegar essa chave e voltar para a porta trancada.	Speaker=Tarah
+
+# ch4_gilgafortressa_headmistress_03		
+conversation_pbv9h7_text	Vamos pegar a chave e voltar para aquela porta trancada.	Speaker=Galleo
+
+# ch3_roadblock_01		
+conversation_9fp5vz_text	Isso e o maximo que posso levar voce.	Speaker=Mysterious Merchant
+
+# ch3_roadblock_02		
+conversation_cfkspr_text	Entao nao ha problema em subir escadas íngremes em torres sinuosas, passar por portoes trancados...	Speaker=Galleo
+conversation_lia1aw_text	... ou de repente ficar do outro lado de abismos aparentemente intransponíveis.	Speaker=Galleo
+conversation_gsp9m8_text	Mas voce nao pode nos levar para mais perto da cidade?	Speaker=Galleo
+conversation_01uuq2_text	Depois daquela viagem acidentada, minha carroca precisa descansar um pouco.	Speaker=Mysterious Merchant
+conversation_q589bi_text	Ah, pobre carroca! Voce apenas descansa essas rodas cansadas.	Speaker=Armilly
+
+# ch3_orik_01		
+conversation_nz4skw_text	Quando voce disse que a vida selvagem era diferente, nao imaginei que fosse tao corrompida.	Speaker=Orik
+conversation_stude1_text	Parece que sempre foi assim.	Speaker=Tarah
+
+# ch3_orik_02		
+conversation_hg6cyt_text	Admito que tive minhas dúvidas sobre sua afirmacao, mas agora vejo isso com clareza. O Necronomicog esta definitivamente por perto.	Speaker=Orik
+
+# ch2_ingredient_boss_room_01		
+conversation_fy7jdf_text	"""Essa deve ser, sem dúvida, a """"raiz Jimmy""""."""	Speaker=Orik
+conversation_mefxlq_text	Quao maravilhosa e caprichosa a natureza pode ser!	Speaker=Orik
+
+# ch2_ingredient_boss_room_02		
+conversation_4kymrm_text	A natureza e verdadeiramente incrível se voce olhar para ela atraves da luz sobria da alquimia.	Speaker=Copernica
+conversation_g4wnfw_text	Essa coisa, no entanto, e cultivada por druidas, entao provavelmente ha algum ritual pouco ortodoxo ou outra bobagem envolvida.	Speaker=Copernica
+conversation_2aj26f_text	Eu nao ficaria nem um pouco surpreso se a propria floresta tivesse sido afetada de alguma forma por essa coisa.	Speaker=Copernica
+conversation_75ec32_text	Entao... nao vamos usar?	Speaker=Armilly
+conversation_wg2tbl_text	Claro que estamos! Estamos {format emphasis}NaO{format reset} construindo uma catapulta!	Speaker=Copernica
+
+# ch2_ingredient_boss_room_03		
+conversation_lvvhpx_text	Voce ouviu isso?	Speaker=Armilly
+conversation_c8zkof_text	Algo esta se movendo nas arvores...	Speaker=Armilly
+conversation_6cos3x_text	Hein? Tudo o que ouco e o farfalhar das folhas.	Speaker=Galleo
+conversation_rlbm62_text	Olhe!	Speaker=Armilly
+
+# ch2_ingredient_boss_room_04		
+conversation_41w2lm_text	Eu disse que a floresta teria sido afetada!	Speaker=Copernica
+conversation_d4vdcm_text	Nao, uma tonelada de gosma caindo do ceu poderia ter acontecido em qualquer lugar.	Speaker=Galleo
+
+# ch2_alchemy_headmistress_merchant		
+conversation_81gw4r_text	Isso esta ficando ridículo...	Speaker=Copernica
+conversation_6ebd51_text	Estou bastante acostumado com terrenos acidentados. Se voce precisar de uma carona, e so me avisar!	Speaker=Mysterious Merchant
+
+# ch4_gilgamech_first_11		
+conversation_gp8vgc_text	Chega desse aquecimento!	Speaker=Gilgamech
+
+# ch4_gilgamech_first_16		
+conversation_g3ubq5_text	Eu realmente odeio quando ele faz isso.	Speaker=Galleo
+conversation_4s00uy_text	Ugh, voce parece que eu sinto...	Speaker=Tarah
+conversation_fqigrf_text	Rapido agora! Eu disse que nao iria desistir, precisamos persegui-lo!	Speaker=Orik
+
+# ch4_gilgamech_first_13		
+conversation_tkw2n1_text	Voces tem sido parceiros de treino úteis, mas fiquem aqui por enquanto.	Speaker=Gilgamech
+conversation_nuvs38_text	Tenho um mundo corrupto para remodelar.	Speaker=Gilgamech
+
+# ch4_gilgamech_first_15		
+conversation_wnfn2r_text	Jeepers... Minha cabeca parece estar queimando por dentro.	Speaker=Copernica
+
+# ch4_gilgamech_finale_intro		
+conversation_8ad8qw_text	Espancado ate quase morrer, e voce ainda quer mais? Voce realmente quer me forcar a terminar?	Speaker=Gilgamech
+conversation_r9s4ou_text	Ja chega!	Speaker=Armilly
+conversation_bspq8u_text	Voce nao esta mais agindo como um heroi, voce age como um vilao! Um senhor das trevas com um exercito maligno.	Speaker=Armilly
+conversation_id63xu_text	Passando por essa loucura e acordando o Behemoth...	Speaker=Armilly
+conversation_ke3fih_text	Isso reduzira sua lenda para sempre!	Speaker=Armilly
+conversation_17lo7k_text	Nao, ele ira reconstruí-lo.	Speaker=Gilgamech
+conversation_dkrjdb_text	Eu... tenho admirado voce a vida inteira, tentando honrar tudo o que voce representa.	Speaker=Armilly
+conversation_219ggv_text	As pessoas sempre riam de mim. Eles ainda fazem...	Speaker=Armilly
+conversation_9zvx11_text	Ah, Milly...	Speaker=Copernica
+conversation_9tt0wu_text	Esta tudo bem, porque no fundo eu provavelmente sempre soube...	Speaker=Armilly
+conversation_lmvovr_text	...que eu estava seguindo um sonho impossível.	Speaker=Armilly
+conversation_tuq7na_text	O sonho de ser igual a voce, Gilgamech, o Verdadeiro Heroi Antigo.	Speaker=Armilly
+conversation_148ic9_text	...	Speaker=Gilgamech
+conversation_4u60fv_text	Ja nem sei mais o que e heroísmo.	Speaker=Armilly
+conversation_m3xcvm_text	Mas {format emphasis}EU {format reset} sei que nao se trata de acordar o Behemoth para inflar seu proprio ego!	Speaker=Armilly
+conversation_qdarmk_text	Tentaremos impedi-lo e continuaremos tentando ate que a última faísca dentro de nos pisque e morra.	Speaker=Armilly
+conversation_rpemus_text	Voce tem razao.	Speaker=Gilgamech
+conversation_99fr1t_text	...!	Speaker=Armilly
+conversation_evdut7_text	Voce {format emphasis}NaO{format reset} sabe o que e heroísmo.	Speaker=Gilgamech
+conversation_636iqm_text	Nao vamos perder mais tempo.	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_6		
+conversation_iq6gpi_text	O destino me abandonou...?	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_7		
+conversation_x3b4mg_text	O Behemoth esta fugindo!	Speaker=Armilly
+
+# ch4_gilgamech_finale_behemoth_8		
+conversation_8xuopr_text	Voce esta... voce esta bem?!	Speaker=Orik
+conversation_zals2y_text	Eu so queria... mostrar ao mundo o que e o verdadeiro heroísmo.	Speaker=Gilgamech
+conversation_j2o3pg_text	Nao, voce nao fez isso, velho amigo...	Speaker=Orik
+conversation_zbo1td_text	Eu... eu queria que as pessoas se lembrassem de mim.	Speaker=Gilgamech
+conversation_g6p1iu_text	lembrei de voce...	Speaker=Orik
+
+# ch4_gilgamech_finale_behemoth_9		
+conversation_opkf2t_text	Ola? Monstro grande e assustador? Desaparecendo no ar?	Speaker=Armilly
+conversation_f2jgtq_text	Nao no ar... O Necronomicog abriu uma fenda no espaco!	Speaker=Copernica
+conversation_t554vc_text	Hnngh! O Behemoth... muito mais forte que da última vez...	Speaker=Gilgamech
+conversation_dfifzy_text	Eu preciso parar com isso!	Speaker=Gilgamech
+conversation_ke3qa8_text	Voce nao consegue nem se mover!	Speaker=Orik
+conversation_60agaa_text	Voce esta certo, mas ainda esta de pe.	Speaker=Gilgamech
+
+# ch4_gilgamech_finale_behemoth_10		
+conversation_tq7ga2_text	Siga a fera!	Speaker=Gilgamech
+conversation_ugrtl6_text	Certo!	Speaker=Orik
+
+# canary_knight_ambush_03		
+conversation_vwdsjr_text	Sujeito estranho, esse... Mas chega de perder tempo, vamos caminhar.	Speaker=Orik
+
+# cc_intro		
+conversation_xd3d74_text	Ora, se nao e meu plano B! Volte para dar outra chance a antiga arena, certo?	Speaker=Ringmaster
+conversation_ovzflk_text	Deixe-me contar como isso funciona. A última vez foi um acordo único. e pessimo deixar voce pular na fila, certo?	Speaker=Ringmaster
+conversation_nu1h55_text	Voce comecara nas ligas menores, assim como todos os outros. Tenho certeza de que voce nao ficara la por muito tempo.	Speaker=Ringmaster
+conversation_qus2qv_text	Cada divisao tem seu proprio campeao e seus proprios contendores. Voce ganha um premio por cada um que vencer.	Speaker=Ringmaster
+conversation_esffkp_text	Nao se preocupe, nos tiraremos suas partes do ringue e consertaremos voce se voce for nocauteado.	Speaker=Ringmaster
+conversation_qw1a0q_text	No entanto, voce so e recompensado pelas lutas que realmente venceu. E voce so ganha cada premio uma vez, entendeu?	Speaker=Ringmaster
+conversation_tnz3ga_text	Tambem nao ha chance de descansar entre as lutas, entao nao relaxe. e preciso entregar a violencia ininterrupta que esse público deseja, hein?	Speaker=Ringmaster
+conversation_bojqyh_text	Certo, ja falei o suficiente. Escolha uma divisao e vamos criar o caos!	Speaker=Ringmaster
+conversation_4jy7k0_text	De volta para mais derramamento de sangue, hein? Ah, o fascínio da arena e realmente doce, nao e?	Speaker=Ringmaster
+conversation_mzek9s_text	Vamos ver com quem voce vai brigar hoje.	Speaker=Ringmaster
+
+# cc_outro		
+conversation_87r9ov_text	Fantastico! Esplendido! A galera adorou cada segundo!	Speaker=Ringmaster
+conversation_poj095_text	Certo, vamos ver quais sao seus ganhos. Grandes lutas, grandes premios!	Speaker=Ringmaster
+conversation_ynbg6n_text	No entanto, nao ha novos premios para voce. Enfrente alguns desafios mais difíceis da proxima vez!	Speaker=Ringmaster
+conversation_bzflju_text	Ah, que pena. Nao consegui chegar ate o fim, hein?	Speaker=Ringmaster
+conversation_5u75d4_text	Nao se preocupe com isso. Contanto que voce ainda esteja de pe, deixaremos voce tentar novamente quando quiser.	Speaker=Ringmaster
+conversation_eqfnl3_text	Aqui, estes sao os seus ganhos pelas lutas que voce venceu. Nao posso deixar todo esse trabalho duro ficar sem recompensa.	Speaker=Ringmaster
+conversation_mrln4e_text	Voce nao ganhou nenhuma luta que ainda nao tivesse vencido, entao... nao ha mais premios para voce. Trabalhe mais da proxima vez!	Speaker=Ringmaster
+conversation_3ah9b6_text	Agora, gostaria de entrar na briga mais uma vez, ou terminamos aqui?	Speaker=Ringmaster
+
+# cc_getreadytofight		
+conversation_q6qrws_text	Maravilhoso! A arena acena, senhoras e senhores. Prepare-se para entregar alguma carnificina!	Speaker=Ringmaster
+
+# cc_maybenexttime		
+conversation_neb9sv_text	Talvez mais tarde. Temos algumas coisas para fazer.	Speaker=Armilly
+conversation_p1hce8_text	Certo, certo. Nao seja um estranho agora. Sempre que quiser, volte aqui.	Speaker=Ringmaster
+
+# cc_enoughfornow		
+conversation_clrgjx_text	Talvez mais tarde. Esse último foi bem difícil.	Speaker=Armilly
+conversation_vg3xst_text	Suponho que ate os brutos e bandidos precisam de descanso, nao e? Sempre que quiser, volte aqui.	Speaker=Ringmaster
+
+# ch4_outro_01		
+conversation_4rrdnh_text	Milly... Armilly!	Speaker=Copernica
+
+# ch4_outro_02		
+conversation_iuiid6_text	Estou vivo? O Behemoth, nos...	Speaker=Armilly
+
+# ch4_outro_04		
+conversation_ktx7il_text	Ola pessoal, acho que apaguei todos os incendios...	Speaker=Galleo
+conversation_ze5q7p_text	... mas temo que o Clube da Guilda nao possa ser salvo.	Speaker=Galleo
+conversation_gkcgho_text	Boa viagem!	Speaker=Copernica
+
+# ch4_outro_07		
+conversation_2dtlzd_text	Acho que tambem temos alguma reconstrucao a fazer.	Speaker=Tarah
+
+# ch4_outro_10		
+conversation_bd1yhz_text	Amigos, odeio interromper, mas antes de iniciarmos estes esforcos...	Speaker=Orik
+
+# ch4_outro_03		
+conversation_uqu1gr_text	Toda a vida deixou seu corpo gigantesco.	Speaker=Orik
+conversation_pv4ibk_text	E o Necronomicog?	Speaker=Armilly
+conversation_xuooho_text	Desmaterializado, sem deixar vestígios.	Speaker=Orik
+
+# ch4_outro_05		
+conversation_3ikty1_text	Sempre podemos reconstruí-lo...	Speaker=Armilly
+conversation_0iofvr_text	Suspiro, Milly...	Speaker=Copernica
+conversation_7i5ip5_text	... e transforme-o em algo novo, onde voce nao precisa de assinatura.	Speaker=Armilly
+conversation_3duc99_text	Para o bem de muitos... gosto disso!	Speaker=Copernica
+
+# ch4_outro_06		
+conversation_q92q6q_text	E a Faculdade de Alquimia tambem precisara de um plano de restauracao, alem de um novo currículo...	Speaker=Copernica
+conversation_k6xdwo_text	Algo mais inclusivo e acessível... hmm.	Speaker=Copernica
+
+# ch4_outro_08a		
+conversation_fazi63_text	Voce quer dizer em casa?	Speaker=Thayne
+
+# ch4_outro_08b		
+conversation_n718ob_text	Obviamente nao podemos confiar nos druidas para consertar o antigo orfanato.	Speaker=Tarah
+conversation_p5z1c3_text	Bem, depois de ajudar com as coisas aqui, acho que vou me juntar a voce.	Speaker=Galleo
+conversation_98xo8d_text	Uau, isso seria otimo!	Speaker=Tarah
+conversation_vnuwon_text	Mamae vai ficar um pouco emocionada por eu ter ido embora de novo, mas ela vai superar isso.	Speaker=Galleo
+
+# ch4_outro_09		
+conversation_wdv7sm_text	Ah, sim, tenho certeza que ela conseguira de alguma forma...	Speaker=Copernica
+
+# ch4_outro_11		
+conversation_kv9b71_text	... temos um enorme monstro petrificado que precisa ser tratado.	Speaker=Orik
+conversation_3lf84c_text	Ah, certo! Eu quase tinha esquecido disso.	Speaker=Armilly
+conversation_exr3x0_text	Realmente e uma bagunca...	Speaker=Armilly
+conversation_sofli1_text	Da última vez, eles ergueram uma fortaleza em cima dela. Tenho certeza de que podemos pensar em algo um pouco mais criativo.	Speaker=Orik
+
+# ch3_seeing_cursedcity_01		
+conversation_d0i68s_text	Bem, aqui estamos.	Speaker=Tarah
+
+# colosseum_guard_repeatable_01		
+conversation_pj2ptm_text	Quando estiver pronto para fazer barulho, basta entrar no Coliseu.	Speaker=Ringmaster
+
+# lostwoods_hint_01		
+conversation_hp1ehw_text	O que e isso? Um esboco de uma borboleta?	Speaker=Copernica
+conversation_w4ms5l_text	Bem, ha muitas borboletas incompletas por aqui.	Speaker=Galleo
+
+# book_blue		
+conversation_qzbso1_text	Bem, ola! Alguem mais reconhece isso?	Speaker=Armilly
+conversation_j336w4_text	Hum, que livro e esse?	Speaker=Copernica
+conversation_gbyhl1_text	Ah, e so o livro que alguem pegou emprestado da biblioteca com tanta frequencia que a capa caiu e ela teve que substituí-lo por...	Speaker=Armilly
+conversation_vlv05t_text	Ah, {format emphasis} ESSE livro {format reset}! Certo-ha-ha-ha-que-que-bom-caramba-olha-que-e-que-precisa-ir-indo-!!	Speaker=Copernica
+conversation_jxeynu_text	"""Orgulho e Alquimistas""""?"""	Speaker=Galleo
+
+# professor_notes		
+conversation_qsfoi8_text	"""Ei, tem algo escrito no quadro-negro. Diz {format emphasis}""""IMPORTANTE""""{format reset}."""	Speaker=Armilly
+conversation_h7pvxg_text	Talvez seja uma pista para algo que possa nos ajudar!	Speaker=Armilly
+conversation_vty2ld_text	"""Companheiros alquimistas e entusiastas da abobrinha!"""	Speaker=Armilly
+conversation_7l6elx_text	"""Minha pesquisa sobre a suposta megaabobrinha referida pelas tribos das montanhas como 'Medula Dourada' ou 'Sa-abobora'..."""	Speaker=Armilly
+conversation_dliflj_text	"""... finalmente se concretizou."""	Speaker=Armilly
+conversation_3gqmga_text	"""Supostamente, a 'Medula Dourada' migrou para as Montanhas Darkfrost..."""	Speaker=Armilly
+conversation_a0ybvx_text	"""... de um territorio estranho rico em flora e fauna desconhecidas."""	Speaker=Armilly
+conversation_ph70u3_text	"""Para futuras revisoes de mapas, decidi chamar este estranho territorio de """"Terras Amaldicoadas""""."""	Speaker=Armilly
+conversation_85e3il_text	"""(Aquele desmancha-prazeres do Conselho, Patrick, nao gosta, entao todo mundo deveria comecar a chama-lo assim ate que pegue.)"""	Speaker=Armilly
+conversation_nikkmo_text	"""Estou montando uma expedicao na montanha."""	Speaker=Armilly
+conversation_aayhlh_text	"""Quem tiver interesse em participar e fazer parte da historia da abobrinha pode assinar aqui!"""	Speaker=Armilly
+conversation_6bik0e_text	"""Atenciosamente, Prof. Lemuel"""	Speaker=Armilly
+conversation_l77jke_text	"""P.S. Nao se esqueca de arrumar suas almofadas de marmore."""	Speaker=Armilly
+conversation_1n79mn_text	Quantos se inscreveram para esta viagem do cuco?	Speaker=Galleo
+conversation_0jzvs9_text	Vamos ver...	Speaker=Armilly
+conversation_pbri91_text	Nenhum.	Speaker=Armilly
+
+# grave_dialog		
+conversation_220a73_text	"""Aqui jaz o Cavaleiro Benzememum, generoso benfeitor da cidade de ..."""	Speaker=Copernica
+conversation_fa1mo4_text	O resto esta desgastado... Nao consigo distinguir o nome da cidade nem datas.	Speaker=Copernica
+conversation_g5acdd_text	Deve ter sido o nome original da Cidade Amaldicoada.	Speaker=Armilly
+conversation_51b3ug_text	Isso foi ha muito tempo, ninguem esta por perto para lembrar o nome verdadeiro.	Speaker=Tarah
+
+# banner_dialog		
+conversation_501wk2_text	Agora {format emphasis} ISSO {format reset} parece um pouco exagerado. Quem e o lírio branco ajoelhado?	Speaker=Tarah
+conversation_4tvum8_text	“Aquele “lírio branco”” e o Grande Cavaleiro Lius, o fundador da Temperanca de Lux Ultima.	Speaker=Orik
+conversation_x9fzfc_text	Retratados abracando a luz sagrada de Algyron.	Speaker=Orik
+conversation_vs10jk_text	Sim... Parece um bando de narizes azuis para mim.	Speaker=Tarah
+conversation_ravnmn_text	Nao posso argumentar contra isso.	Speaker=Orik
+
+# barrel_lady_dialog		
+conversation_ldncw2_text	Ola...?	Speaker=Copernica
+conversation_gio2vy_text	Sim, meu filho?	Speaker=Madame Sinope
+conversation_6nfrbi_text	Voce precisa de uma mao para sair daquele barril?	Speaker=Armilly
+conversation_bwwjaf_text	Assim como o rei Algyron mantem o planeta unido desde o seu núcleo, eu mantenho a nossa sociedade unida a partir deste barril.	Speaker=Madame Sinope
+conversation_btv81h_text	"""Vou considerar isso um """"nao""""..."""	Speaker=Armilly
+conversation_vcs3k9_text	Hmm... por acaso voce nao viu um exercito passar por aqui ha pouco tempo?	Speaker=Copernica
+conversation_9xsulb_text	Eu certamente fiz. Eles foram um pouco faladores, mas pelo menos tiveram a decencia de me virar!	Speaker=Madame Sinope
+conversation_8025ha_text	Veja, assim como o destino, eu tenho tendencia a girar, e so ha um certo número de horas que posso ficar de cabeca baixa nesta coisa. 	Speaker=Madame Sinope
+conversation_u9572l_text	Certo...	Speaker=Copernica
+conversation_wiv63k_text	Tudo gira, mais cedo ou mais tarde.	Speaker=Madame Sinope
+
+# frozen_explorer_dialog		
+conversation_4ndbzq_text	Ele teve um dia difícil.	Speaker=Galleo
+conversation_12fjk3_text	Nao sei, ele parece meio feliz.	Speaker=Tarah
+
+# ch4_gilgamech_youfools		
+conversation_9el8cb_text	Seus tolos...	Speaker=Gilgamech
+
+# ch4_behemoth_before_portal		
+conversation_kde7a8_text	e isso!	Speaker=Armilly
+
+# ch4_behemoth_cursed_city_landing		
+conversation_y5mtf7_text	A cidade! Nosso...	Speaker=Thayne
+conversation_hqb60b_text	A besta destruira o mundo inteiro se nao a pararmos a tempo!	Speaker=Armilly
+conversation_vcheqn_text	Entao vamos avancar com pressa!	Speaker=Orik
+
+# ch4_behemoth_alchemy_collage_landing		
+conversation_a28l8f_text	E-ei! Ele nos teletransportou para... a faculdade!	Speaker=Copernica
+conversation_6msl1q_text	Nao podemos deixar todo esse conhecimento pegar fogo!	Speaker=Copernica
+conversation_2ieykk_text	Entao vamos parar o monstro antes que isso aconteca.	Speaker=Galleo
+
+# ch4_behemoth_guild_club_landing		
+conversation_vjdf3l_text	Os Campos Heroicos... quero dizer, o campo de golfe!	Speaker=Armilly
+conversation_vlzdnf_text	Esses herois inúteis da guilda ja fugiram.	Speaker=Copernica
+conversation_22fxqv_text	Vamos, nos podemos fazer isso! {format emphasis}Mais uma tentativa{format reset}!	Speaker=Armilly
+
+# village_baker		
+conversation_c9rz42_text	Baker eclair! Voce esta bem?	Speaker=Armilly
+conversation_agqgve_text	Eu... eu acho que sim. Eu me escondi atras do meu balcao assim que a comocao comecou.	Speaker=Baker Eclair
+conversation_cxy4fc_text	Quando finalmente consegui acalmar os nervos o suficiente para dar uma espiada rapida, todo mundo tinha ido embora e a vila estava em chamas!	Speaker=Baker Eclair
+conversation_k9oqdv_text	E como se {format emphasis} ISSO {format reset} nao bastasse...	Speaker=Baker Eclair
+conversation_5hrm8o_text	... eles roubaram meus paes recem-assados!	Speaker=Baker Eclair
+conversation_gocgqd_text	Que coisa ruim de se fazer.	Speaker=Copernica
+conversation_75hsmm_text	Sim, hum... esses animais...	Speaker=Galleo
+conversation_dtya32_text	E os outros aldeoes? Ou os herois da guilda?	Speaker=Armilly
+conversation_bkgdl8_text	A última coisa que vi antes de me abaixar foi um grupo de pessoas indo para a taverna.	Speaker=Baker Eclair
+conversation_5qk9rw_text	Tenho certeza que todos estao bem. Mesmo assim, sinto-me um pouco aliviado por meus pais terem decidido visitar minha tia esta semana...	Speaker=Armilly
+conversation_wjl8re_text	Sim, tambem nao estou muito preocupado com a mae, coloquei armadilhas em toda a casa, desde o sotao ate o porao.	Speaker=Galleo
+conversation_ajpbtn_text	Parece perfeitamente seguro...	Speaker=Copernica
+conversation_u65482_text	Faca o que fizer, por favor, tenha cuidado.	Speaker=Baker Eclair
+
+# village_hiding_villagers		
+conversation_ugemem_text	Shh, aqueles soldados ainda estao por aí?	Speaker=Delver Barnes
+conversation_7eu2ys_text	Nao se preocupe, deixe com a gente!	Speaker=Armilly
+conversation_1t9su1_text	Os outros fugiram, mas nao somos tao rapidos, entao decidimos nos esconder do fogo aqui.	Speaker=Delver Barnes
+conversation_dfn5ds_text	Esquivando-se do fogo com fardos de feno... otima ideia.	Speaker=Galleo
+conversation_f3mb4u_text	Ficaremos parados aqui ate que a costa esteja limpa.	Speaker=Delver Barnes
+
+# village_palmer		
+conversation_l180oh_text	Algyron, ajude minha pobre alma! Sou muito jovem para virar po...	Speaker=Palmer Quinn
+conversation_4pjzjx_text	Calma, Quinn, ninguem esta transformando ninguem em nada.	Speaker=Copernica
+conversation_69kaa0_text	Eles surgiram do nada!	Speaker=Palmer Quinn
+conversation_v8zvzf_text	Assim como aquela erupcao cutanea que tive na agua do poco.	Speaker=Palmer Quinn
+conversation_gg2jku_text	Aaargh... isso coca!	Speaker=Palmer Quinn
+
+# orchard_banter		
+conversation_z4x9dg_text	Nao me lembro da última vez que estive tao longe do meu porao...	Speaker=Galleo
+conversation_7wyvzr_text	Ja era hora entao.	Speaker=Copernica
+conversation_30p5h3_text	{format emphasis}AVENTURA!{format reset}	Speaker=Armilly
+conversation_uet5e8_text	Estamos quase no Guild Club.	Speaker=Armilly
+
+# key_stone_tablet		
+conversation_wuy0hn_text	Ah, rei Algiron! O Manual do Heroi tem um grafico sobre cada cadeia que-	Speaker=Armilly
+conversation_2o874w_text	Claro que sim... Voce acha que aquele bandido de Coglin roubou isso tambem?	Speaker=Copernica
+conversation_l5tlqq_text	Isso ou ele e pessimo em decoracao.	Speaker=Galleo
+
+# cursed_merchant		
+conversation_b43ktm_text	Falando em comerciantes...	Speaker=Galleo
+conversation_d81wg6_text	Ah, aí esta voce! Essa desaceleracao era exatamente o que minha carroca precisava.	Speaker=Mysterious Merchant
+
+# catacombs_stone_slab		
+conversation_i03j09_text	Um motivo classico: o Rei Algyron acorrentado ao núcleo descoberto, mantendo o mundo unido.	Speaker=Orik
+
+# mountain_merchant		
+conversation_cuunf3_text	Este terreno certamente afeta os raios e os eixos das rodas.	Speaker=Mysterious Merchant
+
+# shadow_merchant		
+conversation_fn2bys_text	Sua determinacao e admiravel, mas certifique-se de reabastecer seu estoque.	Speaker=Mysterious Merchant
+
+# behemoth_merchant		
+conversation_f2vyun_text	Atraves de tudo isso, voce conseguiu se sair bem. Meu único conselho e que voce va ate la se precisar de alguma coisa.	Speaker=Mysterious Merchant
+conversation_kpfs7a_text	Sensível e previdente como sempre.	Speaker=Orik
+conversation_q4jkou_text	Eu tenho fe em voce. Todos voces.	Speaker=Mysterious Merchant
+
+# gilgamech_fallback		
+conversation_if2ry5_text	Eu ficarei bem... Por Algyron, siga a fera e acabe com isso.	Speaker=Gilgamech
+
+# book_algyron		
+conversation_iiwc1k_text	"""A sombra sobre Alysidhia."""	Speaker=Armilly
+conversation_1alcrz_text	"""Chegara o dia em que Algyron largara suas correntes e nosso mundo se quebrara..."""	Speaker=Armilly
+conversation_0yeiak_text	Encorajando...	Speaker=Galleo
+
+# ch1_orchard_miniboss_01		
+conversation_17ix8m_text	"""Irritante"""" parece inadequado aqui..."""	Speaker=Galleo
+
+# ch1_orchard_miniboss_02		
+conversation_1juge5_text	Deve ser uma rainha da perfuracao!	Speaker=Copernica
+conversation_65h9vm_text	"""Nossos herois se prepararam para um público diferente!"""	Speaker=Armilly
+conversation_8xoroz_text	"""Voce nao quer dizer """"picada""""?"""	Speaker=Galleo
+
+# mountain_overlook		
+conversation_fa1c7i_text	O cume da montanha Darkfrost. Traicoeiro e inospito, mas ao mesmo tempo sereno e majestoso.	Speaker=Orik
+conversation_rck8fm_text	Nossa... e como se o horizonte nos chamasse!	Speaker=Armilly
+conversation_2r7iuw_text	Nao chegue muito perto da borda...	Speaker=Galleo
+conversation_g5qn5p_text	Uma das vantagens deste lugar foi definitivamente o ambiente inspirador.	Speaker=Copernica
+conversation_p4kylb_text	A vista e realmente emocionante.	Speaker=Copernica
+
+# generic_backtracking		
+conversation_d2vkg7_text	Nao ha tempo para voltar atras, precisamos continuar.	Speaker=Copernica
+
+# generic_post_fight_01		
+conversation_hpxmnl_text	Eles continuam vindo e nos continuamos derrubando-os!	Speaker=Armilly
+
+# generic_post_fight_02		
+conversation_cc22z8_text	Tudo bem! Hora de arregacar as mangas.	Speaker=Armilly
+
+# generic_post_fight_03		
+conversation_you8cn_text	Uau! Esta equipe esta em {format emphasis}FOGO!{format reset}	Speaker=Armilly
+
+# generic_post_fight_04		
+conversation_e65sz5_text	Estamos em alta! Venha pegar um pouco!	Speaker=Armilly
+
+# orik_picture		
+conversation_vpilq9_text	Os velhos tempos...	Speaker=Orik
+
+# generic_itslocked_01		
+conversation_utn8r6_text	Hum. Nao. Esta trancado.	Speaker=Armilly
+
+# generic_itslocked_02		
+conversation_8coqhe_text	Esta trancado. Acho que precisamos de algo para abri-lo.	Speaker=Copernica
+
+# generic_itslocked_03		
+conversation_y6mr95_text	Nao vou ceder. Esta bem trancado.	Speaker=Galleo
+
+# ch4_gilgafortressa_retro_spectre_b		
+conversation_6coszs_text	"""Estou comecando a suspeitar de algum tipo de """"retro-espectro"""" em acao aqui."""	Speaker=Orik
+conversation_ml375z_text	"""O que diabos e um """"retro-espectro""""?"""	Speaker=Tarah
+conversation_sg5i5d_text	Retira velhos encontros do seu subconsciente, forcando voce a revive-los.	Speaker=Orik
+conversation_1c3ma8_text	Um eco mental, se voce preferir.	Speaker=Orik
+conversation_nqhurt_text	Parece bastante divertido.	Speaker=Tarah
+conversation_nw0m8w_text	Eles sao perigosos?	Speaker=Thayne
+conversation_tsx41f_text	Embora eles possam ser muito fortes...	Speaker=Orik
+conversation_5nvyb7_text	... eles raramente alcancam todo o poder da memoria de onde surgiram.	Speaker=Orik
+conversation_7c2n9z_text	Isso e um alívio...	Speaker=Thayne
+
+# mountain_miniboss		
+conversation_qknbe6_text	Uau, isso foi uma surpresa abominavel.	Speaker=Galleo
+conversation_z7yja3_text	Um maco de Bargas. Eles se adaptaram a ambientes mais frios, entre outras coisas, amontoando-se e-	Speaker=Orik
+conversation_fm6c01_text	Podemos {format emphasis}POR FAVOR{format reset} continuar? Minhas orelhas estao comecando a formar pingentes de gelo.	Speaker=Tarah
+
+# saveheroes_bossdoor_locked_02		
+conversation_gigvzm_text	Existem dois cabos separados operando o mecanismo.	Speaker=Galleo
+conversation_szxddk_text	Portanto, estamos procurando pelo menos {format emphasis} DUAS {format reset} alavancas para abri-lo.	Speaker=Galleo
